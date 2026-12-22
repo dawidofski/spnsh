@@ -36,7 +36,7 @@ export interface DialogState {
   ask?: { goal: string; need: string[][]; sample: string; next: string }; end?: string;
 }
 export interface Dialog extends Base { kind: 'dialog'; scene: string; voice?: boolean; start: string; states: Record<string, DialogState> }
-export interface Teach extends Base { kind: 'teach'; title: string; body: string[]; examples: Line[]; table?: string[][] }
+export interface Teach extends Base { kind: 'teach'; title: string; body: string[]; examples: Line[]; table?: string[][]; /** a video step inside a lesson */ video?: MediaRef }
 export type Exercise = Choice | Multi | Tiles | Typed | Gaps | Match | Speak | Flash | Write | Tap | Dialog | Teach;
 export type Kind = Exercise['kind'];
 
@@ -52,7 +52,7 @@ export interface Word {
 export interface GuideSection { h: string; p?: string[]; examples?: Line[]; table?: string[][]; warn?: string }
 export interface SourceRef { src: string; loc: string; url?: string; topic: string }
 export interface MediaRef {
-  id: string; /** key of the activity it follows */ at: string; /** our short label for the trail */ topic: string; title: string; channel: string; seconds: number; level: SectionId; lang: 'es' | 'en';
+  id: string; /** key of the lesson it is part of */ at: string; /** our short title for this step */ topic: string; title: string; channel: string; seconds: number; level: SectionId; lang: 'es' | 'en';
   why: string; before: string; after: string[];
 }
 export interface Unit {

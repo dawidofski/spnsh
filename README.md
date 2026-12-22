@@ -28,7 +28,7 @@ Progress belongs to the address, so keep the repository name. If the address cha
 
 ## Videos
 
-Videos are optional stops on the trail and play inside the app through YouTube's privacy-enhanced player. They need a connection, and YouTube receives a request only after "Play video" is pressed. Everything else works offline.
+Videos are steps inside the lessons, can be skipped, and play inside the app through YouTube's privacy-enhanced player. They need a connection, and YouTube receives a request only after "Play video" is pressed. Everything else works offline.
 
 ## Install it on a phone
 

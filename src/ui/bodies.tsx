@@ -3,10 +3,11 @@ import { useEffect, useRef, useState } from 'react';
 import { words } from '../content';
 import { meetsNeed, clean } from '../engine/grade';
 import { orderOf, tapWords, type DialogValue, type MatchValue, type SelfValue, type Value } from '../engine/evaluate';
-import { canRecognize, canRecord, listen, record, say, useSpeech } from '../media/speech';
+import { canRecognize, canRecord, listen, record, say, stop, useSpeech } from '../media/speech';
 import { useStore } from '../store/store';
 import type { Choice, Dialog, Exercise, Flash, Gaps, Line, Match, Multi, Result, Side, Speak, Stim, Tap, Teach, Tiles, Typed, Write } from '../types';
 import { Art, Icon, Rich, Say, Table } from './kit';
+import { useOnline } from './router';
 
 export interface BodyProps<E extends Exercise = Exercise> { ex: E; v: Value; set: (v: Value) => void; submit: (v: Value) => void; locked: boolean; res: Result | null; seed: string; help: boolean; onHelp: () => void }
 
@@ -156,6 +157,13 @@ function DialogBody({ ex, v, set, submit, locked, onHelp }: BodyProps<Dialog>) {
       {!en && <button type="button" className="link" onClick={() => { setEn(true); onHelp(); }}><Icon n="eye" size={18} /> Show English</button>}</>}
     <div ref={end} /></div>;
 }
+/** A video as one step of a lesson. It plays here, is never required, and is not graded. */
+function VideoBody({ ex, v, set }: BodyProps<Teach>) {
+  const c = ex.video!, online = useOnline();
+  return <article className="teach"><p className="meta"><span className="tag"><Icon n="video" size={18} /> Video, {Math.max(1, Math.round(c.seconds / 60))} min</span><span className="tag">In {c.lang === 'es' ? 'Spanish' : 'English'}</span></p><h1>{ex.title}</h1><p>{c.why}</p><p><b>First:</b> {c.before}</p>
+    {!online ? <p className="alert">You are offline, so the video cannot load. Go on with the lesson and play it again later to watch.</p> : v === 'played' ? <div className="embed"><p role="status">Loading the video…</p><iframe title={c.title} src={`https://www.youtube-nocookie.com/embed/${c.id}?autoplay=1&playsinline=1&rel=0`} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen referrerPolicy="strict-origin-when-cross-origin" /></div> : <button type="button" className="poster" onClick={() => { stop(); set('played'); }}><Icon n="play" size={44} fill /> Play video</button>}
+    <p className="note">“{c.title}” by {c.channel}. Playing loads it from YouTube into this page.</p><p><b>After watching:</b></p><ul>{c.after.map((a) => <li key={a}>{a}</li>)}</ul></article>;
+}
 function TeachBody({ ex }: BodyProps<Teach>) {
   const pics = ex.title === 'New words';
   return <article className="teach"><h1>{ex.title}</h1>{ex.body.map((p, i) => <p key={i}><Rich t={p} /></p>)}{ex.table && <Table rows={ex.table} />}
@@ -166,6 +174,6 @@ export function Body(p: BodyProps) {
     case 'choice': return <ChoiceBody {...p} ex={p.ex} />; case 'multi': return <MultiBody {...p} ex={p.ex} />; case 'tiles': return <TilesBody {...p} ex={p.ex} />;
     case 'typed': return <TypedBody {...p} ex={p.ex} />; case 'gaps': return <GapsBody {...p} ex={p.ex} />; case 'match': return <MatchBody {...p} ex={p.ex} />;
     case 'speak': return <SpeakBody {...p} ex={p.ex} />; case 'flash': return <FlashBody {...p} ex={p.ex} />; case 'write': return <WriteBody {...p} ex={p.ex} />;
-    case 'tap': return <TapBody {...p} ex={p.ex} />; case 'dialog': return <DialogBody {...p} ex={p.ex} />; case 'teach': return <TeachBody {...p} ex={p.ex} />;
+    case 'tap': return <TapBody {...p} ex={p.ex} />; case 'dialog': return <DialogBody {...p} ex={p.ex} />; case 'teach': return p.ex.video ? <VideoBody {...p} ex={p.ex} /> : <TeachBody {...p} ex={p.ex} />;
   }
 }

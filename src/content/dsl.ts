@@ -199,7 +199,16 @@ export function compile(src: UnitSrc): { unit: Unit; exercises: Exercise[]; conc
     const it = src.items[key]; if (!it) throw new Error(`${u}: unknown item ${key}`);
     return add(`${u}.${key}`, it);
   };
-  const nodes: PathNode[] = src.nodes.map((n) => ({ id: `${u}.${n.key}`, unitId: u, type: n.type, title: n.title, goal: n.goal, minutes: n.min ?? 6, exercises: n.ex.trim().split(/\s+/).map(make), ...(n.story ? { story: lines(n.story) } : {}) }));
+  /** A video that explains something comes straight after the opening cards, so practice follows it. One entirely in Spanish closes the lesson. */
+  const withVideos = (key: string, list: string[]) => {
+    for (const v of src.media ?? []) if (v.at === key) {
+      const id = add(`${u}.video-${v.id}`, { type: 0, concept: '', mod: v.lang === 'es' ? 'listening' : 'reading', prompt: '', diff: 1, kind: 'teach', title: v.topic, body: [], examples: [], video: v } as Draft);
+      let i = 0; while (i < list.length && out.get(list[i])!.kind === 'teach') i++;
+      list.splice(v.lang === 'es' ? list.length : i, 0, id);
+    }
+    return list;
+  };
+  const nodes: PathNode[] = src.nodes.map((n) => ({ id: `${u}.${n.key}`, unitId: u, type: n.type, title: n.title, goal: n.goal, minutes: (n.min ?? 6) + Math.round((src.media ?? []).filter((v) => v.at === n.key).reduce((t, v) => t + v.seconds, 0) / 60), exercises: withVideos(n.key, n.ex.trim().split(/\s+/).map(make)), ...(n.story ? { story: lines(n.story) } : {}) }));
   const unused = Object.keys(src.items).filter((k) => !out.has(`${u}.${k}`)); if (unused.length) throw new Error(`${u}: items never used: ${unused}`);
   // Extra variants per sentence give reviews and retries fresh material.
   for (const s of sents) for (const op of ['typeEs', 'tilesEs', 'hearTiles', 'typeEn', ...(s.gap && s.wrong.length ? ['gapPick', 'gapType'] : [])]) make(`${s.key}.${op}`);
@@ -208,5 +217,5 @@ export function compile(src: UnitSrc): { unit: Unit; exercises: Exercise[]; conc
 }
 export const book = (who: 'B' | 'N', pages: string, topic: string): SourceRef => ({ src: who === 'B' ? 'Bregstein, Complete Spanish Step-by-Step' : 'Nissenberg, Complete Spanish Grammar (Premium)', loc: `PDF p. ${pages}`, topic });
 export const LT = (track: number, vid: string, topic: string): SourceRef => ({ src: 'Language Transfer, Complete Spanish', loc: `Track ${track}`, url: `https://www.youtube.com/watch?v=${vid}`, topic });
-/** Every video was chosen from its captions, not its title, and may be played inside other sites. It follows the lesson `at`. */
+/** Every video was chosen from its captions, not its title, and may be played inside other sites. It is a step inside the lesson `at`. */
 export const vid = (at: string, topic: string, id: string, title: string, channel: string, seconds: number, level: SectionId, lang: 'es' | 'en', why: string, before: string, after: string[]): MediaRef => ({ id, at, topic, title, channel, seconds, level, lang, why, before, after });

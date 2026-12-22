@@ -4,16 +4,12 @@ import { PERSONS, VERBS } from '../content/verbs';
 import { stripAccents } from '../engine/grade';
 import { currentNode, isDone, nodeState } from '../engine/path';
 import { mastery } from '../engine/srs';
-import { dayKey, emptyDay } from '../store/state';
 import { store, useStore } from '../store/store';
-import type { MediaRef, PathNode, Unit } from '../types';
-import { Art, Icon, Rich, Say, Table, Top, when } from './kit';
+import type { PathNode } from '../types';
+import { Art, Icon, Rich, Say, Table, Top } from './kit';
 import { openNode } from './player';
-import { useNow, useOnline } from './router';
+import { useNow } from './router';
 
-const mins = (s: number) => `${Math.max(1, Math.round(s / 60))} min`;
-interface Video extends MediaRef { unit: Unit }
-const video = (id: string): Video | undefined => { for (const unit of units) for (const m of unit.media) if (m.id === id) return { ...m, unit }; return undefined; };
 
 export function Input({ tab = 'stories' }: { tab?: string }) {
   const s = useStore((x) => x);
@@ -21,18 +17,6 @@ export function Input({ tab = 'stories' }: { tab?: string }) {
   const cur = currentNode(s), row = (n: PathNode) => { const st = nodeState(s, n, 0, cur), locked = st === 'locked'; return <li key={n.id}><button type="button" className="mode" disabled={locked} onClick={() => openNode(n.id)}><span><b>{n.title}</b><small>{locked ? `Opens in “${getUnit(n.unitId)!.title}” on the trail` : n.goal}</small></span>{isDone(s, n.id) && <i>done</i>}<Icon n={locked ? 'lock' : 'next'} size={20} /></button></li>; };
   return <main className="page"><Top title="Input" /><nav className="tabs" aria-label="Kinds of input">{[['stories', 'Stories'], ['talks', 'Conversations'], ['writing', 'Writing']].map(([id, t]) => <a key={id} href={'#/input/' + id} aria-current={tab === id ? 'page' : undefined}>{t}</a>)}</nav>
     {tab in kinds ? <><p>{{ stories: 'Short original stories with the people you meet on the trail. Listen, read, then answer.', talks: 'Conversations with a clear goal. You choose or write your side.', writing: 'Writing tasks with a model and a checklist. Your last version is kept here.' }[tab]}</p><ul className="plain">{nodes.filter(kinds[tab]).map(row)}</ul>{tab === 'writing' && Object.entries(s.drafts).length > 0 && <><h2>Your texts</h2>{Object.entries(s.drafts).reverse().map(([id, t]) => <blockquote key={id}><small>{getExercise(id)?.prompt}</small><p lang="es">{t}</p></blockquote>)}</>}</> : <p>Nothing here.</p>}</main>;
-}
-export function VideoPage({ id }: { id: string }) {
-  const v = video(id), next = useStore(currentNode), [play, setPlay] = useState(false), online = useOnline(), seen = useStore((s) => s.seenMedia[id]), now = useNow();
-  if (!v) return <main className="page"><Top title="Video not found" back="learn" /><p>It may have been removed from the course.</p></main>;
-  const alt = v.unit.nodes.find((n) => n.type === 'listen' || n.story);
-  const watched = () => store.update((s) => { const k = dayKey(Date.now()), d = s.days[k] ?? emptyDay(); return { ...s, seenMedia: { ...s.seenMedia, [id]: { at: Date.now(), sec: v.seconds } }, days: { ...s.days, [k]: { ...d, input: d.input + v.seconds } } }; });
-  return <main className="page"><Top title={v.topic} back={'learn/v-' + v.id} /><p className="meta"><span className="tag">{mins(v.seconds)}</span><span className="tag">Taught in {v.lang === 'es' ? 'Spanish' : 'English'}</span></p><p>{v.why}</p><p className="note">Video: “{v.title}” by {v.channel}.</p>
-    <h2>Before you watch</h2><p>{v.before}</p>
-    {!online ? <p className="alert">You are offline, so the video cannot load.</p> : play ? <div className="embed"><iframe title={v.title} src={`https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1`} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen referrerPolicy="strict-origin-when-cross-origin" /></div> : <button type="button" className="poster" onClick={() => setPlay(true)}><Icon n="play" size={44} fill /> Play video</button>}<p className="note">Playing loads the video from YouTube into this page.</p>
-    <h2>After you watch</h2><ul>{v.after.map((a) => <li key={a}>{a}</li>)}</ul>{seen ? <p className="note">Marked as watched {when(seen.at, now)}.</p> : <button type="button" className="btn ghosty" onClick={watched}><Icon n="check" size={20} /> Mark as watched</button>}<p className="note">Watching is counted as input time. It is not counted as something you have learned.</p>
-    <div className="acts col">{next && <button type="button" className={'btn wide' + (seen ? '' : ' ghosty')} onClick={() => openNode(next.id)}>{seen ? 'Next' : 'Go on without it'}: {next.title}</button>}<a className="btn ghosty" href={'#/learn/v-' + v.id}>Back to the trail</a></div>
-    <h2>In this course</h2><p>Goes with “{v.unit.title}”. {alt && <>No connection? Try <a href={'#/learn/' + v.unit.id}>{alt.title}</a>, an original activity on the same topic.</>}</p></main>;
 }
 const norm = (x: string) => stripAccents(x.toLowerCase());
 export function Words({ id }: { id?: string }) {

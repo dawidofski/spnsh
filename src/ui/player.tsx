@@ -3,16 +3,17 @@ import { concepts, getExercise, getNode, getUnit, nodes } from '../content';
 import { AWARDS, newAwards } from '../engine/awards';
 import { evaluate, ready, restore, solve, spoken, type Value } from '../engine/evaluate';
 import { isGood } from '../engine/grade';
-import { currentNode, videoAfter } from '../engine/path';
+import { currentNode } from '../engine/path';
 import { extendPlacement } from '../engine/placement';
-import { advance, finish, record, setDraft, startNode, type Summary } from '../engine/session';
+import { advance, finish, record, setDraft, startNode, watched, type Summary } from '../engine/session';
 import { mastery } from '../engine/srs';
 import { say, stop, tone, useSpeech } from '../media/speech';
 import { store, useSaveError, useStore } from '../store/store';
+import type { State } from '../store/state';
 import type { Exercise, Result } from '../types';
 import { Body, Lines, StimView } from './bodies';
 import { Bar, Icon, Rich, Say } from './kit';
-import { go, useNow, useOnline } from './router';
+import { go, useNow } from './router';
 
 let last: Summary | null = null;
 /** Opens a node: resumes it if it is the one in progress, otherwise starts it. */
@@ -23,36 +24,41 @@ function complete() { let out = null as Summary | null; store.update((s) => { co
 const TITLE: Record<string, string> = { correct: 'Correct', minor: 'Almost perfect', partial: 'Partly right', wrong: 'Not yet', 'self-good': 'Noted', 'self-again': 'You will see this again soon', skipped: 'Skipped' };
 const NO_HELP = new Set(['checkpoint', 'skip', 'placement', 'summit']);
 
-function Feedback({ ex, res, given }: { ex: Exercise; res: Result; given?: string }) {
+function Feedback({ ex, res, given, onRight }: { ex: Exercise; res: Result; given?: string; onRight?: () => void }) {
   const good = isGood(res.verdict), c = concepts.get(ex.concept), voice = spoken(ex), showRight = res.expected && res.verdict !== 'correct' && ex.kind !== 'dialog' && ex.kind !== 'match';
   return <div className={'fb ' + (good ? 'good' : res.verdict === 'partial' ? 'part' : 'bad')} role="status" aria-live="polite">
     <p className="fbh"><Icon n={good ? 'check' : res.verdict === 'partial' ? 'bulb' : 'close'} /> {TITLE[res.verdict]}</p>
     {given && !good && <p className="note">You wrote: <span lang="es">{given}</span></p>}
     {showRight && <p><b>{good ? 'Standard form:' : 'Answer:'}</b> {res.expected}</p>}
     {res.note && <p><Rich t={res.note} /></p>}{ex.why && res.note !== ex.why && <p><Rich t={ex.why} /></p>}
-    <div className="row">{voice && ex.kind !== 'speak' && ex.kind !== 'write' && <Say text={voice} id={ex.id + 'fb'} />}{!good && c && <details><summary>The rule: {c.name}</summary><p><Rich t={c.def} /></p><a href={'#/guide/' + ex.unitId}>Open the unit guide</a></details>}</div>
+    <div className="row">{voice && ex.kind !== 'speak' && ex.kind !== 'write' && <Say text={voice} id={ex.id + 'fb'} />}{!good && c && <details><summary>The rule: {c.name}</summary><p><Rich t={c.def} /></p><a href={'#/guide/' + ex.unitId}>Open the unit guide</a></details>}{onRight && <button type="button" className="link" onClick={onRight}>Mine was right too</button>}</div>
   </div>;
 }
 function Item({ ex, index, onTime }: { ex: Exercise; index: number; onTime: (run: boolean) => void }) {
   const ses = store.state.session!, stored = useRef(ses.draft);
   const [v, setV] = useState<Value>(() => restore(ex, ses.draft)), [help, setHelp] = useState(() => !!ses.draft && ses.draft.includes('"help":true') && ses.draft.includes(`"${ex.id}"`));
-  const [res, setRes] = useState<Result | null>(null), [hint, setHint] = useState(false), [t0] = useState(() => Date.now()), timer = useRef<ReturnType<typeof setTimeout>>(undefined), sent = useRef(false), box = useRef<HTMLButtonElement>(null);
+  const [res, setRes] = useState<Result | null>(null), [hint, setHint] = useState(false), [t0] = useState(() => Date.now()), timer = useRef<ReturnType<typeof setTimeout>>(undefined), sent = useRef(false), box = useRef<HTMLButtonElement>(null), before = useRef<State | null>(null), gave = useRef(false);
   const done = !!res || ses.results.length > index, last_ = index + 1 >= ses.queue.length, timed = !!ses.seconds, test = NO_HELP.has(ses.mode);
   const { status } = useSpeech(), hearing = useStore((s) => s.settings.listening), st = ex.stim;
   const audioOnly = (!!st?.audio && !st.text) || !!st?.hidden, shown = help || (audioOnly && (status === 'none' || status === 'unsupported'));
   const keep = (val: Value, h: boolean) => { stored.current = JSON.stringify({ ex: ex.id, v: val, help: h }); clearTimeout(timer.current); timer.current = setTimeout(() => { if (!sent.current && stored.current) store.update((s) => (s.session?.id === ses.id && s.session.i === index ? setDraft(s, stored.current!) : s)); }, 300); };
-  const set = (val: Value) => { setV(val); keep(val, help); };
+  const clip = ex.kind === 'teach' ? ex.video : undefined, playAt = useRef(t0), played = !!clip && v === 'played';
+  const set = (val: Value) => { if (clip) playAt.current = Date.now(); setV(val); keep(val, help); };
   const onHelp = () => { setHelp(true); keep(v, true); };
   const settle = (r: Result) => {
     if (sent.current) return; sent.current = true; clearTimeout(timer.current); stop(); onTime(false);
+    before.current = store.state;
     store.update((s) => { const n = extendPlacement(record(s, ex, r, shown, Date.now(), (Date.now() - t0) / 1000)); return ex.kind === 'write' && (v as { text?: string })?.text ? { ...n, drafts: Object.fromEntries([...Object.entries(n.drafts).filter(([k]) => k !== ex.id), [ex.id, (v as { text: string }).text]].slice(-80)) } : n; });
-    if (ex.kind === 'teach') { next(); return; }
+    if (ex.kind === 'teach') { if (clip && played) store.update((s) => watched(s, clip, Date.now(), (Date.now() - playAt.current) / 1000)); next(); return; }
     setRes(r); tone(isGood(r.verdict));
     if (timed && r.verdict === 'correct') setTimeout(next, 450); else requestAnimationFrame(() => box.current?.focus({ preventScroll: true }));
   };
   const submit = (val: Value) => { setV(val); if (ready(ex, val)) settle(evaluate(ex, val)); };
   const next = () => { const s = store.state.session; if (!s) return; if (s.results.length >= s.queue.length) { if (s.mode === 'placement') go('placed', true); else complete(); } else { store.update(advance); } };
-  const giveUp = () => settle(['speak', 'match', 'dialog', 'write', 'flash'].includes(ex.kind) ? { verdict: 'skipped' } : { ...evaluate(ex, solve(ex)), verdict: 'wrong', note: undefined, expected: evaluate(ex, solve(ex)).expected });
+  /** No list of answers is complete, so the learner can overrule the marking. The answer is recorded again from the state before it was marked. */
+  const overrule = () => { const b = before.current; if (!b) return; const r: Result = { verdict: 'self-good', note: 'Counted as right. Compare it with the standard form once more.', expected: res?.expected }; let ok = false; store.update((s) => { if (s.rev !== b.rev + 1) return s; ok = true; return { ...record(b, ex, r, shown, Date.now(), (Date.now() - t0) / 1000), rev: s.rev, savedAt: s.savedAt }; }); /* another tab saved in between: keep its work */ if (ok) setRes(r); box.current?.focus({ preventScroll: true }); };
+  const canOverrule = !!res && !gave.current && ses.mode !== 'placement' && !timed && !isGood(res.verdict) && (ex.kind === 'typed' || ex.kind === 'tiles' || (ex.kind === 'gaps' && ex.mode === 'type'));
+  const giveUp = () => { gave.current = true; settle(['speak', 'match', 'dialog', 'write', 'flash'].includes(ex.kind) ? { verdict: 'skipped' } : { ...evaluate(ex, solve(ex)), verdict: 'wrong', note: undefined, expected: evaluate(ex, solve(ex)).expected }); };
   useEffect(() => { if (hearing && !done && ex.stim && (ex.stim.audio || ex.stim.hidden)) say(ex.stim.dialogue ? ex.stim.dialogue.map((l) => ({ text: l.es, who: l.who })) : ex.stim.audio!, ex.id + ':s'); onTime(!done); window.scrollTo?.(0, 0); return () => clearTimeout(timer.current);
     // runs once per question: Item is keyed by position
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
@@ -63,9 +69,9 @@ function Item({ ex, index, onTime }: { ex: Exercise; index: number; onTime: (run
       <Body ex={ex} v={v} set={set} submit={submit} locked={done && ex.kind !== 'teach'} res={res} seed={ses.seed} help={shown} onHelp={onHelp} />
       {hint && !done && <p className="hintbox"><Icon n="bulb" size={20} /> {ex.hint}</p>}</div>
     <div className={'foot' + (done ? ' answered' : '')}>
-      {res && <Feedback ex={ex} res={res} given={ex.kind === 'typed' ? (v as string) : undefined} />}{done && !res && <p className="note">Your answer was saved.</p>}
+      {res && <Feedback ex={ex} res={res} given={ex.kind === 'typed' ? (v as string) : undefined} onRight={canOverrule ? overrule : undefined} />}{done && !res && <p className="note">Your answer was saved.</p>}
       <div className="acts">{!done && ex.kind !== 'teach' && <>{ex.hint && !hint && !test && <button type="button" className="btn ghosty" onClick={() => { setHint(true); onHelp(); }}><Icon n="bulb" size={20} /> Hint</button>}<button type="button" className="btn ghosty" onClick={giveUp}>{['speak', 'match', 'dialog', 'write', 'flash'].includes(ex.kind) ? 'Skip' : 'I don’t know'}</button></>}
-        {!auto && <button ref={box} className="btn wide" disabled={!done && !ready(ex, v)}>{done || ex.kind === 'teach' ? (last_ && ses.queue.length <= index + 1 ? 'Finish' : 'Continue') : 'Check'}</button>}</div>
+        {!auto && <button ref={box} className={'btn wide' + (clip && !played && !done ? ' ghosty' : '')} disabled={!done && !ready(ex, v)}>{done || ex.kind === 'teach' ? (clip && !played && !done ? 'Skip the video' : last_ && ses.queue.length <= index + 1 ? 'Finish' : 'Continue') : 'Check'}</button>}</div>
     </div></form>;
 }
 /** Timed rounds only run while a question is open and the page is visible; feedback and pauses do not cost time. */
@@ -90,9 +96,9 @@ export function Player() {
   </main>;
 }
 export function Done() {
-  const s = useStore((x) => x), now = useNow(), online = useOnline(), r = last;
+  const s = useStore((x) => x), now = useNow(), r = last;
   if (!r) return <div className="page"><h1>All saved</h1><a className="btn" href="#/learn">Go to the trail</a></div>;
-  const next = currentNode(s), clip = r.nodeId && r.passed && online ? videoAfter(s, r.nodeId) : undefined, test = r.mode === 'checkpoint' || r.mode === 'skip', unit = r.unitId ? getUnit(r.unitId) : undefined, name = (c: string) => concepts.get(c)?.name ?? c;
+  const next = currentNode(s), test = r.mode === 'checkpoint' || r.mode === 'skip', unit = r.unitId ? getUnit(r.unitId) : undefined, name = (c: string) => concepts.get(c)?.name ?? c;
   const later = [...r.weak, ...r.strong].map((c) => s.concepts[c]?.due).filter((d): d is number => !!d && d > now).sort((a, b) => a - b)[0], ask = s.settings.remindEvery > 0 && (s.nodesSinceExport >= s.settings.remindEvery || (r.mode === 'checkpoint' && r.passed && r.first));
   return <main className="page done"><div className={'summit ' + (r.passed ? 'yes' : 'no')} aria-hidden="true"><Icon n={r.passed ? (test ? 'checkpoint' : 'check') : 'review'} size={52} /></div>
     <h1>{!r.passed ? 'Not there yet, and that is useful' : test ? `Passed: ${unit?.title ?? r.title}` : r.nodeId ? `${r.title}: done` : `${r.title}: finished`}</h1>
@@ -103,7 +109,7 @@ export function Done() {
     {r.strong.length > 0 && <section><h2>Practised</h2><ul className="plain">{r.strong.map((c) => <li key={c}>{name(c)} <span className="tag">{mastery(s.concepts[c], now)}</span></li>)}</ul></section>}
     {r.awards.length > 0 && <section className="award"><h2>New badge</h2>{r.awards.map((a) => <p key={a}><Icon n="star" fill /> <b>{AWARDS.find((x) => x.id === a)?.name}</b> {AWARDS.find((x) => x.id === a)?.how}</p>)}</section>}
     {ask && <p className="reminder"><Icon n="save" /> <span>Good moment to save a copy of your progress outside this browser. <a href="#/backup">Export a backup</a></span></p>}
-    <div className="acts col">{!r.passed && r.nodeId && r.mode === 'checkpoint' ? <><button className="btn wide" onClick={() => openNode(r.nodeId!)}>Try the checkpoint again</button>{unit && <a className="btn ghosty" href={'#/guide/' + unit.id}>Read the unit guide</a>}</> : r.nodeId && next ? <>{clip && <a className="btn wide" href={'#/video/' + clip.id}><Icon n="video" size={20} /> Next: watch “{clip.topic}”</a>}<button className={'btn ' + (clip ? 'ghosty' : 'wide')} onClick={() => openNode(next.id)}>{clip ? 'Skip the video' : 'Next'}: {next.title}</button></> : null}<a className={'btn' + (r.nodeId && (next || !r.passed) ? ' ghosty' : ' wide')} href={r.nodeId ? '#/learn' : '#/practice'}>{r.nodeId ? 'Back to the trail' : 'Back to practice'}</a></div>
+    <div className="acts col">{!r.passed && r.nodeId && r.mode === 'checkpoint' ? <><button className="btn wide" onClick={() => openNode(r.nodeId!)}>Try the checkpoint again</button>{unit && <a className="btn ghosty" href={'#/guide/' + unit.id}>Read the unit guide</a>}</> : r.nodeId && next ? <button className="btn wide" onClick={() => openNode(next.id)}>Next: {next.title}</button> : null}<a className={'btn' + (r.nodeId && (next || !r.passed) ? ' ghosty' : ' wide')} href={r.nodeId ? '#/learn' : '#/practice'}>{r.nodeId ? 'Back to the trail' : 'Back to practice'}</a></div>
     {r.nodeId && !next && r.passed && <p>You have completed everything that is published so far: {nodes.length} activities.</p>}
   </main>;
 }

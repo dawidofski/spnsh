@@ -1,7 +1,7 @@
 /** Sessions: build a queue, record each answer once, finish and reward. All functions return a new state. */
 import { allExercises, getExercise, getNode, getUnit, sibling } from '../content';
 import { dayKey, emptyDay, MAX_ATTEMPTS, MAX_MISTAKES, type Session, type State } from '../store/state';
-import type { Exercise, Result } from '../types';
+import type { Exercise, MediaRef, Result } from '../types';
 import { isGood } from './grade';
 import { shuffle } from './rand';
 import { review } from './srs';
@@ -57,6 +57,12 @@ export function record(s: State, ex: Exercise, r: Result, help: boolean, now: nu
 }
 export const advance = (s: State): State => (s.session && s.session.results.length > s.session.i ? { ...s, session: { ...s.session, i: s.session.results.length } } : s);
 export const setDraft = (s: State, draft: string): State => (s.session ? { ...s, session: { ...s.session, draft } } : s);
+
+/** Watching is logged as input time, only for as long as the video was open. It never counts as something learned. */
+export function watched(s: State, v: MediaRef, now: number, open: number): State {
+  const sec = Math.round(Math.min(v.seconds, Math.max(0, open))), k = dayKey(now), d = s.days[k] ?? emptyDay();
+  return { ...s, seenMedia: { ...s.seenMedia, [v.id]: { at: now, sec } }, days: { ...s.days, [k]: { ...d, input: d.input + sec } } };
+}
 
 export interface Summary { title: string; mode: string; nodeId?: string; unitId?: string; asked: number; good: number; helped: number; accuracy: number; passed: boolean; first: boolean; weak: string[]; strong: string[]; xp: number; awards: string[]; selfRated: number }
 export function score(ses: Session) {

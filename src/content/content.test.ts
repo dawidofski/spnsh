@@ -33,9 +33,10 @@ describe('published course', () => {
     }
     expect(bad).toEqual([]);
   });
-  it('puts every video after a real lesson, once, before the checkpoint', () => {
+  it('puts every video inside a real lesson, once, and never in the checkpoint', () => {
     const all = units.flatMap(({ unit: u }) => u.media.map((v) => ({ u, v })));
     expect(all.filter(({ u, v }) => !u.nodes.slice(0, -1).some((n) => n.id === `${u.id}.${v.at}`)).map(({ v }) => v.id)).toEqual([]);
+    expect(all.filter(({ u, v }) => !u.nodes.find((n) => n.id === `${u.id}.${v.at}`)?.exercises.includes(`${u.id}.video-${v.id}`)).map(({ v }) => v.id)).toEqual([]);
     expect(new Set(all.map(({ v }) => v.id)).size).toBe(all.length); expect(all.filter(({ v }) => !/^[\w-]{11}$/.test(v.id) || v.seconds > 900 || v.topic.length > 34).map(({ v }) => v.topic)).toEqual([]);
     expect(units.filter(({ unit: u }) => !u.media.length).map(({ unit: u }) => u.id)).toEqual([]);
   });

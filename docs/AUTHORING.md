@@ -48,7 +48,7 @@ Latin American Spanish first, with Spain noted where it differs. Vosotros is sho
 
 ## Videos
 
-- A video is a stop on the trail, placed after the activity it belongs to: `vid('learn', 'Short label', id, title, channel, seconds, level, lang, why, before, after)`. It is optional, never blocks the next activity and never counts as proof of skill.
+- A video is a step inside a lesson: `vid('learn', 'Short label', id, title, channel, seconds, level, lang, why, before, after)`. The first value is the lesson. Taught in English, it comes right after the opening cards. Taught in Spanish, it closes the lesson. The learner can skip it, and it never counts as proof of skill.
 - Read its captions first. The subject and level must match the unit. A fitting title is not enough. Keep it under 15 minutes.
 - Questions in `before` and `after` must be answerable from what is said in the video.
 - It must play inside the app. The app never links to YouTube. `node scripts/research/check_videos.mjs` finds videos that were removed or blocked.

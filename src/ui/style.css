@@ -69,4 +69,5 @@ p { margin: .5rem 0; } a { color: inherit; text-decoration-thickness: 1px; text-
 @media (max-width: 359px) { .walk { zoom: .92; } }
 @media (prefers-reduced-motion: reduce) { *, *::before { animation: none !important; transition: none !important; } } :root[data-motion='less'] * , :root[data-motion='less'] *::before { animation: none !important; transition: none !important; }
 .poster { display: grid; place-items: center; align-content: center; gap: .4rem; width: 100%; aspect-ratio: 16/9; border: 0; border-radius: 14px; background: var(--trail); color: var(--trail-ink); font: 700 1.1rem var(--head); cursor: pointer; }
-.node.available.t-video .face { fill: var(--paper); stroke: var(--trail); stroke-width: 3; } .node.available.t-video .shape { color: var(--trail); }
+
+.teach .embed { display: grid; place-items: center; position: relative; background: #11182b; color: #fff; } .teach .embed p { margin: 0; } .teach .embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; }

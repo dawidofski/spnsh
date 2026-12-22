@@ -6,7 +6,7 @@ Last updated 2026-12-22. Update this file with every batch of lessons.
 
 ## What exists
 
-- The app: trail with videos on it, player, practice, stories, word list, profile, settings, backups, offline use, update prompt.
+- The app: trail, player with videos inside the lessons, practice, stories, word list, profile, settings, backups, offline use, update prompt.
 - 46 of 126 planned units: all 8 Foundation units, all 28 A1 units and A2 units 1 to 10 (object pronouns and the two past tenses). Counts are in [COVERAGE.md](COVERAGE.md).
 - All 122 in-lesson exercise types on the list, plus 141 and 152 to 168. The list itself has no numbers 123 to 140 or 142 to 151. Changes to fit Spanish or an app without a server are named in COVERAGE.md.
 
@@ -20,13 +20,13 @@ Last updated 2026-12-22. Update this file with every batch of lessons.
 ## Sources
 
 - Both textbooks: contents read and linked to planned units by PDF page. Lessons were not copied.
-- YouTube: 72 videos sit on the trail, at least one in every written unit. Each was chosen after reading its captions (automatic captions, by an AI, not watched by a person) and plays inside the app. Two thirds (48) come from channels outside the supplied list, because those had nothing short on the exact subject or do not allow embedding. All are named in [SOURCES.md](SOURCES.md).
+- YouTube: 72 videos are steps inside the lessons, at least one in every written unit. Each was chosen after reading its captions (automatic captions, by an AI, not watched by a person) and plays inside the app. Two thirds (48) come from channels outside the supplied list, because those had nothing short on the exact subject or do not allow embedding. All are named in [SOURCES.md](SOURCES.md).
 
 ## Language review
 
 Each batch was written, then read by a second AI reviewer, and its findings were checked and applied. **No teacher or native speaker has reviewed the Spanish.** That is the most useful next check.
 
-The reviews mostly found correct answers that the app refused. Common word pairs (shop/store, coche/carro) and digits are now accepted everywhere, but a learner will still meet correct answers that are marked wrong.
+The reviews mostly found correct answers that the app refused. Common word pairs (shop/store, coche/carro) and digits are now accepted everywhere, but a learner will still meet correct answers that are marked wrong. “Mine was right too” then corrects the score and removes the mistake.
 
 ## Tested
 
