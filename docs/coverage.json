@@ -1,24 +1,24 @@
 {
  "bySkill": {
-  "vocab": 2712,
-  "reading": 1529,
-  "writing": 2243,
-  "grammar": 2698,
-  "listening": 1521,
-  "speaking": 189
+  "vocab": 3244,
+  "reading": 1934,
+  "writing": 2711,
+  "grammar": 3234,
+  "listening": 1823,
+  "speaking": 225
  },
  "byDifficulty": {
-  "1": 1490,
-  "2": 5449,
-  "3": 2712,
-  "4": 1241
+  "1": 1771,
+  "2": 6651,
+  "3": 3256,
+  "4": 1493
  },
  "bySection": {
   "foundation": 794,
   "a1": 2753,
   "a2": 2795,
   "b1": 3434,
-  "b2": 1116
+  "b2": 3395
  },
  "units": [
   {
@@ -1264,6 +1264,230 @@
     "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 248–252",
     "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 275–279"
    ]
+  },
+  {
+   "id": "b211",
+   "title": "The one whose…",
+   "activities": 8,
+   "exercises": 114,
+   "words": 12,
+   "videos": 1,
+   "sources": [
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 410–417"
+   ]
+  },
+  {
+   "id": "b212",
+   "title": "What matters is…",
+   "activities": 8,
+   "exercises": 115,
+   "words": 12,
+   "videos": 1,
+   "sources": [
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 339–341"
+   ]
+  },
+  {
+   "id": "b213",
+   "title": "Passive or se?",
+   "activities": 8,
+   "exercises": 113,
+   "words": 12,
+   "videos": 1,
+   "sources": [
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 210–220"
+   ]
+  },
+  {
+   "id": "b214",
+   "title": "Verbs and their prepositions",
+   "activities": 8,
+   "exercises": 114,
+   "words": 12,
+   "videos": 1,
+   "sources": [
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 476–481"
+   ]
+  },
+  {
+   "id": "b215",
+   "title": "Adjectives that move",
+   "activities": 8,
+   "exercises": 114,
+   "words": 12,
+   "videos": 1,
+   "sources": [
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 353–361"
+   ]
+  },
+  {
+   "id": "b216",
+   "title": "Small words, big nuance",
+   "activities": 9,
+   "exercises": 115,
+   "words": 12,
+   "videos": 1,
+   "sources": [
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 440–454"
+   ]
+  },
+  {
+   "id": "b217",
+   "title": "Formal and informal",
+   "activities": 9,
+   "exercises": 119,
+   "words": 12,
+   "videos": 2,
+   "sources": [
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 371–377"
+   ]
+  },
+  {
+   "id": "b218",
+   "title": "Accents of the Spanish-speaking world",
+   "activities": 9,
+   "exercises": 112,
+   "words": 12,
+   "videos": 2,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 18–28",
+    "RAE and ASALE, Diccionario panhispánico de dudas, voseo, seseo, yeísmo, s, vosotros"
+   ]
+  },
+  {
+   "id": "b219",
+   "title": "A lecture",
+   "activities": 7,
+   "exercises": 112,
+   "words": 13,
+   "videos": 2,
+   "sources": [
+    "Instituto Cervantes, Plan curricular (C1–C2), Tácticas y estrategias pragmáticas 1.2"
+   ]
+  },
+  {
+   "id": "b220",
+   "title": "Weighing evidence",
+   "activities": 9,
+   "exercises": 112,
+   "words": 12,
+   "videos": 2,
+   "sources": [
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 124–141"
+   ]
+  },
+  {
+   "id": "b221",
+   "title": "A debate",
+   "activities": 7,
+   "exercises": 120,
+   "words": 12,
+   "videos": 1,
+   "sources": [
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 253–258"
+   ]
+  },
+  {
+   "id": "b222",
+   "title": "Negotiating",
+   "activities": 7,
+   "exercises": 123,
+   "words": 13,
+   "videos": 1,
+   "sources": [
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 248–258"
+   ]
+  },
+  {
+   "id": "b223",
+   "title": "An opinion piece",
+   "activities": 7,
+   "exercises": 116,
+   "words": 13,
+   "videos": 1,
+   "sources": [
+    "Instituto Cervantes, Plan curricular (C1–C2), Géneros discursivos inventory",
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 210–220"
+   ]
+  },
+  {
+   "id": "b224",
+   "title": "A short story",
+   "activities": 7,
+   "exercises": 114,
+   "words": 12,
+   "videos": 1,
+   "sources": [
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 107–115"
+   ]
+  },
+  {
+   "id": "b225",
+   "title": "Work and economy",
+   "activities": 8,
+   "exercises": 115,
+   "words": 12,
+   "videos": 1,
+   "sources": [
+    "Instituto Cervantes, Plan curricular (C1–C2), Nociones específicas 7.5"
+   ]
+  },
+  {
+   "id": "b226",
+   "title": "Technology and society",
+   "activities": 9,
+   "exercises": 115,
+   "words": 12,
+   "videos": 1,
+   "sources": [
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 178–187",
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 253–258"
+   ]
+  },
+  {
+   "id": "b227",
+   "title": "Art and film",
+   "activities": 9,
+   "exercises": 114,
+   "words": 12,
+   "videos": 1,
+   "sources": [
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 403–417"
+   ]
+  },
+  {
+   "id": "b228",
+   "title": "History and memory",
+   "activities": 9,
+   "exercises": 109,
+   "words": 12,
+   "videos": 1,
+   "sources": [
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 187–192",
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 210–217"
+   ]
+  },
+  {
+   "id": "b229",
+   "title": "Humour and idioms",
+   "activities": 9,
+   "exercises": 112,
+   "words": 13,
+   "videos": 2,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 710–720"
+   ]
+  },
+  {
+   "id": "b230",
+   "title": "B2 summit",
+   "activities": 9,
+   "exercises": 101,
+   "words": 9,
+   "videos": 1,
+   "sources": [
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 248–258"
+   ]
   }
  ],
  "concepts": [
@@ -1322,7 +1546,9 @@
    "needs": [
     "vowels"
    ],
-   "usedBy": []
+   "usedBy": [
+    "b218 onesound"
+   ]
   },
   {
    "id": "stress",
@@ -1449,7 +1675,13 @@
     "a216 isimo",
     "a225 whichother",
     "b117 serpassive",
-    "b120 waymade"
+    "b120 waymade",
+    "b211 cuyoagree",
+    "b212 loadjque",
+    "b213 serpaper",
+    "b215 granadj",
+    "b215 adjmeaning",
+    "b215 adjextra"
    ]
   },
   {
@@ -1503,7 +1735,9 @@
     "a115 steps",
     "a118 forme",
     "a219 ustedcmd",
-    "b127 mailopen"
+    "b127 mailopen",
+    "b217 regdress",
+    "b218 vosforms"
    ]
   },
   {
@@ -1758,7 +1992,8 @@
    ],
    "usedBy": [
     "a211 setscene",
-    "a215 morethan"
+    "a215 morethan",
+    "b215 granadj"
    ]
   },
   {
@@ -1904,7 +2139,8 @@
    ],
    "usedBy": [
     "b115 loquerel",
-    "b120 waykind"
+    "b120 waykind",
+    "b212 loadj"
    ]
   },
   {
@@ -2162,7 +2398,8 @@
     "a225 eachother",
     "b114 norefl",
     "b118 turnponer",
-    "b124 withse"
+    "b124 withse",
+    "b213 unoself"
    ]
   },
   {
@@ -2364,7 +2601,9 @@
     "a119 quien",
     "b115 relprep",
     "b116 indqword",
-    "b124 verbsmall"
+    "b124 verbsmall",
+    "b214 verbprep",
+    "b214 prepfront"
    ]
   },
   {
@@ -2452,7 +2691,8 @@
     "a202 meyou",
     "a217 unknownwho",
     "b113 certaina",
-    "b123 homesick"
+    "b123 homesick",
+    "b213 seperson"
    ]
   },
   {
@@ -2540,7 +2780,10 @@
     "b120 waykind",
     "b122 whosays",
     "b129 saidthat",
-    "b132 arguewhy"
+    "b132 arguewhy",
+    "b214 prepque",
+    "b228 memorysrc",
+    "b230 carrypoint"
    ]
   },
   {
@@ -2677,7 +2920,11 @@
     "a222 secancel",
     "a226 separts",
     "b122 whosays",
-    "b126 customs"
+    "b126 customs",
+    "b213 whichvoice",
+    "b213 theyunknown",
+    "b213 unoself",
+    "b213 seperson"
    ]
   },
   {
@@ -2924,7 +3171,9 @@
     "b123 homesick",
     "b124 caerbien",
     "b130 accidentagree",
-    "b131 idiomgive"
+    "b131 idiomgive",
+    "b227 bestpart",
+    "b229 gotit"
    ]
   },
   {
@@ -2938,7 +3187,9 @@
    "usedBy": [
     "b120 waylike",
     "b122 newsreact",
-    "b132 arguewhy"
+    "b132 arguewhy",
+    "b227 judgework",
+    "b229 gotit"
    ]
   },
   {
@@ -2949,7 +3200,9 @@
     "likegustar",
     "forme"
    ],
-   "usedBy": []
+   "usedBy": [
+    "b212 siquefocus"
+   ]
   },
   {
    "id": "pastar",
@@ -3011,7 +3264,8 @@
     "a207 stayed",
     "a213 viewpoint",
     "b117 serpassive",
-    "b204 impsubjodd"
+    "b204 impsubjodd",
+    "b213 serpaper"
    ]
   },
   {
@@ -3091,7 +3345,8 @@
     "b101 hadorder",
     "b102 vivid",
     "b129 keepmatter",
-    "b129 timelinks"
+    "b129 timelinks",
+    "b219 talkmap"
    ]
   },
   {
@@ -3149,7 +3404,8 @@
     "a228 triptell",
     "b101 hadhappened",
     "b102 pastprog",
-    "b105 wouldform"
+    "b105 wouldform",
+    "b228 memorysrc"
    ]
   },
   {
@@ -3174,7 +3430,8 @@
    ],
    "usedBy": [
     "a214 everyet",
-    "b121 keepdoing"
+    "b121 keepdoing",
+    "b226 techchange"
    ]
   },
   {
@@ -3231,7 +3488,8 @@
    "usedBy": [
     "a212 wasdoing",
     "a212 mientraspast",
-    "a213 turnsense"
+    "a213 turnsense",
+    "b224 taleturn"
    ]
   },
   {
@@ -3274,7 +3532,8 @@
     "a213 viewpoint",
     "b103 refusefail",
     "b112 whenreal",
-    "b123 mypath"
+    "b123 mypath",
+    "b224 taleset"
    ]
   },
   {
@@ -3301,7 +3560,8 @@
    "usedBy": [
     "b101 hadorder",
     "b103 limits",
-    "b129 tensejob"
+    "b129 tensejob",
+    "b220 sourceword"
    ]
   },
   {
@@ -3318,7 +3578,8 @@
     "b101 hadhappened",
     "b201 futperf",
     "b202 condperf",
-    "b203 hayaform"
+    "b203 hayaform",
+    "b226 techchange"
    ]
   },
   {
@@ -3334,7 +3595,8 @@
     "b120 waymade",
     "b201 futperf",
     "b202 condperf",
-    "b203 hayaform"
+    "b203 hayaform",
+    "b213 serpaper"
    ]
   },
   {
@@ -3347,7 +3609,10 @@
     "thennow"
    ],
    "usedBy": [
-    "b101 hadwords"
+    "b101 hadwords",
+    "b216 yajobs",
+    "b216 yanoaun",
+    "b216 evenhasta"
    ]
   },
   {
@@ -3409,7 +3674,8 @@
     "superl"
    ],
    "usedBy": [
-    "b126 mostof"
+    "b126 mostof",
+    "b227 bestpart"
    ]
   },
   {
@@ -3472,7 +3738,8 @@
     "a218 porswap",
     "a218 porfixed",
     "b117 byagent",
-    "b125 causenoun"
+    "b125 causenoun",
+    "b220 linkcause"
    ]
   },
   {
@@ -3518,7 +3785,9 @@
    ],
    "usedBy": [
     "a219 ustedcmd",
-    "b106 ifresult"
+    "b106 ifresult",
+    "b217 treatkeep",
+    "b218 vosforms"
    ]
   },
   {
@@ -3531,7 +3800,8 @@
     "keepsound"
    ],
    "usedBy": [
-    "a219 nocmd"
+    "a219 nocmd",
+    "b217 treatkeep"
    ]
   },
   {
@@ -3644,7 +3914,8 @@
     "meyou"
    ],
    "usedBy": [
-    "b130 accidentse"
+    "b130 accidentse",
+    "b213 theyunknown"
    ]
   },
   {
@@ -3657,7 +3928,8 @@
    ],
    "usedBy": [
     "a222 askfix",
-    "b130 accidentse"
+    "b130 accidentse",
+    "b213 whichvoice"
    ]
   },
   {
@@ -3912,7 +4184,10 @@
     "b101 hadorder",
     "b101 hadwords",
     "b206 ifhad",
-    "b208 backstep"
+    "b208 backstep",
+    "b224 taleset",
+    "b228 beenmade",
+    "b230 imagout"
    ]
   },
   {
@@ -3925,7 +4200,8 @@
     "viewpoint"
    ],
    "usedBy": [
-    "b102 vivid"
+    "b102 vivid",
+    "b228 timechain"
    ]
   },
   {
@@ -3936,7 +4212,9 @@
     "hadhappened",
     "everyet"
    ],
-   "usedBy": []
+   "usedBy": [
+    "b216 yajobs"
+   ]
   },
   {
    "id": "pastprog",
@@ -3973,7 +4251,9 @@
     "inorder",
     "hadorder"
    ],
-   "usedBy": []
+   "usedBy": [
+    "b228 storypres"
+   ]
   },
   {
    "id": "hadto",
@@ -4079,7 +4359,8 @@
     "b202 condperf",
     "b206 hadresult",
     "b207 asif",
-    "b208 backstep"
+    "b208 backstep",
+    "b222 dealoffer"
    ]
   },
   {
@@ -4092,7 +4373,13 @@
     "askfix"
    ],
    "usedBy": [
-    "b202 regretperf"
+    "b202 regretperf",
+    "b216 pueses",
+    "b217 regdress",
+    "b217 askweight",
+    "b221 debatefloor",
+    "b222 dealoffer",
+    "b225 worklife"
    ]
   },
   {
@@ -4105,7 +4392,8 @@
    "usedBy": [
     "b105 inyourplace",
     "b202 otherpath",
-    "b205 ifunreal"
+    "b205 ifunreal",
+    "b230 imagout"
    ]
   },
   {
@@ -4134,7 +4422,8 @@
     "b205 realunreal",
     "b206 ifhad",
     "b207 asif",
-    "b210 condition"
+    "b210 condition",
+    "b222 dealif"
    ]
   },
   {
@@ -4148,7 +4437,8 @@
    ],
    "usedBy": [
     "b106 ifnot",
-    "b205 realunreal"
+    "b205 realunreal",
+    "b230 imagout"
    ]
   },
   {
@@ -4173,7 +4463,9 @@
     "b107 subjstem",
     "b107 subjsix",
     "b107 wishque",
-    "b204 impsubjform"
+    "b204 impsubjform",
+    "b220 maybeque",
+    "b222 dealif"
    ]
   },
   {
@@ -4219,7 +4511,8 @@
     "b204 pastwish",
     "b207 threewish",
     "b208 reportcmd",
-    "b210 purpose"
+    "b210 purpose",
+    "b226 hopedoubt"
    ]
   },
   {
@@ -4235,7 +4528,8 @@
     "b108 reactque",
     "b108 feelinf",
     "b203 hayafeel",
-    "b204 pastview"
+    "b204 pastview",
+    "b214 prepque"
    ]
   },
   {
@@ -4281,7 +4575,9 @@
     "b109 sureind",
     "b109 maybetwo",
     "b203 hayadoubt",
-    "b204 pastview"
+    "b204 pastview",
+    "b226 hopedoubt",
+    "b226 notthat"
    ]
   },
   {
@@ -4292,7 +4588,10 @@
     "nocreo"
    ],
    "usedBy": [
-    "b203 hayadoubt"
+    "b203 hayadoubt",
+    "b220 provenque",
+    "b221 debatenot",
+    "b226 hopedoubt"
    ]
   },
   {
@@ -4304,7 +4603,8 @@
    ],
    "usedBy": [
     "b110 impfact",
-    "b209 evenif"
+    "b209 evenif",
+    "b220 provenque"
    ]
   },
   {
@@ -4314,7 +4614,10 @@
    "needs": [
     "nocreo"
    ],
-   "usedBy": []
+   "usedBy": [
+    "b220 sourceword",
+    "b220 maybeque"
+   ]
   },
   {
    "id": "impque",
@@ -4338,7 +4641,9 @@
    "needs": [
     "impque"
    ],
-   "usedBy": []
+   "usedBy": [
+    "b223 opimp"
+   ]
   },
   {
    "id": "impfact",
@@ -4359,7 +4664,8 @@
     "towhom"
    ],
    "usedBy": [
-    "b204 pastwish"
+    "b204 pastwish",
+    "b227 tunedrec"
    ]
   },
   {
@@ -4408,7 +4714,8 @@
     "b112 untilafter",
     "b112 beforeque",
     "b201 bythen",
-    "b203 hayaorpres"
+    "b203 hayaorpres",
+    "b226 pacewith"
    ]
   },
   {
@@ -4419,7 +4726,9 @@
     "whenfuture",
     "turnsense"
    ],
-   "usedBy": []
+   "usedBy": [
+    "b226 pacewith"
+   ]
   },
   {
    "id": "untilafter",
@@ -4449,7 +4758,8 @@
    ],
    "usedBy": [
     "b113 nonerel",
-    "b113 knownrel"
+    "b113 knownrel",
+    "b227 tunedrec"
    ]
   },
   {
@@ -4544,7 +4854,10 @@
     "b115 relprep",
     "b115 loquerel",
     "b115 theonewho",
-    "b115 relcomma"
+    "b115 relcomma",
+    "b211 cuyoagree",
+    "b211 relregister",
+    "b227 describework"
    ]
   },
   {
@@ -4556,7 +4869,13 @@
     "prepq",
     "quien"
    ],
-   "usedBy": []
+   "usedBy": [
+    "b211 cuyoprep",
+    "b211 elcualrel",
+    "b212 cleftwho",
+    "b214 prepfront",
+    "b227 describework"
+   ]
   },
   {
    "id": "loquerel",
@@ -4566,7 +4885,13 @@
     "relque",
     "neuter"
    ],
-   "usedBy": []
+   "usedBy": [
+    "b211 wholeidea",
+    "b212 loadj",
+    "b212 cleftlo",
+    "b219 talkstress",
+    "b227 bestpart"
+   ]
   },
   {
    "id": "theonewho",
@@ -4576,7 +4901,10 @@
     "relque",
     "theone"
    ],
-   "usedBy": []
+   "usedBy": [
+    "b212 cleftwho",
+    "b227 describework"
+   ]
   },
   {
    "id": "relcomma",
@@ -4585,7 +4913,12 @@
    "needs": [
     "relque"
    ],
-   "usedBy": []
+   "usedBy": [
+    "b211 cuyoagree",
+    "b211 elcualrel",
+    "b211 wholeidea",
+    "b215 adjextra"
+   ]
   },
   {
    "id": "indqsi",
@@ -4643,7 +4976,8 @@
    ],
    "usedBy": [
     "b117 byagent",
-    "b117 eventresult"
+    "b117 eventresult",
+    "b228 beenmade"
    ]
   },
   {
@@ -4655,7 +4989,8 @@
     "porcause"
    ],
    "usedBy": [
-    "b117 passivereg"
+    "b117 passivereg",
+    "b228 beenmade"
    ]
   },
   {
@@ -4678,7 +5013,9 @@
     "sebuilt",
     "byagent"
    ],
-   "usedBy": []
+   "usedBy": [
+    "b223 opimp"
+   ]
   },
   {
    "id": "eventresult",
@@ -4687,7 +5024,9 @@
    "needs": [
     "serpassive"
    ],
-   "usedBy": []
+   "usedBy": [
+    "b227 judgework"
+   ]
   },
   {
    "id": "turnponer",
@@ -4710,7 +5049,9 @@
    "needs": [
     "turnponer"
    ],
-   "usedBy": []
+   "usedBy": [
+    "b226 techchange"
+   ]
   },
   {
    "id": "turnhacer",
@@ -4751,7 +5092,8 @@
     "join"
    ],
    "usedBy": [
-    "b119 contrastlink"
+    "b119 contrastlink",
+    "b223 opopen"
    ]
   },
   {
@@ -4770,7 +5112,9 @@
    "needs": [
     "agreeing"
    ],
-   "usedBy": []
+   "usedBy": [
+    "b223 oporder"
+   ]
   },
   {
    "id": "aunquefact",
@@ -4779,7 +5123,10 @@
    "needs": [
     "join"
    ],
-   "usedBy": []
+   "usedBy": [
+    "b221 debategive",
+    "b230 finestance"
+   ]
   },
   {
    "id": "contrastlink",
@@ -4789,7 +5136,10 @@
     "mientraspast",
     "howeverlink"
    ],
-   "usedBy": []
+   "usedBy": [
+    "b225 worktrend",
+    "b226 notthat"
+   ]
   },
   {
    "id": "wayuse",
@@ -4895,7 +5245,9 @@
     "sesign"
    ],
    "usedBy": [
-    "b122 checkit"
+    "b122 checkit",
+    "b228 memorysrc",
+    "b230 carrypoint"
    ]
   },
   {
@@ -4906,7 +5258,9 @@
     "presentuse",
     "pastar"
    ],
-   "usedBy": []
+   "usedBy": [
+    "b228 storypres"
+   ]
   },
   {
    "id": "newsreact",
@@ -4937,7 +5291,8 @@
     "nocmd"
    ],
    "usedBy": [
-    "b123 mygoals"
+    "b123 mygoals",
+    "b222 dealswap"
    ]
   },
   {
@@ -5023,7 +5378,8 @@
    ],
    "usedBy": [
     "b125 thankblame",
-    "b125 comofirst"
+    "b125 comofirst",
+    "b228 timechain"
    ]
   },
   {
@@ -5152,7 +5508,9 @@
     "gistfirst",
     "cognates"
    ],
-   "usedBy": []
+   "usedBy": [
+    "b229 twosenses"
+   ]
   },
   {
    "id": "winetime",
@@ -5183,7 +5541,9 @@
     "inorder",
     "triptell"
    ],
-   "usedBy": []
+   "usedBy": [
+    "b230 carrypoint"
+   ]
   },
   {
    "id": "tensejob",
@@ -5195,7 +5555,8 @@
     "habia"
    ],
    "usedBy": [
-    "b129 saidthat"
+    "b129 saidthat",
+    "b224 taleend"
    ]
   },
   {
@@ -5206,7 +5567,9 @@
     "inorder",
     "mientraspast"
    ],
-   "usedBy": []
+   "usedBy": [
+    "b228 timechain"
+   ]
   },
   {
    "id": "saidthat",
@@ -5216,7 +5579,9 @@
     "saythat",
     "tensejob"
    ],
-   "usedBy": []
+   "usedBy": [
+    "b224 taledash"
+   ]
   },
   {
    "id": "accidentse",
@@ -5262,7 +5627,8 @@
     "solve"
    ],
    "usedBy": [
-    "b132 solvedeal"
+    "b132 solvedeal",
+    "b222 dealclose"
    ]
   },
   {
@@ -5277,7 +5643,9 @@
     "b131 idiomgive",
     "b131 idiomthrow",
     "b131 idiombody",
-    "b131 idiomplace"
+    "b131 idiomplace",
+    "b225 worknouns",
+    "b229 idiompic"
    ]
   },
   {
@@ -5307,7 +5675,9 @@
    "needs": [
     "idiomwhole"
    ],
-   "usedBy": []
+   "usedBy": [
+    "b229 idiompic"
+   ]
   },
   {
    "id": "idiomplace",
@@ -5316,7 +5686,9 @@
    "needs": [
     "idiomwhole"
    ],
-   "usedBy": []
+   "usedBy": [
+    "b229 idiomfit"
+   ]
   },
   {
    "id": "weighup",
@@ -5349,7 +5721,11 @@
     "reason",
     "saythat"
    ],
-   "usedBy": []
+   "usedBy": [
+    "b221 debategive",
+    "b223 opthesis",
+    "b230 finestance"
+   ]
   },
   {
    "id": "futperf",
@@ -5811,15 +6187,980 @@
     "condition"
    ],
    "usedBy": []
+  },
+  {
+   "id": "cuyoagree",
+   "name": "cuyo, cuya, cuyos, cuyas",
+   "introduced": "b211",
+   "needs": [
+    "relque",
+    "relcomma",
+    "agree"
+   ],
+   "usedBy": [
+    "b211 cuyoprep",
+    "b211 relregister"
+   ]
+  },
+  {
+   "id": "cuyoprep",
+   "name": "A preposition before cuyo",
+   "introduced": "b211",
+   "needs": [
+    "cuyoagree",
+    "relprep"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "elcualrel",
+   "name": "el cual, la cual",
+   "introduced": "b211",
+   "needs": [
+    "relprep",
+    "relcomma"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "wholeidea",
+   "name": "lo cual",
+   "introduced": "b211",
+   "needs": [
+    "loquerel",
+    "relcomma"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "relregister",
+   "name": "The written way, the spoken way",
+   "introduced": "b211",
+   "needs": [
+    "cuyoagree",
+    "relque"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "loadj",
+   "name": "lo bueno, lo raro",
+   "introduced": "b212",
+   "needs": [
+    "neuter",
+    "loquerel"
+   ],
+   "usedBy": [
+    "b212 loadjque"
+   ]
+  },
+  {
+   "id": "loadjque",
+   "name": "lo cansada que estoy",
+   "introduced": "b212",
+   "needs": [
+    "loadj",
+    "agree"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "cleftlo",
+   "name": "Lo que… es…",
+   "introduced": "b212",
+   "needs": [
+    "loquerel"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "cleftwho",
+   "name": "Fue ella quien…",
+   "introduced": "b212",
+   "needs": [
+    "theonewho",
+    "relprep"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "siquefocus",
+   "name": "sí que",
+   "introduced": "b212",
+   "needs": [
+    "amitoo"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "whichvoice",
+   "name": "Four ways not to say who",
+   "introduced": "b213",
+   "needs": [
+    "sesign",
+    "secancel"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "serpaper",
+   "name": "fue + participle, for the page",
+   "introduced": "b213",
+   "needs": [
+    "oddparts",
+    "wentwas",
+    "agree"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "theyunknown",
+   "name": "They, whoever they are",
+   "introduced": "b213",
+   "needs": [
+    "sesign",
+    "lostrobbed"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "unoself",
+   "name": "uno, una",
+   "introduced": "b213",
+   "needs": [
+    "sesign",
+    "reflexive"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "seperson",
+   "name": "se with people",
+   "introduced": "b213",
+   "needs": [
+    "sesign",
+    "personala"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "verbprep",
+   "name": "The preposition belongs to the verb",
+   "introduced": "b214",
+   "needs": [
+    "prepq"
+   ],
+   "usedBy": [
+    "b214 prepque",
+    "b214 prepfront",
+    "b214 prepshift"
+   ]
+  },
+  {
+   "id": "prepque",
+   "name": "de que, en que, con que",
+   "introduced": "b214",
+   "needs": [
+    "verbprep",
+    "gladque",
+    "saythat"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "prepfront",
+   "name": "¿De qué depende?",
+   "introduced": "b214",
+   "needs": [
+    "verbprep",
+    "prepq",
+    "relprep"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "prepshift",
+   "name": "New preposition, new meaning",
+   "introduced": "b214",
+   "needs": [
+    "verbprep"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "granadj",
+   "name": "gran or grande",
+   "introduced": "b215",
+   "needs": [
+    "agree",
+    "describe"
+   ],
+   "usedBy": [
+    "b215 adjmeaning"
+   ]
+  },
+  {
+   "id": "adjmeaning",
+   "name": "Before or after: two meanings",
+   "introduced": "b215",
+   "needs": [
+    "granadj",
+    "agree"
+   ],
+   "usedBy": [
+    "b215 adjstack"
+   ]
+  },
+  {
+   "id": "adjextra",
+   "name": "Tell it apart, or paint it",
+   "introduced": "b215",
+   "needs": [
+    "agree",
+    "relcomma"
+   ],
+   "usedBy": [
+    "b215 adjstack"
+   ]
+  },
+  {
+   "id": "adjstack",
+   "name": "Two adjectives, one noun",
+   "introduced": "b215",
+   "needs": [
+    "adjextra",
+    "adjmeaning"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "yajobs",
+   "name": "The many jobs of ya",
+   "introduced": "b216",
+   "needs": [
+    "everyet",
+    "hadwords"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "yanoaun",
+   "name": "Ya no, todavía no",
+   "introduced": "b216",
+   "needs": [
+    "everyet"
+   ],
+   "usedBy": [
+    "b216 aunaccent",
+    "b216 solowhere"
+   ]
+  },
+  {
+   "id": "aunaccent",
+   "name": "Aún or aun",
+   "introduced": "b216",
+   "needs": [
+    "yanoaun"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "evenhasta",
+   "name": "Even and not even",
+   "introduced": "b216",
+   "needs": [
+    "everyet"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "solowhere",
+   "name": "What does solo touch?",
+   "introduced": "b216",
+   "needs": [
+    "yanoaun"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "pueses",
+   "name": "Es que and pues",
+   "introduced": "b216",
+   "needs": [
+    "wouldpolite"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "regdress",
+   "name": "Same message, other clothes",
+   "introduced": "b217",
+   "needs": [
+    "register",
+    "wouldpolite"
+   ],
+   "usedBy": [
+    "b217 treatkeep",
+    "b217 askweight",
+    "b217 sorryweight",
+    "b217 twinwords"
+   ]
+  },
+  {
+   "id": "treatkeep",
+   "name": "Stay with tú or with usted",
+   "introduced": "b217",
+   "needs": [
+    "regdress",
+    "ustedcmd",
+    "tucmd"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "askweight",
+   "name": "How heavy is the request?",
+   "introduced": "b217",
+   "needs": [
+    "regdress",
+    "wouldpolite"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "sorryweight",
+   "name": "Small sorry, big sorry",
+   "introduced": "b217",
+   "needs": [
+    "regdress"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "twinwords",
+   "name": "Everyday words and their formal twins",
+   "introduced": "b217",
+   "needs": [
+    "regdress"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "vosforms",
+   "name": "Vos: tenés, sos, vení",
+   "introduced": "b218",
+   "needs": [
+    "register",
+    "tucmd"
+   ],
+   "usedBy": [
+    "b218 vosotrosforms",
+    "b218 localwords"
+   ]
+  },
+  {
+   "id": "vosotrosforms",
+   "name": "Vosotros: tenéis, sois, venid",
+   "introduced": "b218",
+   "needs": [
+    "vosforms"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "onesound",
+   "name": "One sound or two?",
+   "introduced": "b218",
+   "needs": [
+    "letters"
+   ],
+   "usedBy": [
+    "b218 lightsounds"
+   ]
+  },
+  {
+   "id": "lightsounds",
+   "name": "The quiet s, and ll like y",
+   "introduced": "b218",
+   "needs": [
+    "onesound"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "localwords",
+   "name": "Same thing, other word",
+   "introduced": "b218",
+   "needs": [
+    "vosforms"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "talkmap",
+   "name": "Words that show the way",
+   "introduced": "b219",
+   "needs": [
+    "inorder"
+   ],
+   "usedBy": [
+    "b219 talkstress",
+    "b219 nounstyle",
+    "b219 shortnotes"
+   ]
+  },
+  {
+   "id": "talkstress",
+   "name": "Write this down!",
+   "introduced": "b219",
+   "needs": [
+    "talkmap",
+    "loquerel"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "nounstyle",
+   "name": "From verb to noun",
+   "introduced": "b219",
+   "needs": [
+    "talkmap"
+   ],
+   "usedBy": [
+    "b219 nounread",
+    "b219 shortnotes"
+   ]
+  },
+  {
+   "id": "nounread",
+   "name": "Unpack the noun",
+   "introduced": "b219",
+   "needs": [
+    "nounstyle"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "shortnotes",
+   "name": "Notes, not sentences",
+   "introduced": "b219",
+   "needs": [
+    "talkmap",
+    "nounstyle"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "sourceword",
+   "name": "Who says so?",
+   "introduced": "b220",
+   "needs": [
+    "viewpoint",
+    "maybetwo"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "maybeque",
+   "name": "Puede que + subjunctive",
+   "introduced": "b220",
+   "needs": [
+    "subjform",
+    "maybetwo"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "provenque",
+   "name": "Proven, or not proven",
+   "introduced": "b220",
+   "needs": [
+    "sureind",
+    "denyque"
+   ],
+   "usedBy": [
+    "b220 studycheck"
+   ]
+  },
+  {
+   "id": "linkcause",
+   "name": "Together, or because?",
+   "introduced": "b220",
+   "needs": [
+    "porcause"
+   ],
+   "usedBy": [
+    "b220 studycheck"
+   ]
+  },
+  {
+   "id": "studycheck",
+   "name": "Questions for a study",
+   "introduced": "b220",
+   "needs": [
+    "provenque",
+    "linkcause"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "debategive",
+   "name": "Concede, then answer",
+   "introduced": "b221",
+   "needs": [
+    "aunquefact",
+    "arguewhy"
+   ],
+   "usedBy": [
+    "b221 debatenot"
+   ]
+  },
+  {
+   "id": "debatenot",
+   "name": "No es que…, sino que…",
+   "introduced": "b221",
+   "needs": [
+    "debategive",
+    "denyque"
+   ],
+   "usedBy": [
+    "b221 debatestill"
+   ]
+  },
+  {
+   "id": "debatestill",
+   "name": "Eso no quita que…",
+   "introduced": "b221",
+   "needs": [
+    "debatenot"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "debatefloor",
+   "name": "Taking and keeping the floor",
+   "introduced": "b221",
+   "needs": [
+    "wouldpolite"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "dealif",
+   "name": "Siempre que, siempre y cuando",
+   "introduced": "b222",
+   "needs": [
+    "subjform",
+    "ifpresent"
+   ],
+   "usedBy": [
+    "b222 dealtwo",
+    "b222 dealswap"
+   ]
+  },
+  {
+   "id": "dealtwo",
+   "name": "Siempre que: two meanings",
+   "introduced": "b222",
+   "needs": [
+    "dealif"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "dealswap",
+   "name": "A cambio de",
+   "introduced": "b222",
+   "needs": [
+    "dealif",
+    "paraque"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "dealoffer",
+   "name": "Offers that leave room",
+   "introduced": "b222",
+   "needs": [
+    "wouldform",
+    "wouldpolite"
+   ],
+   "usedBy": [
+    "b222 dealclose"
+   ]
+  },
+  {
+   "id": "dealclose",
+   "name": "Closing the deal",
+   "introduced": "b222",
+   "needs": [
+    "dealoffer",
+    "fairdeal"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "opthesis",
+   "name": "The thesis",
+   "introduced": "b223",
+   "needs": [
+    "arguewhy"
+   ],
+   "usedBy": [
+    "b223 oporder"
+   ]
+  },
+  {
+   "id": "oporder",
+   "name": "Putting arguments in order",
+   "introduced": "b223",
+   "needs": [
+    "opthesis",
+    "addlink"
+   ],
+   "usedBy": [
+    "b223 opopen",
+    "b223 opclose"
+   ]
+  },
+  {
+   "id": "opopen",
+   "name": "How a paragraph opens",
+   "introduced": "b223",
+   "needs": [
+    "oporder",
+    "howeverlink"
+   ],
+   "usedBy": [
+    "b223 opimp"
+   ]
+  },
+  {
+   "id": "opimp",
+   "name": "An impersonal voice",
+   "introduced": "b223",
+   "needs": [
+    "opopen",
+    "impinf",
+    "passivereg"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "opclose",
+   "name": "The conclusion",
+   "introduced": "b223",
+   "needs": [
+    "oporder"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "taleset",
+   "name": "The scene and its past",
+   "introduced": "b224",
+   "needs": [
+    "hadhappened",
+    "turnsense"
+   ],
+   "usedBy": [
+    "b224 taleturn"
+   ]
+  },
+  {
+   "id": "taleturn",
+   "name": "The turning point",
+   "introduced": "b224",
+   "needs": [
+    "taleset",
+    "backevent"
+   ],
+   "usedBy": [
+    "b224 taleend"
+   ]
+  },
+  {
+   "id": "taledash",
+   "name": "The raya",
+   "introduced": "b224",
+   "needs": [
+    "saidthat"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "taleend",
+   "name": "The ending",
+   "introduced": "b224",
+   "needs": [
+    "taleturn",
+    "tensejob"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "worknouns",
+   "name": "Words that go together",
+   "introduced": "b225",
+   "needs": [
+    "idiomwhole"
+   ],
+   "usedBy": [
+    "b225 workpay",
+    "b225 worklife"
+   ]
+  },
+  {
+   "id": "workpay",
+   "name": "Pay and the end of the month",
+   "introduced": "b225",
+   "needs": [
+    "worknouns"
+   ],
+   "usedBy": [
+    "b225 worktrend"
+   ]
+  },
+  {
+   "id": "worktrend",
+   "name": "Up, down, and by how much",
+   "introduced": "b225",
+   "needs": [
+    "workpay",
+    "contrastlink"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "worklife",
+   "name": "Conditions",
+   "introduced": "b225",
+   "needs": [
+    "worknouns",
+    "wouldpolite"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "techchange",
+   "name": "What has changed so far",
+   "introduced": "b226",
+   "needs": [
+    "hasdone",
+    "turnvolver",
+    "thennow"
+   ],
+   "usedBy": [
+    "b226 pacewith"
+   ]
+  },
+  {
+   "id": "pacewith",
+   "name": "A medida que: two changes at once",
+   "introduced": "b226",
+   "needs": [
+    "techchange",
+    "whenfuture",
+    "whenreal"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "hopedoubt",
+   "name": "Hopes and doubts",
+   "introduced": "b226",
+   "needs": [
+    "wishque",
+    "nocreo",
+    "denyque"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "notthat",
+   "name": "It’s not that…, it’s that…",
+   "introduced": "b226",
+   "needs": [
+    "nocreo",
+    "contrastlink"
+   ],
+   "usedBy": [
+    "b230 finestance"
+   ]
+  },
+  {
+   "id": "judgework",
+   "name": "Does it work?",
+   "introduced": "b227",
+   "needs": [
+    "seemto",
+    "eventresult"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "describework",
+   "name": "A whole film in one sentence",
+   "introduced": "b227",
+   "needs": [
+    "relque",
+    "relprep",
+    "theonewho"
+   ],
+   "usedBy": [
+    "b227 tunedrec"
+   ]
+  },
+  {
+   "id": "bestpart",
+   "name": "Point at the best part",
+   "introduced": "b227",
+   "needs": [
+    "loquerel",
+    "likegustar",
+    "bestworst"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "tunedrec",
+   "name": "A recommendation that fits",
+   "introduced": "b227",
+   "needs": [
+    "describework",
+    "unknownrel",
+    "adviceque"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "beenmade",
+   "name": "había sido + -ado",
+   "introduced": "b228",
+   "needs": [
+    "hadhappened",
+    "serpassive",
+    "byagent"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "timechain",
+   "name": "A chain of events",
+   "introduced": "b228",
+   "needs": [
+    "hadorder",
+    "timelinks",
+    "causenoun"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "memorysrc",
+   "name": "Memory or document?",
+   "introduced": "b228",
+   "needs": [
+    "whosays",
+    "saythat",
+    "usedto"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "storypres",
+   "name": "The present that tells the past",
+   "introduced": "b228",
+   "needs": [
+    "headline",
+    "vivid"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "twosenses",
+   "name": "One word, two meanings",
+   "introduced": "b229",
+   "needs": [
+    "guessword"
+   ],
+   "usedBy": [
+    "b229 gotit"
+   ]
+  },
+  {
+   "id": "gotit",
+   "name": "Getting it, or not",
+   "introduced": "b229",
+   "needs": [
+    "likegustar",
+    "seemto",
+    "twosenses"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "idiompic",
+   "name": "Idioms with a picture",
+   "introduced": "b229",
+   "needs": [
+    "idiomwhole",
+    "idiombody"
+   ],
+   "usedBy": [
+    "b229 idiomfit"
+   ]
+  },
+  {
+   "id": "idiomfit",
+   "name": "The right idiom for the right person",
+   "introduced": "b229",
+   "needs": [
+    "idiompic",
+    "idiomplace"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "carrypoint",
+   "name": "Carry a point into your own text",
+   "introduced": "b230",
+   "needs": [
+    "keepmatter",
+    "saythat",
+    "whosays"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "finestance",
+   "name": "A position with conditions",
+   "introduced": "b230",
+   "needs": [
+    "arguewhy",
+    "notthat",
+    "aunquefact"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "imagout",
+   "name": "What would it change?",
+   "introduced": "b230",
+   "needs": [
+    "imagine",
+    "ifresult",
+    "hadhappened"
+   ],
+   "usedBy": []
   }
  ],
  "totals": {
-  "units": 106,
-  "nodes": 768,
-  "exercises": 10892,
-  "onPath": 5537,
-  "words": 1227,
-  "concepts": 365
+  "units": 126,
+  "nodes": 932,
+  "exercises": 13171,
+  "onPath": 6777,
+  "words": 1468,
+  "concepts": 455
  },
  "catalog": {
   "1": {
@@ -5829,17 +7170,17 @@
   },
   "2": {
    "mechanic": "tiles",
-   "items": 1004,
+   "items": 1208,
    "sample": "f1.bye.tilesEs"
   },
   "3": {
    "mechanic": "typed",
-   "items": 1004,
+   "items": 1210,
    "sample": "f1.diego.typeEn"
   },
   "4": {
    "mechanic": "typed",
-   "items": 1004,
+   "items": 1208,
    "sample": "f1.thanks.typeEs"
   },
   "5": {
@@ -5849,7 +7190,7 @@
   },
   "6": {
    "mechanic": "typed",
-   "items": 1227,
+   "items": 1468,
    "sample": "f1.w-por_favor.one"
   },
   "7": {
@@ -5894,7 +7235,7 @@
   },
   "15": {
    "mechanic": "choice",
-   "items": 1228,
+   "items": 1469,
    "sample": "f1.w-hola.mean"
   },
   "16": {
@@ -5909,7 +7250,7 @@
   },
   "18": {
    "mechanic": "choice, match",
-   "items": 23,
+   "items": 32,
    "sample": "f4.w-manzana.def"
   },
   "19": {
@@ -5929,7 +7270,7 @@
   },
   "22": {
    "mechanic": "match",
-   "items": 73,
+   "items": 93,
    "sample": "f1.pairs"
   },
   "23": {
@@ -5959,7 +7300,7 @@
   },
   "28": {
    "mechanic": "match",
-   "items": 33,
+   "items": 53,
    "sample": "f3.grp"
   },
   "29": {
@@ -5974,12 +7315,12 @@
   },
   "31": {
    "mechanic": "typed",
-   "items": 123,
+   "items": 143,
    "sample": "f1.bye.dict"
   },
   "32": {
    "mechanic": "tiles",
-   "items": 1004,
+   "items": 1208,
    "sample": "f1.diego.hearTiles"
   },
   "33": {
@@ -5989,7 +7330,7 @@
   },
   "34": {
    "mechanic": "typed",
-   "items": 7,
+   "items": 8,
    "sample": "f3.notn.hearEn"
   },
   "35": {
@@ -5999,7 +7340,7 @@
   },
   "36": {
    "mechanic": "gaps",
-   "items": 74,
+   "items": 88,
    "sample": "f6.tired.hearPick"
   },
   "37": {
@@ -6014,7 +7355,7 @@
   },
   "39": {
    "mechanic": "choice",
-   "items": 99,
+   "items": 105,
    "sample": "f7.phone"
   },
   "40": {
@@ -6034,7 +7375,7 @@
   },
   "43": {
    "mechanic": "choice",
-   "items": 30,
+   "items": 48,
    "sample": "f1.replyHear"
   },
   "44": {
@@ -6044,7 +7385,7 @@
   },
   "45": {
    "mechanic": "choice",
-   "items": 98,
+   "items": 121,
    "sample": "f8.long"
   },
   "46": {
@@ -6069,7 +7410,7 @@
   },
   "50": {
    "mechanic": "speak",
-   "items": 125,
+   "items": 151,
    "sample": "f3.visit.sayEs"
   },
   "51": {
@@ -6094,7 +7435,7 @@
   },
   "55": {
    "mechanic": "speak",
-   "items": 6,
+   "items": 9,
    "sample": "f7.sayAge"
   },
   "56": {
@@ -6119,17 +7460,17 @@
   },
   "60": {
    "mechanic": "gaps",
-   "items": 105,
+   "items": 117,
    "sample": "f4.g4"
   },
   "61": {
    "mechanic": "gaps",
-   "items": 1005,
+   "items": 1209,
    "sample": "f1.ana.gapPick"
   },
   "62": {
    "mechanic": "gaps",
-   "items": 1020,
+   "items": 1228,
    "sample": "f1.dias.gapType"
   },
   "63": {
@@ -6149,7 +7490,7 @@
   },
   "66": {
    "mechanic": "gaps",
-   "items": 19,
+   "items": 20,
    "sample": "f3.use"
   },
   "67": {
@@ -6164,22 +7505,22 @@
   },
   "69": {
    "mechanic": "gaps",
-   "items": 64,
+   "items": 105,
    "sample": "a102.para"
   },
   "70": {
    "mechanic": "gaps",
-   "items": 1,
+   "items": 2,
    "sample": "f5.polite.audioGap"
   },
   "71": {
    "mechanic": "typed",
-   "items": 89,
+   "items": 90,
    "sample": "f5.c1"
   },
   "72": {
    "mechanic": "choice",
-   "items": 6,
+   "items": 7,
    "sample": "a102.ten"
   },
   "73": {
@@ -6199,7 +7540,7 @@
   },
   "76": {
    "mechanic": "gaps, choice",
-   "items": 41,
+   "items": 42,
    "sample": "f4.ad1"
   },
   "77": {
@@ -6218,8 +7559,8 @@
    "sample": "f5.cas"
   },
   "80": {
-   "mechanic": "choice, gaps",
-   "items": 2,
+   "mechanic": "choice, gaps, tap",
+   "items": 3,
    "sample": "f6.part"
   },
   "81": {
@@ -6229,7 +7570,7 @@
   },
   "82": {
    "mechanic": "typed, choice",
-   "items": 83,
+   "items": 135,
    "sample": "f3.neg"
   },
   "83": {
@@ -6239,12 +7580,12 @@
   },
   "84": {
    "mechanic": "choice, multi",
-   "items": 81,
+   "items": 108,
    "sample": "f2.hw"
   },
   "85": {
    "mechanic": "choice, multi",
-   "items": 36,
+   "items": 50,
    "sample": "f3.form"
   },
   "86": {
@@ -6254,7 +7595,7 @@
   },
   "87": {
    "mechanic": "tiles",
-   "items": 18,
+   "items": 19,
    "sample": "f1.ana.build"
   },
   "88": {
@@ -6264,7 +7605,7 @@
   },
   "89": {
    "mechanic": "choice",
-   "items": 3,
+   "items": 4,
    "sample": "f3.end"
   },
   "90": {
@@ -6278,18 +7619,18 @@
    "sample": "f2.house.rebuild"
   },
   "92": {
-   "mechanic": "tiles",
-   "items": 1,
+   "mechanic": "tiles, choice",
+   "items": 5,
    "sample": "f1.thanks.distract"
   },
   "93": {
    "mechanic": "tiles",
-   "items": 29,
+   "items": 35,
    "sample": "f3.long"
   },
   "94": {
-   "mechanic": "choice",
-   "items": 9,
+   "mechanic": "choice, tiles",
+   "items": 16,
    "sample": "f4.room"
   },
   "95": {
@@ -6299,32 +7640,32 @@
   },
   "96": {
    "mechanic": "choice",
-   "items": 13,
+   "items": 15,
    "sample": "f8.main"
   },
   "97": {
-   "mechanic": "choice",
-   "items": 99,
+   "mechanic": "choice, multi",
+   "items": 128,
    "sample": "f5.blog"
   },
   "98": {
    "mechanic": "choice, multi",
-   "items": 88,
+   "items": 152,
    "sample": "f5.who"
   },
   "99": {
    "mechanic": "choice",
-   "items": 112,
+   "items": 152,
    "sample": "f8.ctx"
   },
   "100": {
-   "mechanic": "tap, choice",
-   "items": 20,
+   "mechanic": "tap, choice, multi",
+   "items": 24,
    "sample": "f4.tapR"
   },
   "101": {
    "mechanic": "choice",
-   "items": 29,
+   "items": 37,
    "sample": "a102.next"
   },
   "102": {
@@ -6339,12 +7680,12 @@
   },
   "104": {
    "mechanic": "choice",
-   "items": 9,
+   "items": 28,
    "sample": "f1.ck2"
   },
   "105": {
    "mechanic": "choice",
-   "items": 21,
+   "items": 23,
    "sample": "f1.reply"
   },
   "106": {
@@ -6359,27 +7700,27 @@
   },
   "108": {
    "mechanic": "choice",
-   "items": 79,
+   "items": 105,
    "sample": "f1.time"
   },
   "109": {
    "mechanic": "dialog",
-   "items": 7,
+   "items": 8,
    "sample": "f1.meet"
   },
   "110": {
    "mechanic": "dialog",
-   "items": 10,
+   "items": 11,
    "sample": "a101.role"
   },
   "111": {
    "mechanic": "dialog",
-   "items": 9,
+   "items": 14,
    "sample": "f6.vr"
   },
   "112": {
    "mechanic": "dialog",
-   "items": 39,
+   "items": 47,
    "sample": "a102.chat"
   },
   "113": {
@@ -6389,7 +7730,7 @@
   },
   "114": {
    "mechanic": "dialog",
-   "items": 35,
+   "items": 40,
    "sample": "f7.form"
   },
   "115": {
@@ -6404,17 +7745,17 @@
   },
   "117": {
    "mechanic": "write",
-   "items": 33,
+   "items": 34,
    "sample": "f1.selfIntro"
   },
   "118": {
    "mechanic": "write",
-   "items": 58,
+   "items": 76,
    "sample": "f4.desc"
   },
   "119": {
    "mechanic": "write",
-   "items": 9,
+   "items": 12,
    "sample": "a103.sum"
   },
   "120": {

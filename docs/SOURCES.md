@@ -8,8 +8,8 @@ All lessons are original. The sources decided what to teach and in which order. 
 
 - Both books were read as text and their chapters are mapped to units.
 - All six supplied YouTube addresses open. Two of them are the same channel (Dreaming Spanish), so there are five channels.
-- 2175 different videos are listed by title and length.
-- Captions were extracted for **195** videos. **37** more were requested and refused because YouTube limited the requests. The limit was not bypassed.
+- 2200 different videos are listed by title and length.
+- Captions were extracted for **218** videos. **37** more were requested and refused because YouTube limited the requests. The limit was not bypassed.
 - Every video in the app was chosen after reading its captions, and may be played inside other sites. Videos whose owner blocks that are left out. This rules out most of Dreaming Spanish.
 - Where the five supplied channels had no short video on the exact subject, another channel was used. The table at the end names every one.
 
@@ -149,6 +149,7 @@ Captions are automatic and contain errors. Notes are our own.
 - [*Cuando + Subjuntivo e indicativo *](https://www.youtube.com/watch?v=7IiKMixBKi0) (4:51). 
 - [La DIFERENCIA entre LO QUE y EL QUE - Los pronombres relativos](https://www.youtube.com/watch?v=ZOnUsdc1RuI) (8:55). 
 - [Voz pasiva en español: pasiva refleja vs. pasiva con SER](https://www.youtube.com/watch?v=dO4okeGikp8) (12:46). 
+- [🟠 La voz pasiva: ¿para qué sirve?](https://www.youtube.com/watch?v=qegrhYTG82Y) (11:14). 
 - [Spanish verbs of change: hacerse, volverse, ponerse, quedarse](https://www.youtube.com/watch?v=TTIZj6p5TUA) (8:07). 
 - [¿Cuál es la diferencia entre AUNQUE y SIN EMBARGO?](https://www.youtube.com/watch?v=eEUvXt-7W34) (6:16). 
 - [Spanish Guess the Word #1: Body Parts | Understand Spanish Clues](https://www.youtube.com/watch?v=iXaemtJc1wc) (3:11). 
@@ -188,6 +189,28 @@ Captions are automatic and contain errors. Notes are our own.
 - [Subjunctive: Using Adverbial Clauses AAA SPACES in Spanish](https://www.youtube.com/watch?v=WfkdEiy5dUM) (6:11). 
 - [🔸Expresión de「Como si  +  imperfecto de subjuntivo」](https://www.youtube.com/watch?v=EScyjXTPsTo) (5:12). 
 - [Estilo indirecto (2ª parte) - Tapas de español](https://www.youtube.com/watch?v=KieIOwFqEfw) (9:46). 
+- [How to speak Advanced Spanish with CUYO, CUYA, CUYOS, CUYAS and speak Spanish like a Native speaker](https://www.youtube.com/watch?v=F9xcGNjt7Ns) (12:59). 
+- [💪VERBOS con PREPOSICIÓN en español || Aprender español](https://www.youtube.com/watch?v=bLZUPYiFLdI) (8:16). 
+- [Posición del adjetivo: cambio de significado || Aprender español](https://www.youtube.com/watch?v=LZi_Y7ShSEc) (9:50). 
+- [😂NO SOLO es “LO MEJOR”: Los USOS SORPRENDENTES del “LO” NEUTRO en ESPAÑOL](https://www.youtube.com/watch?v=xuxD1JTYhKc) (10:47). 
+- [Incluso, incluido, ni siquiera, excepto (intermediate/ advanced Spanish Lesson)](https://www.youtube.com/watch?v=4whExzTr1gE) (10:04). 
+- [How to Always Speak Politely in Spanish (10 Patterns Beginner to Advanced)](https://www.youtube.com/watch?v=KnyDbE4bWCc) (8:55). 
+- [Spain vs. Colombia vs. Mexico vs. Argentina | Spanish Word Differences](https://www.youtube.com/watch?v=EZE4LrT-JD8) (3:29). 
+- [Cómo hacer una presentación en español: Guía y Conectores](https://www.youtube.com/watch?v=J2FvLQEM9Wc) (5:22). 
+- [Usted preguntará por qué dormimos | Diego Golombek | TEDxRiodelaPlata](https://www.youtube.com/watch?v=HVKpuKmCIbg) (9:46). 
+- [🟠 12 CONECTORES de probabilidad y duda. ¿Subjuntivo o indicativo?](https://www.youtube.com/watch?v=WRatpoFSF10) (7:43). 
+- [¿TÚ o USTED en ESPAÑA? ¿Cuándo se usa "tú" y cuándo se usa "usted"?](https://www.youtube.com/watch?v=-N5dGyvuv2o) (6:14). 
+- [5 Native Spanish Speakers Describe & Compare Their Accents | Easy Spanish 311](https://www.youtube.com/watch?v=lPlLuM32R2Y) (10:11). 
+- [Guía básica para entender los estudios científicos y saber si son confiables](https://www.youtube.com/watch?v=wMA0k0EKGt0) (7:37). 
+- [Cómo expresar y defender tu opinión](https://www.youtube.com/watch?v=ldCnmyRh2Do) (7:10). 
+- [Conectores condicionales](https://www.youtube.com/watch?v=mgz_CwtBPzk) (12:20). 
+- [Escribe un ARTÍCULO DE OPINIÓN fácilmente siguiendo estos pasos | Guía definitiva 📝](https://www.youtube.com/watch?v=6BtbOIrNXk0) (8:33). 
+- [Cómo escribir diálogos (1): puntuar los diálogos correctamente.](https://www.youtube.com/watch?v=utYWBsD7pps) (7:30). 
+- [Vocabulario del empleo en español / Employment and work vocabulary in Spanish](https://www.youtube.com/watch?v=Zzw4-ZS0u50) (5:37). 
+- [Cómo hablar de cine en español: 3 Expresiones y vocabulario de las películas](https://www.youtube.com/watch?v=w0EVhgpGZlQ) (9:44). 
+- [6 Maneras Distintas de Expresar Opinión en Español - Ejemplo DELE B2 Tarea 1 Oral 2026](https://www.youtube.com/watch?v=8jsoJjK_yc0) (8:38). 
+- [How Will Technology Change Us? | Easy Spanish 278](https://www.youtube.com/watch?v=x21yJNitBBo) (11:02). 
+- [Mastering the Passive Voice in Spanish | The Language Tutor *Lesson 69*](https://www.youtube.com/watch?v=x1sh5raIbwo) (11:17). 
 - [Basic Spanish Conversation: Greetings and Introductions](https://www.youtube.com/watch?v=ZI5fW7kj5es) (3:38). 
 - [Definite and Indefinite Articles in Spanish | The Language Tutor *Lesson 11*](https://www.youtube.com/watch?v=YeTIwDcKwZ4) (5:37). 
 - [How to Use the Verb Ser in Spanish](https://www.youtube.com/watch?v=XxUzg_olyGA) (4:10). 
@@ -435,6 +458,31 @@ Run `python scripts/research/fetch_captions.py` later to retry these, then rebui
 | [Estilo indirecto (2ª parte) - Tapas de español](https://www.youtube.com/watch?v=KieIOwFqEfw) | ProfeDeELE.es | 9:46 | b208 |
 | [🟠 AUNQUE + ¿indicativo o subjuntivo?](https://www.youtube.com/watch?v=e346GLXrHfE) | Español con Carmen | 5:51 | b209 |
 | [Subjunctive: Using Adverbial Clauses AAA SPACES in Spanish](https://www.youtube.com/watch?v=WfkdEiy5dUM) | MaestroKaplan | 6:11 | b210 |
+| [How to speak Advanced Spanish with CUYO, CUYA, CUYOS, CUYAS and speak Spanish like a Native speaker](https://www.youtube.com/watch?v=F9xcGNjt7Ns) | Hola Spanish | 12:59 | b211 |
+| [😂NO SOLO es “LO MEJOR”: Los USOS SORPRENDENTES del “LO” NEUTRO en ESPAÑOL](https://www.youtube.com/watch?v=xuxD1JTYhKc) | Burbuja del Español | 10:47 | b212 |
+| [🟠 La voz pasiva: ¿para qué sirve?](https://www.youtube.com/watch?v=qegrhYTG82Y) | Español con Carmen | 11:14 | b213 |
+| [💪VERBOS con PREPOSICIÓN en español // Aprender español](https://www.youtube.com/watch?v=bLZUPYiFLdI) | María Español | 8:16 | b214 |
+| [Posición del adjetivo: cambio de significado // Aprender español](https://www.youtube.com/watch?v=LZi_Y7ShSEc) | Espacio ELEX | 9:50 | b215 |
+| [Incluso, incluido, ni siquiera, excepto (intermediate/ advanced Spanish Lesson)](https://www.youtube.com/watch?v=4whExzTr1gE) | Spanish Teacher | 10:04 | b216 |
+| [How to Always Speak Politely in Spanish (10 Patterns Beginner to Advanced)](https://www.youtube.com/watch?v=KnyDbE4bWCc) | Learn Spanish With David | 8:55 | b217 |
+| [¿TÚ o USTED en ESPAÑA? ¿Cuándo se usa "tú" y cuándo se usa "usted"?](https://www.youtube.com/watch?v=-N5dGyvuv2o) | Erre que ELE | 6:14 | b217 |
+| [Spain vs. Colombia vs. Mexico vs. Argentina / Spanish Word Differences](https://www.youtube.com/watch?v=EZE4LrT-JD8) | Language of Earth | 3:29 | b218 |
+| [5 Native Spanish Speakers Describe & Compare Their Accents / Easy Spanish 311](https://www.youtube.com/watch?v=lPlLuM32R2Y) | Easy Spanish | 10:11 | b218 |
+| [Cómo hacer una presentación en español: Guía y Conectores](https://www.youtube.com/watch?v=J2FvLQEM9Wc) | Expreso Español | 5:22 | b219 |
+| [Usted preguntará por qué dormimos / Diego Golombek / TEDxRiodelaPlata](https://www.youtube.com/watch?v=HVKpuKmCIbg) | TEDx Talks | 9:46 | b219 |
+| [🟠 12 CONECTORES de probabilidad y duda. ¿Subjuntivo o indicativo?](https://www.youtube.com/watch?v=WRatpoFSF10) | Español con Carmen | 7:43 | b220 |
+| [Guía básica para entender los estudios científicos y saber si son confiables](https://www.youtube.com/watch?v=wMA0k0EKGt0) | FRANCE 24 Español | 7:37 | b220 |
+| [Cómo expresar y defender tu opinión](https://www.youtube.com/watch?v=ldCnmyRh2Do) | Teresa Baró • Comunicación de éxito | 7:10 | b221 |
+| [Conectores condicionales](https://www.youtube.com/watch?v=mgz_CwtBPzk) | R que Erre | 12:20 | b222 |
+| [Escribe un ARTÍCULO DE OPINIÓN fácilmente siguiendo estos pasos / Guía definitiva 📝](https://www.youtube.com/watch?v=6BtbOIrNXk0) | Profesor Paolo Astorga | 8:33 | b223 |
+| [Cómo escribir diálogos (1): puntuar los diálogos correctamente.](https://www.youtube.com/watch?v=utYWBsD7pps) | El sur, taller literario y algo más | 7:30 | b224 |
+| [Vocabulario del empleo en español / Employment and work vocabulary in Spanish](https://www.youtube.com/watch?v=Zzw4-ZS0u50) | El mundo en ELE | 5:37 | b225 |
+| [How Will Technology Change Us? / Easy Spanish 278](https://www.youtube.com/watch?v=x21yJNitBBo) | Easy Spanish | 11:02 | b226 |
+| [Cómo hablar de cine en español: 3 Expresiones y vocabulario de las películas](https://www.youtube.com/watch?v=w0EVhgpGZlQ) | Spanish with Vicente | 9:44 | b227 |
+| [Mastering the Passive Voice in Spanish / The Language Tutor *Lesson 69*](https://www.youtube.com/watch?v=x1sh5raIbwo) | The Language Tutor - Spanish | 11:17 | b228 |
+| [🔥 Los MODISMOS más comunes del español 🇪🇸 / Qué significan y cuándo Usarlos como un Nativo 🎯](https://www.youtube.com/watch?v=83joQoi-op4) | Burbuja del Español | 12:36 | b229 |
+| [TEST your SPANISH with these SILLY JOKES! 😂 Can you get them? (before the explanation)](https://www.youtube.com/watch?v=megSgLv0iT0) | Spanish by Fede | 6:23 | b229 |
+| [6 Maneras Distintas de Expresar Opinión en Español - Ejemplo DELE B2 Tarea 1 Oral 2026](https://www.youtube.com/watch?v=8jsoJjK_yc0) | a por el DELE | 8:38 | b230 |
 | [Basic Spanish Conversation: Greetings and Introductions](https://www.youtube.com/watch?v=ZI5fW7kj5es) | FluencyProf | 3:38 | f1 |
 | [Learn how to say the vowels in Spanish - A E I O U](https://www.youtube.com/watch?v=orOW9eRQfpE) | Butterfly Spanish | 6:16 | f2 |
 | [Learn how to say the letters and sounds in Spanish](https://www.youtube.com/watch?v=hsLYD1Jyf3A) | Butterfly Spanish | 11:56 | f2 |
