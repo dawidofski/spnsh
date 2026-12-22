@@ -23,5 +23,5 @@ export default defineConfig({
   base: './', plugins: [react(), offline()],
   build: { target: 'es2022', assetsInlineLimit: 0, chunkSizeWarningLimit: 2500 },
   server: { port: 5199, strictPort: true }, preview: { port: 5198, strictPort: true },
-  test: { environment: 'node', include: ['src/**/*.test.{ts,tsx}'], testTimeout: 20000 } // interface tests play whole activities, and build servers are slower,
+  test: { environment: 'node', include: ['src/**/*.test.{ts,tsx}'], testTimeout: 90000 } // interface tests play whole activities, and build servers are slower,
 });

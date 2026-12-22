@@ -8,8 +8,8 @@ All lessons are original. The sources decided what to teach and in which order. 
 
 - Both books were read as text and their chapters are mapped to units.
 - All six supplied YouTube addresses open. Two of them are the same channel (Dreaming Spanish), so there are five channels.
-- 2223 different videos are listed by title and length.
-- Captions were extracted for **241** videos. **37** more were requested and refused because YouTube limited the requests. The limit was not bypassed.
+- 2234 different videos are listed by title and length.
+- Captions were extracted for **252** videos. **37** more were requested and refused because YouTube limited the requests. The limit was not bypassed.
 - Every video in the app was chosen after reading its captions, and may be played inside other sites. Videos whose owner blocks that are left out. This rules out most of Dreaming Spanish.
 - Where the five supplied channels had no short video on the exact subject, another channel was used. The table at the end names every one.
 
@@ -31,7 +31,7 @@ C1 and C2 are planned from the C1–C2 inventories of the Instituto Cervantes, *
 | Butterfly Spanish | 202 | 18 | Grammar and vocabulary explained in English. Used for optional extra explanations. |
 | Dreaming Spanish | 542 (newest 300 plus playlists) | 2 | Listening made understandable by pictures and gestures, sorted by level. Shaped the graded input. Embedding is switched off for most of its videos, so none are in the app. |
 | Language Transfer | 391 (newest 300 plus playlists) | 5 | The Complete Spanish course. Shaped the 'work it out' activities: notice, derive, then speak. |
-| SpanishPod101 | 429 (newest 300 plus playlists) | 15 | Short situations with one listening question. Shaped the short listening items. |
+| SpanishPod101 | 430 (newest 300 plus playlists) | 16 | Short situations with one listening question. Shaped the short listening items. |
 | Español con Juan | 471 (newest 300 plus playlists) | 17 | Grammar told as stories, entirely in Spanish. Used for optional input. |
 
 ## Official Language Transfer pages
@@ -230,10 +230,21 @@ Captions are automatic and contain errors. Notes are our own.
 - [✅CÓMO EXPRESAR ACUERDO Y DESACUERDO PARA EL DELE C1. DELE EXAM. SPANISH C1. ESPAÑOL C1. DELE EXAM](https://www.youtube.com/watch?v=GytqqUaEuv0) (4:43). 
 - [El truco verbal que usan los periodistas para no comprometerse](https://www.youtube.com/watch?v=WIt1c7cq3vw) (2:25). 
 - [Cómo Iniciar una Presentación en Público y Captar la Atención de la Gente: 3 formas de empezar](https://www.youtube.com/watch?v=KNuf4ZRPYms) (4:52). 
+- [CARTA DE RECLAMACIÓN en español: ¿Cómo se escribe? ¿Qué estructura tiene? 📝](https://www.youtube.com/watch?v=PVWtHI8y9p0) (8:03). 
 - [Cómo identificar la tesis de un texto](https://www.youtube.com/watch?v=qr5MwIKgLsA) (7:05). 
 - [Qué son los prefijos](https://www.youtube.com/watch?v=N_xfa2FzNRI) (6:15). 
 - [Morfología: derivación](https://www.youtube.com/watch?v=EwzWOHNgIEk) (4:05). 
 - [Carta de SOLICITUD en español 🤓 DELE B2, C1 y C2 📝 un consejo y estructuras útiles](https://www.youtube.com/watch?v=Y8voEE9ZY1E) (9:54). 
+- [Why Spanish Speakers Add “-ito” to EVERYTHING 🇲🇽🇪🇸 | Diminutives Explained!](https://www.youtube.com/watch?v=CpFSExDhbGo) (5:53). 
+- [Mejora tu español aprendiendo COLOCACIONES](https://www.youtube.com/watch?v=cZ-D3EJMv94) (6:21). 
+- [Oír vs. Escuchar | Diferencia entre oír y escuchar](https://www.youtube.com/watch?v=I--LNHiC5yQ) (6:04). 
+- [Spanish Ask a Teacher with Rosa - What are Augmentatives?](https://www.youtube.com/watch?v=Uck3V-7Zqb4) (2:52). 
+- [Darío Pescador - Cómo leer las noticias de ciencia - Ignite Madrid #5](https://www.youtube.com/watch?v=DpFZw6lUiJM) (5:15). 
+- [Expresar datos en el DELE 2026: cómo convertir cifras en ideas claras](https://www.youtube.com/watch?v=n21_ALmSLwQ) (6:16). 
+- [5 palabras en español que NO significan lo mismo en cada país hispano | Voz y Palabra](https://www.youtube.com/watch?v=XdpeMWBwTdk) (4:36). 
+- [Expresiones AVANZADAS para negociar y debatir | Oral Tarea 3 DELE C1](https://www.youtube.com/watch?v=VWXEJvXc0MA) (6:24). 
+- [Las IMPLICATURAS ¿Qué son? Truco para entenderlo](https://www.youtube.com/watch?v=1cWzb0dLwuM) (4:37). 
+- [Estructura del Monólogo | Cómo sí hacer el monólogo en el examen de DELE](https://www.youtube.com/watch?v=7AQxo18r7DE) (6:52). 
 - [Basic Spanish Conversation: Greetings and Introductions](https://www.youtube.com/watch?v=ZI5fW7kj5es) (3:38). 
 - [Definite and Indefinite Articles in Spanish | The Language Tutor *Lesson 11*](https://www.youtube.com/watch?v=YeTIwDcKwZ4) (5:37). 
 - [How to Use the Verb Ser in Spanish](https://www.youtube.com/watch?v=XxUzg_olyGA) (4:10). 
@@ -529,6 +540,17 @@ Run `python scripts/research/fetch_captions.py` later to retry these, then rebui
 | [Cómo identificar la tesis de un texto](https://www.youtube.com/watch?v=qr5MwIKgLsA) | Profe Marcos Vélez | 7:05 | c119 |
 | [Qué son los prefijos](https://www.youtube.com/watch?v=N_xfa2FzNRI) | Blog de Lengua | 6:15 | c120 |
 | [Morfología: derivación](https://www.youtube.com/watch?v=EwzWOHNgIEk) | Alfonso Ruiz de Aguirre | 4:05 | c120 |
+| [Why Spanish Speakers Add “-ito” to EVERYTHING 🇲🇽🇪🇸 / Diminutives Explained!](https://www.youtube.com/watch?v=CpFSExDhbGo) | Spanish and Go | 5:53 | c121 |
+| [Spanish Ask a Teacher with Rosa - What are Augmentatives?](https://www.youtube.com/watch?v=Uck3V-7Zqb4) | SpanishPod101 | 2:52 | c121 |
+| [Mejora tu español aprendiendo COLOCACIONES](https://www.youtube.com/watch?v=cZ-D3EJMv94) | Why Not Spanish? | 6:21 | c122 |
+| [Oír vs. Escuchar / Diferencia entre oír y escuchar](https://www.youtube.com/watch?v=I--LNHiC5yQ) | Español Real | 6:04 | c123 |
+| [CARTA DE RECLAMACIÓN en español: ¿Cómo se escribe? ¿Qué estructura tiene? 📝](https://www.youtube.com/watch?v=PVWtHI8y9p0) | Burbuja del Español | 8:03 | c124 |
+| [Darío Pescador - Cómo leer las noticias de ciencia - Ignite Madrid #5](https://www.youtube.com/watch?v=DpFZw6lUiJM) | Ignite Madrid | 5:15 | c125 |
+| [Expresar datos en el DELE 2026: cómo convertir cifras en ideas claras](https://www.youtube.com/watch?v=n21_ALmSLwQ) | a por el DELE | 6:16 | c125 |
+| [5 palabras en español que NO significan lo mismo en cada país hispano / Voz y Palabra](https://www.youtube.com/watch?v=XdpeMWBwTdk) | Voz y Palabra | 4:36 | c126 |
+| [Las IMPLICATURAS ¿Qué son? Truco para entenderlo](https://www.youtube.com/watch?v=1cWzb0dLwuM) | Spanish with Javier | 4:37 | c127 |
+| [Expresiones AVANZADAS para negociar y debatir / Oral Tarea 3 DELE C1](https://www.youtube.com/watch?v=VWXEJvXc0MA) | Deleyendo | 6:24 | c128 |
+| [Estructura del Monólogo / Cómo sí hacer el monólogo en el examen de DELE](https://www.youtube.com/watch?v=7AQxo18r7DE) | a por el DELE | 6:52 | c128 |
 | [Basic Spanish Conversation: Greetings and Introductions](https://www.youtube.com/watch?v=ZI5fW7kj5es) | FluencyProf | 3:38 | f1 |
 | [Learn how to say the vowels in Spanish - A E I O U](https://www.youtube.com/watch?v=orOW9eRQfpE) | Butterfly Spanish | 6:16 | f2 |
 | [Learn how to say the letters and sounds in Spanish](https://www.youtube.com/watch?v=hsLYD1Jyf3A) | Butterfly Spanish | 11:56 | f2 |

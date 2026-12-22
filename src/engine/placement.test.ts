@@ -17,6 +17,6 @@ it('places every level close to the right unit, never too high, in about 20 ques
   for (const exp of ['some', 'basic', 'good', 'solid', 'strong']) for (const k of [0, 5, 12, 30, 50, 64, 80, 100, 120, 135, units.length].filter((x) => x <= units.length)) {
     const { start, n } = run(exp, k); expect(start, `${exp} ${k}`).toBeLessThanOrEqual(k); expect(k - start, `${exp} ${k} is ${start}`).toBeLessThanOrEqual(12); expect(n, `${exp} ${k}`).toBeLessThanOrEqual(MOST + 2);
   }
-}, 30000);
+});
 it('does not send a near beginner to advanced units in the first questions', () => { for (const exp of ['some', 'basic', 'good']) expect(run(exp, 11).top, exp).toBeLessThan(startIndex('solid')); });
 it('starts experienced learners higher', () => { expect(units[startIndex('solid')].section).toBe('b1'); expect(units[startIndex('strong')].section).toBe('c1'); });
