@@ -8,8 +8,8 @@ All lessons are original. The sources decided what to teach and in which order. 
 
 - Both books were read as text and their chapters are mapped to units.
 - All six supplied YouTube addresses open. Two of them are the same channel (Dreaming Spanish), so there are five channels.
-- 2084 different videos are listed by title and length.
-- Captions were extracted for **101** videos. **37** more were requested and refused because YouTube limited the requests. The limit was not bypassed.
+- 2098 different videos are listed by title and length.
+- Captions were extracted for **117** videos. **37** more were requested and refused because YouTube limited the requests. The limit was not bypassed.
 - Every video in the app was chosen after reading its captions, and may be played inside other sites. Videos whose owner blocks that are left out. This rules out most of Dreaming Spanish.
 - Where the five supplied channels had no short video on the exact subject, another channel was used. The table at the end names every one.
 
@@ -18,19 +18,21 @@ All lessons are original. The sources decided what to teach and in which order. 
 | Book | PDF pages | Units that use it in the plan |
 |---|---|---|
 | Barbara Bregstein, *Complete Spanish Step-by-Step* | 885 | 59 |
-| Gilda Nissenberg, *Practice Makes Perfect: Complete Spanish Grammar, Premium* | 711 | 106 |
+| Gilda Nissenberg, *Practice Makes Perfect: Complete Spanish Grammar, Premium* | 711 | 99 |
 
 Page numbers in the plan and in each unit are PDF pages, not printed page numbers.
+
+C1 and C2 are planned from the C1–C2 inventories of the Instituto Cervantes, *Plan curricular* (<https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/>): grammar (G), functions (F), pragmatics (T), genres (GD), specific notions (N) and objectives (O).
 
 ## Channels
 
 | Channel | Videos listed | Captions | What it was used for |
 |---|---|---|---|
 | Butterfly Spanish | 202 | 18 | Grammar and vocabulary explained in English. Used for optional extra explanations. |
-| Dreaming Spanish | 542 (newest 300 plus playlists) | 1 | Listening made understandable by pictures and gestures, sorted by level. Shaped the graded input. Embedding is switched off for most of its videos, so none are in the app. |
+| Dreaming Spanish | 542 (newest 300 plus playlists) | 2 | Listening made understandable by pictures and gestures, sorted by level. Shaped the graded input. Embedding is switched off for most of its videos, so none are in the app. |
 | Language Transfer | 391 (newest 300 plus playlists) | 5 | The Complete Spanish course. Shaped the 'work it out' activities: notice, derive, then speak. |
 | SpanishPod101 | 429 (newest 300 plus playlists) | 15 | Short situations with one listening question. Shaped the short listening items. |
-| Español con Juan | 471 (newest 300 plus playlists) | 13 | Grammar told as stories, entirely in Spanish. Used for optional input. |
+| Español con Juan | 471 (newest 300 plus playlists) | 14 | Grammar told as stories, entirely in Spanish. Used for optional input. |
 
 ## Official Language Transfer pages
 
@@ -58,6 +60,7 @@ Captions are automatic and contain errors. Notes are our own.
 - [Learn Spanish: Talking about the weather](https://www.youtube.com/watch?v=K3XN9ohrXYU) (8:07). 
 - [Learn how to say numbers in Spanish](https://www.youtube.com/watch?v=iVyUMBmfDiY) (7:57). 
 - [Ser or estar? [Speaking Spanish]](https://www.youtube.com/watch?v=BFmmvdANZl0) (10:05). 
+- [Beginner Spanish Story: “What’s Wrong With Me, Doctor?”](https://www.youtube.com/watch?v=bXUbVKpDUcU) (9:08). 
 - [Easy Spanish Story: The Coffee Shop - Superbeginner Spanish](https://www.youtube.com/watch?v=jDPGnj1DAg4) (7:53). A coffee order that goes wrong several times: con leche or sin leche, cold, too hot. Meaning is carried by gestures and repetition. The second half is mostly promotion.
 - [CONOCER in the Present Tense - Mastering Spanish Verbs](https://www.youtube.com/watch?v=fm6kUWLsitA) (2:49). 
 - [QUERER in the Present Tense - Mastering Spanish Verbs](https://www.youtube.com/watch?v=76NgzLnGaIc) (2:49). 
@@ -70,6 +73,7 @@ Captions are automatic and contain errors. Notes are our own.
 - [Aquí NO hay NADIE | La doble negación en español](https://www.youtube.com/watch?v=SVaeshEmgXo) (11:52). 
 - [Tu tiempo libre | Spanish for beginners](https://www.youtube.com/watch?v=iDhzncy7ABE) (1:42). 
 - [Doler y gustar | SPANISH FOR BEGINNERS 🎯](https://www.youtube.com/watch?v=iXhNXQ9HX0U) (13:36). 
+- [Hay, había y hubo |SPANISH for BEGINNERS 🇪🇸](https://www.youtube.com/watch?v=zqQIebY_VvU) (11:51). 
 - [Spanish verbs like "gustar"](https://www.youtube.com/watch?v=uGP3q_LjSyQ) (15:05). 
 - [Vocabulario de la casa en español |Spanish vocabulary: the house](https://www.youtube.com/watch?v=edlbqaQRMqo) (11:56). 
 - [Los pasados en español | Spanish past tenses](https://www.youtube.com/watch?v=KBQ3AWsKcFY) (16:27). 
@@ -91,6 +95,21 @@ Captions are automatic and contain errors. Notes are our own.
 - [Spanish Listening Practice - Talking About Your Schedule in Mexican Spanish](https://www.youtube.com/watch?v=kTnmTwtCkII) (1:49). 
 - [Spanish Listening Practice - Getting Mexican Spanish Directions](https://www.youtube.com/watch?v=aeTrmddtsDE) (1:55). 
 - [Spanish Vowels & Diphthongs](https://www.youtube.com/watch?v=QpIKdeY2TD4) (4:55). 
+- [Spanish Past Tense: When to Use the Preterite vs Imperfect](https://www.youtube.com/watch?v=LvhO2-azzig) (4:20). 
+- [Spanish Listening Exercise: Scary Story in Preterite / Imperfect | Quiz at the end!](https://www.youtube.com/watch?v=Z8V0uD4WtNQ) (5:49). 
+- [Spanish Lesson: Verbs that change meaning (Preterite v. Imperfect)](https://www.youtube.com/watch?v=V486LhQhr-Q) (3:54). 
+- [¿Alguna vez...? Nivel A2](https://www.youtube.com/watch?v=-DfyVFym5Qk) (5:03). 
+- [Spanish Comparatives in Less than 8 Minutes | Super Easy Spanish 70](https://www.youtube.com/watch?v=zv3uM90m5Rg) (7:32). 
+- [The Spanish Present Perfect: He Hablado, Has Visto (A2) | Spanish Basics Ep. 16](https://www.youtube.com/watch?v=E3WqElVWgwQ) (4:25). 
+- [How to use "Ser" and "estar" in the imperfect tense | Super Easy Spanish 35](https://www.youtube.com/watch?v=NZ7pKLrujBc) (3:32). 
+- [Learn Spanish Superlatives for Everyday Conversations](https://www.youtube.com/watch?v=F1V8bg-dyZs) (4:44). 
+- [POR y PARA los sanfermines. NIvel A2](https://www.youtube.com/watch?v=-ryROvJ_36M) (6:12). 
+- [POR vs. PARA - Never confuse them again!](https://www.youtube.com/watch?v=80qpuqdO-Ec) (10:40). 
+- [TÚ COMMANDS: How to form (conjugate) them in Spanish](https://www.youtube.com/watch?v=iA__isdtmMk) (5:44). 
+- [🇪🇸Spanish Conversation in Hotel - From Check-in to Check-out | Real-Life Dialogue for Travelers](https://www.youtube.com/watch?v=lJIhsADxO84) (4:46). 
+- [✅Indefinidos (Variables) en Español✅ ALGUNO/A/, NINGUNO/A, ALGÚN, NINGÚN. Nivel Básico. 💯Gramática](https://www.youtube.com/watch?v=7dh6sQMfFWI) (3:06). 
+- [✅INDEFINIDOS (Invariables) en Español✅ ALGUIEN, NADIE, ALGO, NADA. 💯Aprender Español💯 Gramática.](https://www.youtube.com/watch?v=gZV9l_On6Ww) (3:59). 
+- [Spanish Formal Commands (Usted) Made Simple: Hable, Coma, Siéntese](https://www.youtube.com/watch?v=Xl67U6uZTGY) (6:35). 
 - [Basic Spanish Conversation: Greetings and Introductions](https://www.youtube.com/watch?v=ZI5fW7kj5es) (3:38). 
 - [Definite and Indefinite Articles in Spanish | The Language Tutor *Lesson 11*](https://www.youtube.com/watch?v=YeTIwDcKwZ4) (5:37). 
 - [How to Use the Verb Ser in Spanish](https://www.youtube.com/watch?v=XxUzg_olyGA) (4:10). 
@@ -136,7 +155,6 @@ Captions are automatic and contain errors. Notes are our own.
 - [Cuando era pequeña... Nivel A2](https://www.youtube.com/watch?v=3pmwWsqYiIA) (3:49). 
 - [Learn Spanish 2.9 - Childhood and the Imperfect Tense (part 1)](https://www.youtube.com/watch?v=yZhe_Yf3_bs) (9:56). 
 - [POR vs PARA | Spanish Prepositions That Confuse Everyone](https://www.youtube.com/watch?v=W0YaDMCycGc) (7:21). 
-- [POR vs. PARA - Never confuse them again!](https://www.youtube.com/watch?v=80qpuqdO-Ec) (10:40). 
 - [Spanish Story Past Tense | El celular](https://www.youtube.com/watch?v=WUgr-PycI48) (3:20). 
 - [Understanding "SE" in Spanish: Reflexive, Passive, and Impersonal Constructions EXPLAINED](https://www.youtube.com/watch?v=ndxsrGD7b-8) (3:57). 
 - ['Fui' or 'Fui a' | SER vs IR in the Preterite Tense Explained](https://www.youtube.com/watch?v=f29kQThccEw) (7:24). 
@@ -246,7 +264,21 @@ Run `python scripts/research/fetch_captions.py` later to retry these, then rebui
 | [Preterite of Stem changing verbs, With Teacher Catalina](https://www.youtube.com/watch?v=2F6DBRr_oKA) | Teacher Catalina | 7:00 | a209 |
 | [Cuando era pequeña... Nivel A2](https://www.youtube.com/watch?v=3pmwWsqYiIA) | VideoEle | 3:49 | a210 |
 | [Learn Spanish 2.9 - Childhood and the Imperfect Tense (part 1)](https://www.youtube.com/watch?v=yZhe_Yf3_bs) | SpanishDict | 9:56 | a210 |
+| [How to use "Ser" and "estar" in the imperfect tense / Super Easy Spanish 35](https://www.youtube.com/watch?v=NZ7pKLrujBc) | Easy Spanish | 3:32 | a211 |
+| [Spanish Past Tense: When to Use the Preterite vs Imperfect](https://www.youtube.com/watch?v=LvhO2-azzig) | BaseLang | 4:20 | a212 |
+| [Spanish Listening Exercise: Scary Story in Preterite / Imperfect / Quiz at the end!](https://www.youtube.com/watch?v=Z8V0uD4WtNQ) | Why Not Spanish? | 5:49 | a212 |
+| [Spanish Lesson: Verbs that change meaning (Preterite v. Imperfect)](https://www.youtube.com/watch?v=V486LhQhr-Q) | Señor Belles | 3:54 | a213 |
+| [¿Alguna vez...? Nivel A2](https://www.youtube.com/watch?v=-DfyVFym5Qk) | VideoEle | 5:03 | a214 |
+| [The Spanish Present Perfect: He Hablado, Has Visto (A2) / Spanish Basics Ep. 16](https://www.youtube.com/watch?v=E3WqElVWgwQ) | Talk Habit | 4:25 | a214 |
+| [Spanish Comparatives in Less than 8 Minutes / Super Easy Spanish 70](https://www.youtube.com/watch?v=zv3uM90m5Rg) | Easy Spanish | 7:32 | a215 |
+| [Learn Spanish Superlatives for Everyday Conversations](https://www.youtube.com/watch?v=F1V8bg-dyZs) | Learn Spanish with Spanish55 | 4:44 | a216 |
+| [✅Indefinidos (Variables) en Español✅ ALGUNO/A/, NINGUNO/A, ALGÚN, NINGÚN. Nivel Básico. 💯Gramática](https://www.youtube.com/watch?v=7dh6sQMfFWI) | Profes por el Mundo | 3:06 | a217 |
+| [✅INDEFINIDOS (Invariables) en Español✅ ALGUIEN, NADIE, ALGO, NADA. 💯Aprender Español💯 Gramática.](https://www.youtube.com/watch?v=gZV9l_On6Ww) | Profes por el Mundo | 3:59 | a217 |
+| [POR y PARA los sanfermines. NIvel A2](https://www.youtube.com/watch?v=-ryROvJ_36M) | VideoEle | 6:12 | a218 |
 | [POR vs. PARA - Never confuse them again!](https://www.youtube.com/watch?v=80qpuqdO-Ec) | My Daily Spanish | 10:40 | a218 |
+| [TÚ COMMANDS: How to form (conjugate) them in Spanish](https://www.youtube.com/watch?v=iA__isdtmMk) | MaestroKaplan | 5:44 | a219 |
+| [Spanish Formal Commands (Usted) Made Simple: Hable, Coma, Siéntese](https://www.youtube.com/watch?v=Xl67U6uZTGY) | Naturalengua | 6:35 | a219 |
+| [🇪🇸Spanish Conversation in Hotel - From Check-in to Check-out / Real-Life Dialogue for Travelers](https://www.youtube.com/watch?v=lJIhsADxO84) | Learn Spanish with Nati | 4:46 | a220 |
 | [Basic Spanish Conversation: Greetings and Introductions](https://www.youtube.com/watch?v=ZI5fW7kj5es) | FluencyProf | 3:38 | f1 |
 | [Learn how to say the vowels in Spanish - A E I O U](https://www.youtube.com/watch?v=orOW9eRQfpE) | Butterfly Spanish | 6:16 | f2 |
 | [Learn how to say the letters and sounds in Spanish](https://www.youtube.com/watch?v=hsLYD1Jyf3A) | Butterfly Spanish | 11:56 | f2 |

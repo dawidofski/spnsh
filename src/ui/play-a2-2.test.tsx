@@ -2,4 +2,4 @@
 import { mount, playSection } from './harness';
 
 mount();
-playSection('a2', 1, 2);
+playSection('a2', 1, 4);

@@ -1,22 +1,22 @@
 {
  "bySkill": {
-  "vocab": 1334,
-  "reading": 647,
-  "writing": 1017,
-  "grammar": 1196,
-  "listening": 715,
-  "speaking": 95
+  "vocab": 1451,
+  "reading": 715,
+  "writing": 1127,
+  "grammar": 1334,
+  "listening": 785,
+  "speaking": 101
  },
  "byDifficulty": {
-  "1": 769,
-  "2": 2408,
-  "3": 1272,
-  "4": 555
+  "1": 830,
+  "2": 2667,
+  "3": 1401,
+  "4": 615
  },
  "bySection": {
   "foundation": 794,
   "a1": 2753,
-  "a2": 1457
+  "a2": 1966
  },
  "units": [
   {
@@ -634,6 +634,63 @@
    "sources": [
     "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 362–370"
    ]
+  },
+  {
+   "id": "a216",
+   "title": "The best of all",
+   "activities": 7,
+   "exercises": 102,
+   "words": 11,
+   "videos": 1,
+   "sources": [
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 362–370"
+   ]
+  },
+  {
+   "id": "a217",
+   "title": "Someone, something",
+   "activities": 7,
+   "exercises": 100,
+   "words": 11,
+   "videos": 2,
+   "sources": [
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 482–490"
+   ]
+  },
+  {
+   "id": "a218",
+   "title": "By or for?",
+   "activities": 7,
+   "exercises": 100,
+   "words": 11,
+   "videos": 2,
+   "sources": [
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 468–475"
+   ]
+  },
+  {
+   "id": "a219",
+   "title": "Turn left",
+   "activities": 7,
+   "exercises": 103,
+   "words": 11,
+   "videos": 2,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 513–545",
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 292–305"
+   ]
+  },
+  {
+   "id": "a220",
+   "title": "Hotels and bookings",
+   "activities": 7,
+   "exercises": 104,
+   "words": 12,
+   "videos": 1,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 636–644",
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 38–54"
+   ]
   }
  ],
  "concepts": [
@@ -774,7 +831,8 @@
     "a106 del",
     "a107 demon",
     "a108 clothes",
-    "a110 months"
+    "a110 months",
+    "a217 algun"
    ]
   },
   {
@@ -811,7 +869,9 @@
     "a108 colours",
     "a109 hundreds",
     "a109 ordinals",
-    "a215 morethan"
+    "a215 morethan",
+    "a216 superl",
+    "a216 isimo"
    ]
   },
   {
@@ -863,7 +923,8 @@
    ],
    "usedBy": [
     "a115 steps",
-    "a118 forme"
+    "a118 forme",
+    "a219 ustedcmd"
    ]
   },
   {
@@ -894,7 +955,8 @@
     "a106 place",
     "a111 sky",
     "a115 town",
-    "a211 habia"
+    "a211 habia",
+    "a220 hayque"
    ]
   },
   {
@@ -1008,7 +1070,8 @@
     "a101 withwithout",
     "a101 price",
     "a118 forme",
-    "a118 bringme"
+    "a118 bringme",
+    "a220 booktalk"
    ]
   },
   {
@@ -1166,7 +1229,8 @@
    "usedBy": [
     "a114 parts",
     "a116 transport",
-    "a211 agethen"
+    "a211 agethen",
+    "a218 portime"
    ]
   },
   {
@@ -1249,7 +1313,8 @@
     "demon"
    ],
    "usedBy": [
-    "a119 quecual"
+    "a119 quecual",
+    "a216 superl"
    ]
   },
   {
@@ -1394,7 +1459,8 @@
     "a112 wantto",
     "a116 goyo",
     "a118 eitoi",
-    "a120 playtwo"
+    "a120 playtwo",
+    "a219 tucmd"
    ]
   },
   {
@@ -1430,7 +1496,8 @@
    ],
    "usedBy": [
     "a113 should",
-    "a114 reflplace"
+    "a114 reflplace",
+    "a220 hayque"
    ]
   },
   {
@@ -1521,7 +1588,9 @@
     "arverbs",
     "turn"
    ],
-   "usedBy": []
+   "usedBy": [
+    "a219 tucmd"
+   ]
   },
   {
    "id": "transport",
@@ -1735,7 +1804,8 @@
     "a122 someone",
     "a123 give",
     "a124 later",
-    "a202 meyou"
+    "a202 meyou",
+    "a217 unknownwho"
    ]
   },
   {
@@ -1746,7 +1816,9 @@
     "personala"
    ],
    "usedBy": [
-    "a122 doubleneg"
+    "a122 doubleneg",
+    "a217 algun",
+    "a217 unknownwho"
    ]
   },
   {
@@ -1759,7 +1831,8 @@
    ],
    "usedBy": [
     "a122 frontneg",
-    "a128 solve"
+    "a128 solve",
+    "a217 ningun"
    ]
   },
   {
@@ -1771,7 +1844,8 @@
    ],
    "usedBy": [
     "a210 thennow",
-    "a214 everyet"
+    "a214 everyet",
+    "a217 ningun"
    ]
   },
   {
@@ -1784,7 +1858,8 @@
    ],
    "usedBy": [
     "a123 give",
-    "a123 saythat"
+    "a123 saythat",
+    "a219 tucmd"
    ]
   },
   {
@@ -1868,7 +1943,8 @@
    ],
    "usedBy": [
     "a128 aday",
-    "a208 inorder"
+    "a208 inorder",
+    "a218 porfixed"
    ]
   },
   {
@@ -1892,7 +1968,8 @@
     "fromto"
    ],
    "usedBy": [
-    "a126 por"
+    "a126 por",
+    "a218 porcause"
    ]
   },
   {
@@ -1903,7 +1980,9 @@
     "para",
     "courtesy"
    ],
-   "usedBy": []
+   "usedBy": [
+    "a218 porcause"
+   ]
   },
   {
    "id": "withme",
@@ -1955,7 +2034,9 @@
     "reflexive",
     "isthere"
    ],
-   "usedBy": []
+   "usedBy": [
+    "a220 booktalk"
+   ]
   },
   {
    "id": "aday",
@@ -1979,7 +2060,9 @@
     "bringme",
     "doubleneg"
    ],
-   "usedBy": []
+   "usedBy": [
+    "a220 complain"
+   ]
   },
   {
    "id": "nowing",
@@ -2125,7 +2208,9 @@
     "twowords",
     "beforeverb"
    ],
-   "usedBy": []
+   "usedBy": [
+    "a219 cmdplace"
+   ]
   },
   {
    "id": "likegustar",
@@ -2137,7 +2222,8 @@
    ],
    "usedBy": [
     "a205 seemto",
-    "a205 amitoo"
+    "a205 amitoo",
+    "a220 complain"
    ]
   },
   {
@@ -2282,7 +2368,10 @@
    "needs": [
     "pastar"
    ],
-   "usedBy": []
+   "usedBy": [
+    "a216 isimo",
+    "a219 ustedcmd"
+   ]
   },
   {
    "id": "yforms",
@@ -2513,15 +2602,202 @@
     "morethan"
    ],
    "usedBy": []
+  },
+  {
+   "id": "superl",
+   "name": "The most … of all",
+   "introduced": "a216",
+   "needs": [
+    "agree",
+    "theone"
+   ],
+   "usedBy": [
+    "a216 bestworst"
+   ]
+  },
+  {
+   "id": "bestworst",
+   "name": "The best and the worst",
+   "introduced": "a216",
+   "needs": [
+    "superl"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "isimo",
+   "name": "Extremely: -ísimo",
+   "introduced": "a216",
+   "needs": [
+    "agree",
+    "keepsound"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "algun",
+   "name": "Some, any: algún",
+   "introduced": "a217",
+   "needs": [
+    "someone",
+    "articles"
+   ],
+   "usedBy": [
+    "a217 ningun"
+   ]
+  },
+  {
+   "id": "ningun",
+   "name": "Not a single one: ningún",
+   "introduced": "a217",
+   "needs": [
+    "algun",
+    "doubleneg",
+    "frontneg"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "unknownwho",
+   "name": "A for people, none for things",
+   "introduced": "a217",
+   "needs": [
+    "personala",
+    "someone"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "porcause",
+   "name": "Cause or aim",
+   "introduced": "a218",
+   "needs": [
+    "para",
+    "por"
+   ],
+   "usedBy": [
+    "a218 portime",
+    "a218 porswap",
+    "a218 porfixed"
+   ]
+  },
+  {
+   "id": "portime",
+   "name": "By when, for how long",
+   "introduced": "a218",
+   "needs": [
+    "porcause",
+    "time"
+   ],
+   "usedBy": [
+    "a220 booktalk"
+   ]
+  },
+  {
+   "id": "porswap",
+   "name": "Swap, send, by means of",
+   "introduced": "a218",
+   "needs": [
+    "porcause"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "porfixed",
+   "name": "Set phrases with por",
+   "introduced": "a218",
+   "needs": [
+    "porcause",
+    "reason"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "tucmd",
+   "name": "Telling a friend",
+   "introduced": "a219",
+   "needs": [
+    "steps",
+    "irregyo",
+    "boot"
+   ],
+   "usedBy": [
+    "a219 ustedcmd"
+   ]
+  },
+  {
+   "id": "ustedcmd",
+   "name": "Telling a stranger",
+   "introduced": "a219",
+   "needs": [
+    "tucmd",
+    "register",
+    "keepsound"
+   ],
+   "usedBy": [
+    "a219 nocmd"
+   ]
+  },
+  {
+   "id": "nocmd",
+   "name": "Don’t!",
+   "introduced": "a219",
+   "needs": [
+    "ustedcmd"
+   ],
+   "usedBy": [
+    "a219 cmdplace"
+   ]
+  },
+  {
+   "id": "cmdplace",
+   "name": "Before or after the command",
+   "introduced": "a219",
+   "needs": [
+    "nocmd",
+    "attached"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "booktalk",
+   "name": "Booking a room",
+   "introduced": "a220",
+   "needs": [
+    "order",
+    "arrive",
+    "portime"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "hayque",
+   "name": "Rules with hay que",
+   "introduced": "a220",
+   "needs": [
+    "hay",
+    "haveto"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "complain",
+   "name": "Saying what is wrong",
+   "introduced": "a220",
+   "needs": [
+    "solve",
+    "likegustar"
+   ],
+   "usedBy": []
   }
  ],
  "totals": {
-  "units": 51,
-  "nodes": 351,
-  "exercises": 5004,
-  "onPath": 2456,
-  "words": 582,
-  "concepts": 156
+  "units": 56,
+  "nodes": 386,
+  "exercises": 5513,
+  "onPath": 2712,
+  "words": 638,
+  "concepts": 173
  },
  "catalog": {
   "1": {
@@ -2531,17 +2807,17 @@
   },
   "2": {
    "mechanic": "tiles",
-   "items": 453,
+   "items": 503,
    "sample": "f1.bye.tilesEs"
   },
   "3": {
    "mechanic": "typed",
-   "items": 453,
+   "items": 503,
    "sample": "f1.diego.typeEn"
   },
   "4": {
    "mechanic": "typed",
-   "items": 453,
+   "items": 503,
    "sample": "f1.thanks.typeEs"
   },
   "5": {
@@ -2551,7 +2827,7 @@
   },
   "6": {
    "mechanic": "typed",
-   "items": 582,
+   "items": 638,
    "sample": "f1.w-por_favor.one"
   },
   "7": {
@@ -2596,7 +2872,7 @@
   },
   "15": {
    "mechanic": "choice",
-   "items": 583,
+   "items": 639,
    "sample": "f1.w-hola.mean"
   },
   "16": {
@@ -2631,7 +2907,7 @@
   },
   "22": {
    "mechanic": "match",
-   "items": 27,
+   "items": 30,
    "sample": "f1.pairs"
   },
   "23": {
@@ -2661,7 +2937,7 @@
   },
   "28": {
    "mechanic": "match",
-   "items": 11,
+   "items": 13,
    "sample": "f3.grp"
   },
   "29": {
@@ -2676,12 +2952,12 @@
   },
   "31": {
    "mechanic": "typed",
-   "items": 68,
+   "items": 73,
    "sample": "f1.bye.dict"
   },
   "32": {
    "mechanic": "tiles",
-   "items": 453,
+   "items": 503,
    "sample": "f1.diego.hearTiles"
   },
   "33": {
@@ -2701,7 +2977,7 @@
   },
   "36": {
    "mechanic": "gaps",
-   "items": 29,
+   "items": 34,
    "sample": "f6.tired.hearPick"
   },
   "37": {
@@ -2716,7 +2992,7 @@
   },
   "39": {
    "mechanic": "choice",
-   "items": 47,
+   "items": 52,
    "sample": "f7.phone"
   },
   "40": {
@@ -2746,7 +3022,7 @@
   },
   "45": {
    "mechanic": "choice",
-   "items": 34,
+   "items": 39,
    "sample": "f8.long"
   },
   "46": {
@@ -2771,7 +3047,7 @@
   },
   "50": {
    "mechanic": "speak",
-   "items": 50,
+   "items": 55,
    "sample": "f3.visit.sayEs"
   },
   "51": {
@@ -2821,17 +3097,17 @@
   },
   "60": {
    "mechanic": "gaps",
-   "items": 42,
+   "items": 47,
    "sample": "f4.g4"
   },
   "61": {
    "mechanic": "gaps",
-   "items": 454,
+   "items": 504,
    "sample": "f1.ana.gapPick"
   },
   "62": {
    "mechanic": "gaps",
-   "items": 452,
+   "items": 502,
    "sample": "f1.dias.gapType"
   },
   "63": {
@@ -2851,7 +3127,7 @@
   },
   "66": {
    "mechanic": "gaps",
-   "items": 5,
+   "items": 6,
    "sample": "f3.use"
   },
   "67": {
@@ -2866,7 +3142,7 @@
   },
   "69": {
    "mechanic": "gaps",
-   "items": 14,
+   "items": 16,
    "sample": "a102.para"
   },
   "70": {
@@ -2876,7 +3152,7 @@
   },
   "71": {
    "mechanic": "typed",
-   "items": 45,
+   "items": 49,
    "sample": "f5.c1"
   },
   "72": {
@@ -2896,12 +3172,12 @@
   },
   "75": {
    "mechanic": "typed, choice",
-   "items": 10,
+   "items": 11,
    "sample": "f4.p1"
   },
   "76": {
    "mechanic": "gaps, choice",
-   "items": 26,
+   "items": 31,
    "sample": "f4.ad1"
   },
   "77": {
@@ -2911,7 +3187,7 @@
   },
   "78": {
    "mechanic": "gaps, choice, tap",
-   "items": 6,
+   "items": 8,
    "sample": "f5.prep"
   },
   "79": {
@@ -2926,27 +3202,27 @@
   },
   "81": {
    "mechanic": "tiles, choice",
-   "items": 15,
+   "items": 16,
    "sample": "f3.eat.wordOrder"
   },
   "82": {
    "mechanic": "typed, choice",
-   "items": 16,
+   "items": 21,
    "sample": "f3.neg"
   },
   "83": {
    "mechanic": "typed, choice",
-   "items": 9,
+   "items": 12,
    "sample": "f1.think"
   },
   "84": {
    "mechanic": "choice",
-   "items": 30,
+   "items": 35,
    "sample": "f2.hw"
   },
   "85": {
    "mechanic": "choice",
-   "items": 9,
+   "items": 13,
    "sample": "f3.form"
   },
   "86": {
@@ -2996,7 +3272,7 @@
   },
   "95": {
    "mechanic": "choice",
-   "items": 4,
+   "items": 6,
    "sample": "f5.blog2"
   },
   "96": {
@@ -3006,17 +3282,17 @@
   },
   "97": {
    "mechanic": "choice",
-   "items": 43,
+   "items": 48,
    "sample": "f5.blog"
   },
   "98": {
    "mechanic": "choice",
-   "items": 22,
+   "items": 25,
    "sample": "f5.who"
   },
   "99": {
    "mechanic": "choice",
-   "items": 28,
+   "items": 31,
    "sample": "f8.ctx"
   },
   "100": {
@@ -3046,7 +3322,7 @@
   },
   "105": {
    "mechanic": "choice",
-   "items": 11,
+   "items": 13,
    "sample": "f1.reply"
   },
   "106": {
@@ -3061,27 +3337,27 @@
   },
   "108": {
    "mechanic": "choice",
-   "items": 19,
+   "items": 22,
    "sample": "f1.time"
   },
   "109": {
    "mechanic": "dialog",
-   "items": 5,
+   "items": 6,
    "sample": "f1.meet"
   },
   "110": {
    "mechanic": "dialog",
-   "items": 5,
+   "items": 6,
    "sample": "a101.role"
   },
   "111": {
    "mechanic": "dialog",
-   "items": 4,
+   "items": 5,
    "sample": "f6.vr"
   },
   "112": {
    "mechanic": "dialog",
-   "items": 9,
+   "items": 10,
    "sample": "a102.chat"
   },
   "113": {
@@ -3091,7 +3367,7 @@
   },
   "114": {
    "mechanic": "dialog",
-   "items": 18,
+   "items": 20,
    "sample": "f7.form"
   },
   "115": {
@@ -3106,12 +3382,12 @@
   },
   "117": {
    "mechanic": "write",
-   "items": 27,
+   "items": 30,
    "sample": "f1.selfIntro"
   },
   "118": {
    "mechanic": "write",
-   "items": 10,
+   "items": 12,
    "sample": "f4.desc"
   },
   "119": {
