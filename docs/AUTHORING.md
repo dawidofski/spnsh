@@ -22,6 +22,7 @@ Columns are separated by `|`, accepted alternatives by ` / ` with spaces.
 | `sents` | key, Spanish with one `{gap}` in the first version, English, topic, wrong words for the gap (comma), why |
 
 - List every answer a learner could reasonably give: tú and usted, word order, British and American English, digits in dates.
+- Short form for many answers: `[Volveremos/Regresaremos] en [/el ]verano` accepts every combination. The first choice in each group is the one shown. An empty choice makes a word optional. **Every combination must be right**, so use a separate version when words depend on each other.
 - Skip pairs the grader already treats as equal (shop/store, coche/carro, mamá/madre, digits…). They are listed as `EN_SAME`, `EN_PHRASES` and `foldEs` in `src/engine/grade.ts`. Never add a pair there that a lesson teaches apart.
 - If the English leaves gender or tú/usted open, accept both.
 - A wrong gap word must really be wrong. The build stops if an accepted version uses it.

@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest';
 import f from './pack-foundation';
 import a from './pack-a1';
 import a2 from './pack-a2';
-import { compile, NAMES, type UnitSrc } from './dsl';
+import { compile, expand, NAMES, type UnitSrc } from './dsl';
 import { gradeGaps, gradeText, gradeTiles, isGood } from '../engine/grade';
 import { ART } from '../media/art-names';
 import type { Exercise, Option } from '../types';
@@ -25,6 +25,10 @@ describe('published course', () => {
   });
   it('every item can be answered and does not give itself away', () => {
     for (const e of exs) check(e); expect(bad).toEqual([]);
+  });
+  it('expands short forms of accepted answers', () => {
+    expect(expand('[Volveremos/Regresaremos] en [/el ]verano.')).toEqual(['Volveremos en verano.', 'Volveremos en el verano.', 'Regresaremos en verano.', 'Regresaremos en el verano.']);
+    expect(expand('Hola.')).toEqual(['Hola.']); expect(() => expand('[el] libro')).toThrow();
   });
   it('units have enough varied activities', () => {
     for (const { unit: u } of units) {

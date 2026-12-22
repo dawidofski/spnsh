@@ -8,7 +8,16 @@ import { shuffle } from '../engine/rand';
 
 type Draft = Exercise extends infer E ? (E extends Exercise ? Omit<E, 'id' | 'unitId'> : never) : never;
 type Extra = { stim?: Stim; why?: string; hint?: string; diff?: 1 | 2 | 3 | 4 | 5; tag?: ErrorTag; mod?: Modality; prompt?: string };
-const alts = (s: string) => s.split(' / ').map((x) => x.trim()).filter(Boolean);
+/** "[Volveremos/Regresaremos] en [/el ]verano" → every combination, the first of each group first. An empty choice makes a word optional. */
+export const expand = (s: string): string[] => {
+  const m = /\[([^[\]]*)\]/.exec(s); if (!m) return [s.replace(/\s+/g, ' ').replace(/ ([.,;:?!])/g, '$1').trim()];
+  if (!m[1].includes('/')) throw new Error(`A group needs at least two choices: ${m[0]}`);
+  return m[1].split('/').flatMap((c) => expand(s.slice(0, m.index) + c + s.slice(m.index + m[0].length)));
+};
+const alts = (s: string) => {
+  const out = [...new Set(s.split(' / ').flatMap(expand).filter(Boolean))]; if (out.length > 300) throw new Error(`${out.length} accepted answers, use fewer groups: ${s.slice(0, 80)}`);
+  return out;
+};
 export const es = (text: string): Stim => ({ text, lang: 'es', audio: text });
 export const en = (text: string): Stim => ({ text, lang: 'en' });
 export const hear = (audio: string): Stim => ({ audio });
