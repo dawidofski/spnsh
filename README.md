@@ -4,7 +4,7 @@ A Spanish course for English speakers that runs in the browser, works offline an
 
 **Open it:** <https://dawidofski.github.io/spnsh/>
 
-**Published so far:** Foundation (8 units), all of A1 (28 units) and the first 20 of 28 A2 units. The rest of A2, and all of B1 to C2, are planned in [manifest.ts](src/content/manifest.ts) but not written. See [docs/STATUS.md](docs/STATUS.md).
+**Published so far:** Foundation (8 units), all of A1 (28 units) and all of A2 (28 units). B1 to C2 are planned in [manifest.ts](src/content/manifest.ts) but not written. See [docs/STATUS.md](docs/STATUS.md).
 
 ## Run it
 

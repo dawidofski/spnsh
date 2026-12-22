@@ -8,8 +8,8 @@ All lessons are original. The sources decided what to teach and in which order. 
 
 - Both books were read as text and their chapters are mapped to units.
 - All six supplied YouTube addresses open. Two of them are the same channel (Dreaming Spanish), so there are five channels.
-- 2098 different videos are listed by title and length.
-- Captions were extracted for **117** videos. **37** more were requested and refused because YouTube limited the requests. The limit was not bypassed.
+- 2112 different videos are listed by title and length.
+- Captions were extracted for **129** videos. **37** more were requested and refused because YouTube limited the requests. The limit was not bypassed.
 - Every video in the app was chosen after reading its captions, and may be played inside other sites. Videos whose owner blocks that are left out. This rules out most of Dreaming Spanish.
 - Where the five supplied channels had no short video on the exact subject, another channel was used. The table at the end names every one.
 
@@ -110,6 +110,18 @@ Captions are automatic and contain errors. Notes are our own.
 - [✅Indefinidos (Variables) en Español✅ ALGUNO/A/, NINGUNO/A, ALGÚN, NINGÚN. Nivel Básico. 💯Gramática](https://www.youtube.com/watch?v=7dh6sQMfFWI) (3:06). 
 - [✅INDEFINIDOS (Invariables) en Español✅ ALGUIEN, NADIE, ALGO, NADA. 💯Aprender Español💯 Gramática.](https://www.youtube.com/watch?v=gZV9l_On6Ww) (3:59). 
 - [Spanish Formal Commands (Usted) Made Simple: Hable, Coma, Siéntese](https://www.youtube.com/watch?v=Xl67U6uZTGY) (6:35). 
+- [Get Through a Spanish Airport](https://www.youtube.com/watch?v=ECyEl6Wo50Q) (9:15). 
+- [Can You Invite Someone in Spanish? Say Yes, No or Maybe (A2)](https://www.youtube.com/watch?v=AEi57iiyCSs) (5:38). 
+- [Learn Spanish | How to Extend an Invitation | Spanish Playground](https://www.youtube.com/watch?v=Amse2edb-3M) (2:37). 
+- [How to Say "Usually" in Spanish | Super Easy Spanish 127](https://www.youtube.com/watch?v=LNv1Bhcg0jU) (7:22). 
+- [Desde, hace & desde hace in Spanish 🇪🇸](https://www.youtube.com/watch?v=12d96pZnpL8) (7:59). 
+- [Español lento A2: perder el tren y pedir ayuda en la estación | Shadowing](https://www.youtube.com/watch?v=EkRdYB1IvwY) (12:32). 
+- [Why I Had to Stop a Love Story: Reciprocal Verbs in Spanish](https://www.youtube.com/watch?v=3be3D6WDX5A) (6:37). 
+- [Llevarse bien | ¿Qué significa esta expresión?](https://www.youtube.com/watch?v=CBJbLQ0iX78) (3:04). 
+- [Cómo hacer TORTILLA DE PATATAS en español 🍳 | Spanish cooking](https://www.youtube.com/watch?v=J8G_SI4SziU) (9:18). 
+- [Do you understand this easy Spanish Story? 🇪🇸A1/A2: Mi viaje desastrose 🇪🇸Spanish Listening Exercise](https://www.youtube.com/watch?v=8kUO22V7H00) (8:03). 
+- [La próxima semana... Nivel A2](https://www.youtube.com/watch?v=c2qsXvJ28C4) (4:09). 
+- [El futuro en español - Simple Future Tense Spanish](https://www.youtube.com/watch?v=RtBsU75Ng0s) (5:53). 
 - [Basic Spanish Conversation: Greetings and Introductions](https://www.youtube.com/watch?v=ZI5fW7kj5es) (3:38). 
 - [Definite and Indefinite Articles in Spanish | The Language Tutor *Lesson 11*](https://www.youtube.com/watch?v=YeTIwDcKwZ4) (5:37). 
 - [How to Use the Verb Ser in Spanish](https://www.youtube.com/watch?v=XxUzg_olyGA) (4:10). 
@@ -279,6 +291,20 @@ Run `python scripts/research/fetch_captions.py` later to retry these, then rebui
 | [TÚ COMMANDS: How to form (conjugate) them in Spanish](https://www.youtube.com/watch?v=iA__isdtmMk) | MaestroKaplan | 5:44 | a219 |
 | [Spanish Formal Commands (Usted) Made Simple: Hable, Coma, Siéntese](https://www.youtube.com/watch?v=Xl67U6uZTGY) | Naturalengua | 6:35 | a219 |
 | [🇪🇸Spanish Conversation in Hotel - From Check-in to Check-out / Real-Life Dialogue for Travelers](https://www.youtube.com/watch?v=lJIhsADxO84) | Learn Spanish with Nati | 4:46 | a220 |
+| [¿Qué le duele? Nivel A2](https://www.youtube.com/watch?v=RuUATVB-0rY) | VideoEle | 3:44 | a221 |
+| [Desde, hace & desde hace in Spanish 🇪🇸](https://www.youtube.com/watch?v=12d96pZnpL8) | Spanish with James | 7:59 | a221 |
+| [Get Through a Spanish Airport](https://www.youtube.com/watch?v=ECyEl6Wo50Q) | Speak Spanish UK | 9:15 | a222 |
+| [Español lento A2: perder el tren y pedir ayuda en la estación / Shadowing](https://www.youtube.com/watch?v=EkRdYB1IvwY) | Historias de Español | Shadowing Diario | 12:32 | a222 |
+| [Can You Invite Someone in Spanish? Say Yes, No or Maybe (A2)](https://www.youtube.com/watch?v=AEi57iiyCSs) | LearnTech | 5:38 | a223 |
+| [Learn Spanish / How to Extend an Invitation / Spanish Playground](https://www.youtube.com/watch?v=Amse2edb-3M) | Spanish Playground | 2:37 | a223 |
+| [Perífrasis verbales. Nivel A2](https://www.youtube.com/watch?v=iW75cr3TFa8) | VideoEle | 4:22 | a224 |
+| [How to Say "Usually" in Spanish / Super Easy Spanish 127](https://www.youtube.com/watch?v=LNv1Bhcg0jU) | Easy Spanish | 7:22 | a224 |
+| [Why I Had to Stop a Love Story: Reciprocal Verbs in Spanish](https://www.youtube.com/watch?v=3be3D6WDX5A) | Tell Me In Spanish | 6:37 | a225 |
+| [Llevarse bien / ¿Qué significa esta expresión?](https://www.youtube.com/watch?v=CBJbLQ0iX78) | Spanish with Rafael | 3:04 | a225 |
+| [Cómo hacer TORTILLA DE PATATAS en español 🍳 / Spanish cooking](https://www.youtube.com/watch?v=J8G_SI4SziU) | Paula | Learn Spanish online | 9:18 | a226 |
+| [La próxima semana... Nivel A2](https://www.youtube.com/watch?v=c2qsXvJ28C4) | VideoEle | 4:09 | a227 |
+| [El futuro en español - Simple Future Tense Spanish](https://www.youtube.com/watch?v=RtBsU75Ng0s) | ProfeDeELE.es | 5:53 | a227 |
+| [Do you understand this easy Spanish Story? 🇪🇸A1/A2: Mi viaje desastrose 🇪🇸Spanish Listening Exercise](https://www.youtube.com/watch?v=8kUO22V7H00) | The Comprehension Lab (ES) | 8:03 | a228 |
 | [Basic Spanish Conversation: Greetings and Introductions](https://www.youtube.com/watch?v=ZI5fW7kj5es) | FluencyProf | 3:38 | f1 |
 | [Learn how to say the vowels in Spanish - A E I O U](https://www.youtube.com/watch?v=orOW9eRQfpE) | Butterfly Spanish | 6:16 | f2 |
 | [Learn how to say the letters and sounds in Spanish](https://www.youtube.com/watch?v=hsLYD1Jyf3A) | Butterfly Spanish | 11:56 | f2 |

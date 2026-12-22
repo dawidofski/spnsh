@@ -1,22 +1,22 @@
 {
  "bySkill": {
-  "vocab": 1451,
-  "reading": 715,
-  "writing": 1127,
-  "grammar": 1334,
-  "listening": 785,
-  "speaking": 101
+  "vocab": 1647,
+  "reading": 839,
+  "writing": 1303,
+  "grammar": 1540,
+  "listening": 900,
+  "speaking": 113
  },
  "byDifficulty": {
-  "1": 830,
-  "2": 2667,
-  "3": 1401,
-  "4": 615
+  "1": 937,
+  "2": 3087,
+  "3": 1603,
+  "4": 715
  },
  "bySection": {
   "foundation": 794,
   "a1": 2753,
-  "a2": 1966
+  "a2": 2795
  },
  "units": [
   {
@@ -691,6 +691,97 @@
     "Bregstein, Complete Spanish Step-by-Step, PDF p. 636–644",
     "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 38–54"
    ]
+  },
+  {
+   "id": "a221",
+   "title": "At the doctor’s",
+   "activities": 7,
+   "exercises": 106,
+   "words": 12,
+   "videos": 2,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 223–253"
+   ]
+  },
+  {
+   "id": "a222",
+   "title": "Travel trouble",
+   "activities": 7,
+   "exercises": 105,
+   "words": 12,
+   "videos": 2,
+   "sources": [
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 215–219",
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 71–76"
+   ]
+  },
+  {
+   "id": "a223",
+   "title": "Parties and invitations",
+   "activities": 7,
+   "exercises": 112,
+   "words": 12,
+   "videos": 2,
+   "sources": [
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 128–130"
+   ]
+  },
+  {
+   "id": "a224",
+   "title": "School and work",
+   "activities": 7,
+   "exercises": 106,
+   "words": 12,
+   "videos": 2,
+   "sources": [
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 476–481"
+   ]
+  },
+  {
+   "id": "a225",
+   "title": "Each other",
+   "activities": 7,
+   "exercises": 104,
+   "words": 12,
+   "videos": 2,
+   "sources": [
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 157–159"
+   ]
+  },
+  {
+   "id": "a226",
+   "title": "How it’s done",
+   "activities": 7,
+   "exercises": 97,
+   "words": 12,
+   "videos": 1,
+   "sources": [
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 215–220"
+   ]
+  },
+  {
+   "id": "a227",
+   "title": "Will you…?",
+   "activities": 7,
+   "exercises": 105,
+   "words": 12,
+   "videos": 2,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 613–634",
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 119–127"
+   ]
+  },
+  {
+   "id": "a228",
+   "title": "A2 summit",
+   "activities": 7,
+   "exercises": 94,
+   "words": 9,
+   "videos": 1,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 361–394",
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 119–127"
+   ]
   }
  ],
  "concepts": [
@@ -852,7 +943,8 @@
     "a108 clothes",
     "a108 colours",
     "a119 quien",
-    "a202 itthem"
+    "a202 itthem",
+    "a226 separts"
    ]
   },
   {
@@ -871,7 +963,8 @@
     "a109 ordinals",
     "a215 morethan",
     "a216 superl",
-    "a216 isimo"
+    "a216 isimo",
+    "a225 whichother"
    ]
   },
   {
@@ -941,7 +1034,8 @@
     "a115 town",
     "a124 isthere",
     "a201 nowing",
-    "a207 stayed"
+    "a207 stayed",
+    "a221 symptoms"
    ]
   },
   {
@@ -1081,7 +1175,9 @@
    "needs": [
     "order"
    ],
-   "usedBy": []
+   "usedBy": [
+    "a226 amounts"
+   ]
   },
   {
    "id": "price",
@@ -1109,7 +1205,8 @@
     "a113 need",
     "a114 reflexive",
     "a115 steps",
-    "a206 pastar"
+    "a206 pastar",
+    "a227 futureone"
    ]
   },
   {
@@ -1120,7 +1217,8 @@
     "arverbs"
    ],
    "usedBy": [
-    "a201 nowusual"
+    "a201 nowusual",
+    "a221 sincehow"
    ]
   },
   {
@@ -1215,7 +1313,8 @@
     "a112 boot",
     "a113 should",
     "a116 goyo",
-    "a206 pasteir"
+    "a206 pasteir",
+    "a227 futureone"
    ]
   },
   {
@@ -1230,7 +1329,8 @@
     "a114 parts",
     "a116 transport",
     "a211 agethen",
-    "a218 portime"
+    "a218 portime",
+    "a223 meetup"
    ]
   },
   {
@@ -1244,7 +1344,9 @@
    "usedBy": [
     "a124 later",
     "a128 aday",
-    "a207 wentwas"
+    "a207 wentwas",
+    "a223 politeno",
+    "a227 willorgoing"
    ]
   },
   {
@@ -1422,7 +1524,8 @@
     "a111 sky",
     "a111 rain",
     "a117 feel",
-    "a211 agethen"
+    "a211 agethen",
+    "a228 tripplan"
    ]
   },
   {
@@ -1460,7 +1563,8 @@
     "a116 goyo",
     "a118 eitoi",
     "a120 playtwo",
-    "a219 tucmd"
+    "a219 tucmd",
+    "a224 solerhabit"
    ]
   },
   {
@@ -1474,7 +1578,8 @@
     "a121 knowhow",
     "a127 allowed",
     "a202 beforeverb",
-    "a213 couldpast"
+    "a213 couldpast",
+    "a222 askfix"
    ]
   },
   {
@@ -1485,7 +1590,9 @@
     "boot",
     "want"
    ],
-   "usedBy": []
+   "usedBy": [
+    "a223 teinvito"
+   ]
   },
   {
    "id": "haveto",
@@ -1497,7 +1604,8 @@
    "usedBy": [
     "a113 should",
     "a114 reflplace",
-    "a220 hayque"
+    "a220 hayque",
+    "a223 politeno"
    ]
   },
   {
@@ -1535,7 +1643,9 @@
     "a114 reflplace",
     "a127 sesign",
     "a128 arrive",
-    "a128 aday"
+    "a128 aday",
+    "a221 symptoms",
+    "a225 eachother"
    ]
   },
   {
@@ -1600,7 +1710,8 @@
     "time"
    ],
    "usedBy": [
-    "a116 fromto"
+    "a116 fromto",
+    "a228 tripplan"
    ]
   },
   {
@@ -1641,7 +1752,8 @@
     "weather"
    ],
    "usedBy": [
-    "a117 much"
+    "a117 much",
+    "a221 symptoms"
    ]
   },
   {
@@ -1663,7 +1775,9 @@
    "needs": [
     "gustar"
    ],
-   "usedBy": []
+   "usedBy": [
+    "a221 bodyhurts"
+   ]
   },
   {
    "id": "eitoi",
@@ -1755,7 +1869,9 @@
    "needs": [
     "days"
    ],
-   "usedBy": []
+   "usedBy": [
+    "a224 solerhabit"
+   ]
   },
   {
    "id": "dosport",
@@ -1859,7 +1975,8 @@
    "usedBy": [
     "a123 give",
     "a123 saythat",
-    "a219 tucmd"
+    "a219 tucmd",
+    "a227 futurestems"
    ]
   },
   {
@@ -1944,7 +2061,8 @@
    "usedBy": [
     "a128 aday",
     "a208 inorder",
-    "a218 porfixed"
+    "a218 porfixed",
+    "a223 politeno"
    ]
   },
   {
@@ -1991,7 +2109,10 @@
    "needs": [
     "forme"
    ],
-   "usedBy": []
+   "usedBy": [
+    "a223 teinvito",
+    "a225 getalong"
+   ]
   },
   {
    "id": "sesign",
@@ -2002,7 +2123,9 @@
    ],
    "usedBy": [
     "a127 infsign",
-    "a127 allowed"
+    "a127 allowed",
+    "a222 secancel",
+    "a226 separts"
    ]
   },
   {
@@ -2061,7 +2184,8 @@
     "doubleneg"
    ],
    "usedBy": [
-    "a220 complain"
+    "a220 complain",
+    "a228 tripfix"
    ]
   },
   {
@@ -2099,7 +2223,9 @@
     "nowing",
     "presentuse"
    ],
-   "usedBy": []
+   "usedBy": [
+    "a224 solerhabit"
+   ]
   },
   {
    "id": "itthem",
@@ -2137,7 +2263,10 @@
     "personala"
    ],
    "usedBy": [
-    "a203 loorle"
+    "a203 loorle",
+    "a222 lostrobbed",
+    "a223 teinvito",
+    "a225 eachother"
    ]
   },
   {
@@ -2152,7 +2281,9 @@
     "a203 ledouble",
     "a203 loorle",
     "a204 twowords",
-    "a205 likegustar"
+    "a205 likegustar",
+    "a222 lostrobbed",
+    "a228 tripfix"
    ]
   },
   {
@@ -2209,7 +2340,8 @@
     "beforeverb"
    ],
    "usedBy": [
-    "a219 cmdplace"
+    "a219 cmdplace",
+    "a222 askfix"
    ]
   },
   {
@@ -2223,7 +2355,8 @@
    "usedBy": [
     "a205 seemto",
     "a205 amitoo",
-    "a220 complain"
+    "a220 complain",
+    "a221 bodyhurts"
    ]
   },
   {
@@ -2257,7 +2390,9 @@
     "a206 pasteir",
     "a206 pasttime",
     "a209 keepsound",
-    "a210 usedto"
+    "a210 usedto",
+    "a222 secancel",
+    "a224 startstop"
    ]
   },
   {
@@ -2272,7 +2407,8 @@
     "a209 yforms",
     "a209 vowelpast",
     "a210 usedto",
-    "a214 hasdone"
+    "a214 hasdone",
+    "a222 lostrobbed"
    ]
   },
   {
@@ -2283,7 +2419,8 @@
     "pastar"
    ],
    "usedBy": [
-    "a207 wentwas"
+    "a207 wentwas",
+    "a221 sincehow"
    ]
   },
   {
@@ -2321,7 +2458,8 @@
     "estar"
    ],
    "usedBy": [
-    "a208 oddstems"
+    "a208 oddstems",
+    "a223 meetup"
    ]
   },
   {
@@ -2336,7 +2474,8 @@
     "a208 jstems",
     "a211 habia",
     "a212 backevent",
-    "a213 turnsense"
+    "a213 turnsense",
+    "a228 tripfix"
    ]
   },
   {
@@ -2358,7 +2497,9 @@
     "aday"
    ],
    "usedBy": [
-    "a212 backevent"
+    "a212 backevent",
+    "a226 recipesteps",
+    "a228 triptell"
    ]
   },
   {
@@ -2370,7 +2511,8 @@
    ],
    "usedBy": [
     "a216 isimo",
-    "a219 ustedcmd"
+    "a219 ustedcmd",
+    "a224 startstop"
    ]
   },
   {
@@ -2404,7 +2546,8 @@
    "usedBy": [
     "a210 threeodd",
     "a210 thennow",
-    "a211 setscene"
+    "a211 setscene",
+    "a228 triptell"
    ]
   },
   {
@@ -2415,7 +2558,8 @@
     "usedto"
    ],
    "usedBy": [
-    "a211 setscene"
+    "a211 setscene",
+    "a228 triptell"
    ]
   },
   {
@@ -2789,15 +2933,289 @@
     "likegustar"
    ],
    "usedBy": []
+  },
+  {
+   "id": "bodyhurts",
+   "name": "Me duele, me duelen",
+   "introduced": "a221",
+   "needs": [
+    "hurts",
+    "likegustar"
+   ],
+   "usedBy": [
+    "a221 sincehow"
+   ]
+  },
+  {
+   "id": "sincehow",
+   "name": "How long it has lasted",
+   "introduced": "a221",
+   "needs": [
+    "bodyhurts",
+    "pasttime",
+    "presentuse"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "symptoms",
+   "name": "Have it, be it, feel it",
+   "introduced": "a221",
+   "needs": [
+    "feel",
+    "reflexive",
+    "estar"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "lostrobbed",
+   "name": "Lost, missed, stolen",
+   "introduced": "a222",
+   "needs": [
+    "pasteir",
+    "towhom",
+    "meyou"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "secancel",
+   "name": "Se canceló, se retrasó",
+   "introduced": "a222",
+   "needs": [
+    "sesign",
+    "pastar"
+   ],
+   "usedBy": [
+    "a222 askfix"
+   ]
+  },
+  {
+   "id": "askfix",
+   "name": "Problem first, then a question",
+   "introduced": "a222",
+   "needs": [
+    "secancel",
+    "can",
+    "attached"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "teinvito",
+   "name": "Inviting someone",
+   "introduced": "a223",
+   "needs": [
+    "meyou",
+    "wantto",
+    "withme"
+   ],
+   "usedBy": [
+    "a223 politeno",
+    "a223 meetup"
+   ]
+  },
+  {
+   "id": "politeno",
+   "name": "A kind yes, a kind no",
+   "introduced": "a223",
+   "needs": [
+    "teinvito",
+    "haveto",
+    "plans",
+    "reason"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "meetup",
+   "name": "Fixing a time and a place",
+   "introduced": "a223",
+   "needs": [
+    "teinvito",
+    "time",
+    "stayed"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "solerhabit",
+   "name": "Suelo: what I usually do",
+   "introduced": "a224",
+   "needs": [
+    "boot",
+    "nowusual",
+    "often"
+   ],
+   "usedBy": [
+    "a224 startstop"
+   ]
+  },
+  {
+   "id": "startstop",
+   "name": "Starting and stopping",
+   "introduced": "a224",
+   "needs": [
+    "solerhabit",
+    "keepsound",
+    "pastar"
+   ],
+   "usedBy": [
+    "a224 againjust"
+   ]
+  },
+  {
+   "id": "againjust",
+   "name": "Again, and only just",
+   "introduced": "a224",
+   "needs": [
+    "startstop"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "eachother",
+   "name": "nos and se: each other",
+   "introduced": "a225",
+   "needs": [
+    "reflexive",
+    "meyou"
+   ],
+   "usedBy": [
+    "a225 getalong",
+    "a225 whichother"
+   ]
+  },
+  {
+   "id": "getalong",
+   "name": "Getting along",
+   "introduced": "a225",
+   "needs": [
+    "eachother",
+    "withme"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "whichother",
+   "name": "Making it clear",
+   "introduced": "a225",
+   "needs": [
+    "eachother",
+    "agree"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "separts",
+   "name": "se corta, se cortan",
+   "introduced": "a226",
+   "needs": [
+    "sesign",
+    "plural"
+   ],
+   "usedBy": [
+    "a226 amounts",
+    "a226 recipesteps"
+   ]
+  },
+  {
+   "id": "amounts",
+   "name": "Cups and spoonfuls",
+   "introduced": "a226",
+   "needs": [
+    "separts",
+    "withwithout"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "recipesteps",
+   "name": "The steps of a recipe",
+   "introduced": "a226",
+   "needs": [
+    "separts",
+    "inorder"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "futureone",
+   "name": "One word for will",
+   "introduced": "a227",
+   "needs": [
+    "arverbs",
+    "erir"
+   ],
+   "usedBy": [
+    "a227 futurestems",
+    "a227 willorgoing"
+   ]
+  },
+  {
+   "id": "futurestems",
+   "name": "Short stems, same endings",
+   "introduced": "a227",
+   "needs": [
+    "futureone",
+    "irregyo"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "willorgoing",
+   "name": "Voy a or -é?",
+   "introduced": "a227",
+   "needs": [
+    "plans",
+    "futureone"
+   ],
+   "usedBy": [
+    "a228 tripplan"
+   ]
+  },
+  {
+   "id": "tripplan",
+   "name": "Planning together",
+   "introduced": "a228",
+   "needs": [
+    "willorgoing",
+    "weather",
+    "transport"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "tripfix",
+   "name": "When it goes wrong",
+   "introduced": "a228",
+   "needs": [
+    "solve",
+    "oddstems",
+    "towhom"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "triptell",
+   "name": "Telling the story",
+   "introduced": "a228",
+   "needs": [
+    "usedto",
+    "inorder",
+    "threeodd"
+   ],
+   "usedBy": []
   }
  ],
  "totals": {
-  "units": 56,
-  "nodes": 386,
-  "exercises": 5513,
-  "onPath": 2712,
-  "words": 638,
-  "concepts": 173
+  "units": 64,
+  "nodes": 442,
+  "exercises": 6342,
+  "onPath": 3131,
+  "words": 731,
+  "concepts": 197
  },
  "catalog": {
   "1": {
@@ -2807,17 +3225,17 @@
   },
   "2": {
    "mechanic": "tiles",
-   "items": 503,
+   "items": 582,
    "sample": "f1.bye.tilesEs"
   },
   "3": {
    "mechanic": "typed",
-   "items": 503,
+   "items": 582,
    "sample": "f1.diego.typeEn"
   },
   "4": {
    "mechanic": "typed",
-   "items": 503,
+   "items": 582,
    "sample": "f1.thanks.typeEs"
   },
   "5": {
@@ -2827,7 +3245,7 @@
   },
   "6": {
    "mechanic": "typed",
-   "items": 638,
+   "items": 731,
    "sample": "f1.w-por_favor.one"
   },
   "7": {
@@ -2872,7 +3290,7 @@
   },
   "15": {
    "mechanic": "choice",
-   "items": 639,
+   "items": 732,
    "sample": "f1.w-hola.mean"
   },
   "16": {
@@ -2907,7 +3325,7 @@
   },
   "22": {
    "mechanic": "match",
-   "items": 30,
+   "items": 37,
    "sample": "f1.pairs"
   },
   "23": {
@@ -2937,7 +3355,7 @@
   },
   "28": {
    "mechanic": "match",
-   "items": 13,
+   "items": 15,
    "sample": "f3.grp"
   },
   "29": {
@@ -2947,22 +3365,22 @@
   },
   "30": {
    "mechanic": "match",
-   "items": 4,
+   "items": 5,
    "sample": "f7.m2"
   },
   "31": {
    "mechanic": "typed",
-   "items": 73,
+   "items": 81,
    "sample": "f1.bye.dict"
   },
   "32": {
    "mechanic": "tiles",
-   "items": 503,
+   "items": 582,
    "sample": "f1.diego.hearTiles"
   },
   "33": {
    "mechanic": "choice",
-   "items": 21,
+   "items": 25,
    "sample": "f1.ana.hearMc"
   },
   "34": {
@@ -2977,7 +3395,7 @@
   },
   "36": {
    "mechanic": "gaps",
-   "items": 34,
+   "items": 39,
    "sample": "f6.tired.hearPick"
   },
   "37": {
@@ -2992,7 +3410,7 @@
   },
   "39": {
    "mechanic": "choice",
-   "items": 52,
+   "items": 61,
    "sample": "f7.phone"
   },
   "40": {
@@ -3012,7 +3430,7 @@
   },
   "43": {
    "mechanic": "choice",
-   "items": 13,
+   "items": 14,
    "sample": "f1.replyHear"
   },
   "44": {
@@ -3022,7 +3440,7 @@
   },
   "45": {
    "mechanic": "choice",
-   "items": 39,
+   "items": 48,
    "sample": "f8.long"
   },
   "46": {
@@ -3047,7 +3465,7 @@
   },
   "50": {
    "mechanic": "speak",
-   "items": 55,
+   "items": 67,
    "sample": "f3.visit.sayEs"
   },
   "51": {
@@ -3097,22 +3515,22 @@
   },
   "60": {
    "mechanic": "gaps",
-   "items": 47,
+   "items": 57,
    "sample": "f4.g4"
   },
   "61": {
    "mechanic": "gaps",
-   "items": 504,
+   "items": 583,
    "sample": "f1.ana.gapPick"
   },
   "62": {
    "mechanic": "gaps",
-   "items": 502,
+   "items": 581,
    "sample": "f1.dias.gapType"
   },
   "63": {
    "mechanic": "gaps",
-   "items": 11,
+   "items": 14,
    "sample": "f1.dias.gapBank"
   },
   "64": {
@@ -3127,7 +3545,7 @@
   },
   "66": {
    "mechanic": "gaps",
-   "items": 6,
+   "items": 8,
    "sample": "f3.use"
   },
   "67": {
@@ -3137,12 +3555,12 @@
   },
   "68": {
    "mechanic": "gaps, typed",
-   "items": 9,
+   "items": 11,
    "sample": "f1.dlg"
   },
   "69": {
    "mechanic": "gaps",
-   "items": 16,
+   "items": 18,
    "sample": "a102.para"
   },
   "70": {
@@ -3152,7 +3570,7 @@
   },
   "71": {
    "mechanic": "typed",
-   "items": 49,
+   "items": 55,
    "sample": "f5.c1"
   },
   "72": {
@@ -3177,7 +3595,7 @@
   },
   "76": {
    "mechanic": "gaps, choice",
-   "items": 31,
+   "items": 34,
    "sample": "f4.ad1"
   },
   "77": {
@@ -3202,12 +3620,12 @@
   },
   "81": {
    "mechanic": "tiles, choice",
-   "items": 16,
+   "items": 19,
    "sample": "f3.eat.wordOrder"
   },
   "82": {
    "mechanic": "typed, choice",
-   "items": 21,
+   "items": 27,
    "sample": "f3.neg"
   },
   "83": {
@@ -3217,12 +3635,12 @@
   },
   "84": {
    "mechanic": "choice",
-   "items": 35,
+   "items": 38,
    "sample": "f2.hw"
   },
   "85": {
    "mechanic": "choice",
-   "items": 13,
+   "items": 17,
    "sample": "f3.form"
   },
   "86": {
@@ -3237,7 +3655,7 @@
   },
   "88": {
    "mechanic": "typed",
-   "items": 3,
+   "items": 4,
    "sample": "a102.fin"
   },
   "89": {
@@ -3262,12 +3680,12 @@
   },
   "93": {
    "mechanic": "tiles",
-   "items": 13,
+   "items": 16,
    "sample": "f3.long"
   },
   "94": {
    "mechanic": "choice",
-   "items": 7,
+   "items": 8,
    "sample": "f4.room"
   },
   "95": {
@@ -3282,32 +3700,32 @@
   },
   "97": {
    "mechanic": "choice",
-   "items": 48,
+   "items": 59,
    "sample": "f5.blog"
   },
   "98": {
    "mechanic": "choice",
-   "items": 25,
+   "items": 32,
    "sample": "f5.who"
   },
   "99": {
    "mechanic": "choice",
-   "items": 31,
+   "items": 41,
    "sample": "f8.ctx"
   },
   "100": {
-   "mechanic": "tap",
-   "items": 8,
+   "mechanic": "tap, choice",
+   "items": 10,
    "sample": "f4.tapR"
   },
   "101": {
    "mechanic": "choice",
-   "items": 10,
+   "items": 12,
    "sample": "a102.next"
   },
   "102": {
-   "mechanic": "gaps, typed",
-   "items": 7,
+   "mechanic": "gaps, typed, choice",
+   "items": 8,
    "sample": "f6.comp"
   },
   "103": {
@@ -3322,7 +3740,7 @@
   },
   "105": {
    "mechanic": "choice",
-   "items": 13,
+   "items": 15,
    "sample": "f1.reply"
   },
   "106": {
@@ -3337,17 +3755,17 @@
   },
   "108": {
    "mechanic": "choice",
-   "items": 22,
+   "items": 31,
    "sample": "f1.time"
   },
   "109": {
    "mechanic": "dialog",
-   "items": 6,
+   "items": 7,
    "sample": "f1.meet"
   },
   "110": {
    "mechanic": "dialog",
-   "items": 6,
+   "items": 8,
    "sample": "a101.role"
   },
   "111": {
@@ -3357,7 +3775,7 @@
   },
   "112": {
    "mechanic": "dialog",
-   "items": 10,
+   "items": 14,
    "sample": "a102.chat"
   },
   "113": {
@@ -3367,7 +3785,7 @@
   },
   "114": {
    "mechanic": "dialog",
-   "items": 20,
+   "items": 22,
    "sample": "f7.form"
   },
   "115": {
@@ -3387,12 +3805,12 @@
   },
   "118": {
    "mechanic": "write",
-   "items": 12,
+   "items": 20,
    "sample": "f4.desc"
   },
   "119": {
    "mechanic": "write",
-   "items": 3,
+   "items": 4,
    "sample": "a103.sum"
   },
   "120": {
