@@ -1,5 +1,5 @@
 /** Practice modes 153–168 from the exercise catalog, under original names. */
-import { allExercises, getExercise, getUnit, matchId, units, words } from '../content';
+import { exercisesOf, getExercise, getUnit, matchId, units, words } from '../content';
 import type { State } from '../store/state';
 import type { Exercise, Modality } from '../types';
 import { openedUnits } from './path';
@@ -12,8 +12,7 @@ export interface Mode { id: string; num: number; name: string; rule: string; gro
 
 const seenUnits = (s: State) => { const u = openedUnits(s); return u.length ? u : units.slice(0, 1); };
 export function pool(s: State, f: Partial<Filter> = {}): Exercise[] {
-  const ok = new Set(f.unit ? [f.unit] : seenUnits(s).map((u) => u.id));
-  return allExercises().filter((e) => e.kind !== 'teach' && ok.has(e.unitId) && usable(s, e) && (!f.concept || e.concept === f.concept) && (!f.mod || e.mod === f.mod));
+  return (f.unit ? [f.unit] : seenUnits(s).map((u) => u.id)).flatMap(exercisesOf).filter((e) => e.kind !== 'teach' && usable(s, e) && (!f.concept || e.concept === f.concept) && (!f.mod || e.mod === f.mod));
 }
 const recent = (s: State) => new Set(s.attempts.slice(-40).map((a) => a.ex));
 /** Fresh items first, no two with the same underlying sentence in a row. */
@@ -47,7 +46,7 @@ const seedOf = (now: number) => String(Math.floor(now / 1000));
 export const MODES: Mode[] = [
   { id: 'today', num: 164, name: 'Today’s mix', group: 'today', rule: 'Items that are due, then your weak spots, then older material.', pick: (s, f, now) => { const due = dueConcepts(s, now), weak = weakConcepts(s), sd = seedOf(now); const a = byConcept(s, [...new Set([...due, ...weak])], f.size, sd); return [...a, ...take(s, pool(s).filter((e) => quick(e) && !a.includes(e.id)), f.size - a.length, sd)]; } },
   { id: 'mistakes', num: 159, name: 'Second chances', group: 'today', rule: 'Questions you got wrong. Answer one correctly twice, without help, to clear it.', pick: (s, f) => [...s.mistakes].sort((a, b) => a.at - b.at).map((m) => m.ex).filter((x) => { const e = getExercise(x); return e && usable(s, e); }).slice(0, f.size) },
-  { id: 'words', num: 160, name: 'Word recall', group: 'today', rule: 'Words that are due, asked in different ways.', pick: (s, f, now) => { const sd = seedOf(now), order = [...new Set([...dueWords(s, now), ...learnedWords(s, sd)])]; const out: string[] = []; for (const w of order) { if (out.length >= f.size) break; const c = s.words[w], all = allExercises().filter((e) => e.word === w && usable(s, e)); const hard = all.filter((e) => ['typed', 'flash', 'speak'].includes(e.kind)); const e = shuffle(c && c.s >= 1 && hard.length ? hard : all, sd + w)[0]; if (e) out.push(e.id); } return out; } },
+  { id: 'words', num: 160, name: 'Word recall', group: 'today', rule: 'Words that are due, asked in different ways.', pick: (s, f, now) => { const sd = seedOf(now), order = [...new Set([...dueWords(s, now), ...learnedWords(s, sd)])]; const out: string[] = []; for (const w of order) { if (out.length >= f.size) break; const c = s.words[w], all = exercisesOf(w.slice(0, w.indexOf(':'))).filter((e) => e.word === w && usable(s, e)); const hard = all.filter((e) => ['typed', 'flash', 'speak'].includes(e.kind)); const e = shuffle(c && c.s >= 1 && hard.length ? hard : all, sd + w)[0]; if (e) out.push(e.id); } return out; } },
   { id: 'refresh', num: 166, name: 'Daily refresh', group: 'today', rule: 'A short walk through units you finished earlier.', pick: (s, f, now) => { const u = seenUnits(s).map((x) => x.id), old = new Set(u.length > 2 ? u.slice(0, -1) : u); return take(s, pool(s).filter((e) => quick(e) && old.has(e.unitId) && e.diff >= 2), f.size, seedOf(now)); } },
   { id: 'listening', num: 162, name: 'Listening', group: 'skills', rule: 'Only listening exercises.', pick: (s, f, now) => take(s, pool(s, { ...f, mod: 'listening' }), f.size, seedOf(now)) },
   { id: 'focus', num: 163, name: 'Sharp ears', group: 'skills', rule: 'Similar sounds, dictation and missing words.', pick: (s, f, now) => take(s, pool(s, f).filter((e) => [23, 24, 26, 31, 33, 35, 36, 37, 38, 42, 44, 70, 115].includes(e.type)), f.size, seedOf(now)) },

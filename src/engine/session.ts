@@ -1,5 +1,5 @@
 /** Sessions: build a queue, record each answer once, finish and reward. All functions return a new state. */
-import { allExercises, getExercise, getNode, getUnit, sibling } from '../content';
+import { exercisesOf, getExercise, getNode, getUnit, sibling } from '../content';
 import { dayKey, emptyDay, MAX_ATTEMPTS, MAX_MISTAKES, type Session, type State } from '../store/state';
 import type { Exercise, MediaRef, Result } from '../types';
 import { isGood } from './grade';
@@ -15,7 +15,7 @@ export function startNode(s: State, nodeId: string, now: number): State {
   const n = getNode(nodeId); if (!n) return s;
   const all = n.exercises.map((id) => getExercise(id)).filter((e): e is Exercise => !!e), ok = all.filter((e) => usable(s, e));
   // With listening or speaking switched off, a node made only of those is replaced by other work on the same unit.
-  const list = ok.some((e) => e.kind !== 'teach') ? ok : shuffle(allExercises().filter((e) => e.unitId === n.unitId && usable(s, e) && ['choice', 'typed', 'tiles', 'gaps'].includes(e.kind)), nodeId).slice(0, 7);
+  const list = ok.some((e) => e.kind !== 'teach') ? ok : shuffle(exercisesOf(n.unitId).filter((e) => usable(s, e) && ['choice', 'typed', 'tiles', 'gaps'].includes(e.kind)), nodeId).slice(0, 7);
   const id = `${nodeId}@${now}`;
   return { ...s, session: { id, nodeId, unitId: n.unitId, mode: n.type === 'checkpoint' ? 'checkpoint' : 'node', title: n.title, queue: list.map((e) => ({ ex: e.id })), i: 0, results: [], startedAt: now, seed: id } };
 }

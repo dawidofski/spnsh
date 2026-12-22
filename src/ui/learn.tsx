@@ -1,5 +1,5 @@
 import { memo, useEffect, useMemo, useRef, useState } from 'react';
-import { getExercise, getNode, getUnit, nodes, SECTIONS, units } from '../content';
+import { getNode, getUnit, nodes, SECTIONS, units } from '../content';
 import { PLAN } from '../content/manifest';
 import { currentNode, isDone, lockedReason, nodeState, unitProgress, type NodeState } from '../engine/path';
 import { startSkip } from '../engine/session';
@@ -18,7 +18,7 @@ const SHAPE: Record<string, string> = {
 const STATE: Record<NodeState, string> = { locked: 'Locked', available: 'Open', current: 'You are here', progress: 'In progress', done: 'Completed', review: 'Review due', skipped: 'Skipped, open any time' };
 const mins = (sec: number) => `${Math.max(1, Math.round(sec / 60))} min`;
 const BADGE: Partial<Record<NodeState, string>> = { done: 'check', locked: 'lock', review: 'clock', progress: 'play' };
-const videosIn = (n: PathNode) => n.exercises.flatMap((id) => { const e = getExercise(id); return e?.kind === 'teach' && e.video ? [e.video] : []; });
+const videosIn = (n: PathNode) => getUnit(n.unitId)!.media.filter((v) => `${n.unitId}.${v.at}` === n.id);
 const xOf = new Map<string, number>(), filmed = new Set<string>();
 const placeAll = () => { if (!xOf.size) nodes.forEach((n, i) => { xOf.set(n.id, n.type === 'checkpoint' ? 0 : X[i % X.length]); if (videosIn(n).length) filmed.add(n.id); }); };
 

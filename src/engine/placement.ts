@@ -1,5 +1,5 @@
 /** Placement: a short search over units. Each unit is tested with one understanding item and two production items. */
-import { allExercises, getExercise, units } from '../content';
+import { exercisesOf, getExercise, units } from '../content';
 import type { State } from '../store/state';
 import type { Exercise } from '../types';
 import { isGood } from './grade';
@@ -9,7 +9,7 @@ import { usable } from './session';
 export const PER_UNIT = 3;
 const produces = (e: Exercise) => e.kind === 'typed' || e.kind === 'tiles' || (e.kind === 'gaps' && e.mode === 'type');
 export function itemsFor(s: State, unitId: string, seed: string): string[] {
-  const pool = allExercises().filter((e) => e.unitId === unitId && usable(s, e) && e.diff >= 2);
+  const pool = exercisesOf(unitId).filter((e) => usable(s, e) && e.diff >= 2);
   const make = shuffle(pool.filter((e) => produces(e) && e.kind === 'typed' && e.lang === 'es'), seed), read = shuffle(pool.filter((e) => e.kind === 'choice' || (e.kind === 'typed' && e.lang === 'en')), seed);
   const out: Exercise[] = [], used = new Set<string>(); const root = (e: Exercise) => e.id.split('.').slice(0, 2).join('.');
   const push = (from: Exercise[]) => { const e = from.find((x) => !used.has(root(x))); if (e) { used.add(root(e)); out.push(e); } };

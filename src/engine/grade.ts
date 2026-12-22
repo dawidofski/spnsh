@@ -52,6 +52,7 @@ const dropSubject = (s: string) => s.replace(/^(no )?(yo|tú|nosotros|nosotras) 
 /** Words of the course. A slip that spells another real word (madre / padre, he / she) is a mistake, not a typo. */
 let lexicon: () => Record<'es' | 'en', Set<string>> = () => ({ es: new Set(), en: new Set() });
 export const setLexicon = (load: () => Record<'es' | 'en', Set<string>>) => { let kept: ReturnType<typeof load> | null = null; lexicon = () => (kept ??= load()); };
+export const warmLexicon = () => void lexicon();
 const EN_WORDS = new Set('he she his has had her here there where then than now not no on in an a at it is i we me my am are was her him them this that these those some come same can car cat day days one'.split(' '));
 const realWord = (w: string, lang: 'es' | 'en') => (lang === 'en' && EN_WORDS.has(w)) || lexicon()[lang].has(w);
 

@@ -43,7 +43,7 @@ export type Kind = Exercise['kind'];
 export type NodeType = 'lesson' | 'guide' | 'think' | 'story' | 'listen' | 'talk' | 'review' | 'checkpoint' | 'sounds';
 export interface PathNode {
   id: string; unitId: string; type: NodeType; title: string; goal: string; minutes: number;
-  exercises: string[]; story?: Line[];
+  exercises: string[]; /** kinds of hand-made items in it */ kinds: Exercise['kind'][]; story?: Line[];
 }
 export interface Word {
   id: string; es: string; en: string; pos: string; gender?: 'm' | 'f'; /** plural-only nouns such as las gafas */ plural?: 'm' | 'f'; img?: string;

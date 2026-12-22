@@ -165,7 +165,8 @@ function wordOp(w: Word, op: string, all: Word[], uid: string): Draft {
   }
 }
 
-export function compile(src: UnitSrc): { unit: Unit; exercises: Exercise[]; concepts: Concept[] } {
+/** The unit, its trail and its words are ready at once. The exercises, most of the work, are built when they are first asked for. */
+export function compile(src: UnitSrc): { unit: Unit; readonly exercises: Exercise[]; concepts: Concept[] } {
   const u = src.id;
   const concepts: Concept[] = rows(src.concepts).map(([id, name, def, pre, conf]) => ({ id, name, def, unit: u, prereqs: (pre ?? '').split(',').map((s) => s.trim()).filter(Boolean), ...(conf ? { confusions: conf.split(';').map((s) => s.trim()) } : {}) }));
   for (const c of concepts) if (/\s\/\s/.test(c.name) || /\.\s\/\s/.test(c.def)) throw new Error(`${u}: topic ${c.id} contains accepted answers. They belong in the sentence row.`);
@@ -175,6 +176,7 @@ export function compile(src: UnitSrc): { unit: Unit; exercises: Exercise[]; conc
     const gender = pos === 'm' || pos === 'f' ? pos : undefined, plural = pos === 'mpl' ? 'm' : pos === 'fpl' ? 'f' : undefined;
     return { id: `${u}:${w}`, es: w, en: tr, pos: gender || plural ? 'noun' : pos, ...(gender ? { gender } : {}), ...(plural ? { plural } : {}), ...(img ? { img } : {}), example: { es: a.trim(), en: c.trim() }, ...(def ? (def.startsWith('note:') ? { note: def.slice(5).trim() } : { def }) : {}), unitId: u, concept: concept || main, ...(also ? { also: alts(also) } : {}) } as Word;
   });
+  const build = () => {
   const sents: Sent[] = rows(src.sents).map(([key, e, n, concept, wrong, why]) => {
     const variants = alts(e.replace(/[{}]/g, '')), bad = (wrong ?? '').split(',').map((s) => s.trim()).filter(Boolean);
     const m = /^([^{]*)\{([^}]+)\}(.*)$/.exec(alts(e)[0]), plain = (t: string) => t.replace(/[¿?¡!.,]/g, '').trim().toLowerCase();
@@ -199,21 +201,27 @@ export function compile(src: UnitSrc): { unit: Unit; exercises: Exercise[]; conc
     const it = src.items[key]; if (!it) throw new Error(`${u}: unknown item ${key}`);
     return add(`${u}.${key}`, it);
   };
-  /** A video that explains something comes straight after the opening cards, so practice follows it. One entirely in Spanish closes the lesson. */
-  const withVideos = (key: string, list: string[]) => {
-    for (const v of src.media ?? []) if (v.at === key) {
-      const id = add(`${u}.video-${v.id}`, { type: 0, concept: '', mod: v.lang === 'es' ? 'listening' : 'reading', prompt: '', diff: 1, kind: 'teach', title: v.topic, body: [], examples: [], video: v } as Draft);
-      let i = 0; while (i < list.length && out.get(list[i])!.kind === 'teach') i++;
-      list.splice(v.lang === 'es' ? list.length : i, 0, id);
-    }
-    return list;
-  };
-  const nodes: PathNode[] = src.nodes.map((n) => ({ id: `${u}.${n.key}`, unitId: u, type: n.type, title: n.title, goal: n.goal, minutes: (n.min ?? 6) + Math.round((src.media ?? []).filter((v) => v.at === n.key).reduce((t, v) => t + v.seconds, 0) / 60), exercises: withVideos(n.key, n.ex.trim().split(/\s+/).map(make)), ...(n.story ? { story: lines(n.story) } : {}) }));
+  for (const n of src.nodes) for (const tok of n.ex.trim().split(/\s+/)) if (make(tok) !== idOf(tok)) throw new Error(`${u}: ${tok} got another id than the trail expects`);
+  for (const v of src.media ?? []) add(`${u}.video-${v.id}`, { type: 0, concept: '', mod: v.lang === 'es' ? 'listening' : 'reading', prompt: '', diff: 1, kind: 'teach', title: v.topic, body: [], examples: [], video: v } as Draft);
   const unused = Object.keys(src.items).filter((k) => !out.has(`${u}.${k}`)); if (unused.length) throw new Error(`${u}: items never used: ${unused}`);
   // Extra variants per sentence give reviews and retries fresh material.
   for (const s of sents) for (const op of ['typeEs', 'tilesEs', 'hearTiles', 'typeEn', ...(s.gap && s.wrong.length ? ['gapPick', 'gapType'] : [])]) make(`${s.key}.${op}`);
   for (const w of words) for (const op of ['mean', 'one', ...(w.img ? ['picWord'] : [])]) make(`w:${w.es.replace(/ /g, '_')}.${op}`);
-  return { unit: { id: u, section: src.section, title: src.title, titleEs: src.es, scenario: src.scenario, goals: src.goals, concepts: concepts.map((c) => c.id), guide: src.guide, refs: src.refs, media: src.media ?? [], nodes, words }, exercises: [...out.values()], concepts };
+  return [...out.values()];
+  };
+  const idOf = (tok: string) => `${u}.` + (tok.startsWith('+') ? `new-${tok.slice(1).split(',').join('-')}` : tok.startsWith('w:') ? `w-${tok.slice(2)}` : tok);
+  const teaches = (tok: string) => tok.startsWith('+') || src.items[tok]?.kind === 'teach';
+  /** A video that explains something comes straight after the opening cards, so practice follows it. One entirely in Spanish closes the lesson. */
+  const withVideos = (key: string, list: string[]) => {
+    for (const v of src.media ?? []) if (v.at === key) {
+      let i = 0; while (i < list.length && (teaches(list[i]) || list[i].startsWith('video:'))) i++;
+      list.splice(v.lang === 'es' ? list.length : i, 0, `video:${v.id}`);
+    }
+    return list.map((t) => (t.startsWith('video:') ? `${u}.video-${t.slice(6)}` : idOf(t)));
+  };
+  const nodes: PathNode[] = src.nodes.map((n) => ({ id: `${u}.${n.key}`, unitId: u, type: n.type, title: n.title, goal: n.goal, minutes: (n.min ?? 6) + Math.round((src.media ?? []).filter((v) => v.at === n.key).reduce((t, v) => t + v.seconds, 0) / 60), exercises: withVideos(n.key, n.ex.trim().split(/\s+/)), kinds: [...new Set(n.ex.trim().split(/\s+/).flatMap((t) => src.items[t]?.kind ?? []))], ...(n.story ? { story: lines(n.story) } : {}) }));
+  let built: Exercise[] | undefined;
+  return { unit: { id: u, section: src.section, title: src.title, titleEs: src.es, scenario: src.scenario, goals: src.goals, concepts: concepts.map((c) => c.id), guide: src.guide, refs: src.refs, media: src.media ?? [], nodes, words }, get exercises() { return (built ??= build()); }, concepts };
 }
 export const book = (who: 'B' | 'N', pages: string, topic: string): SourceRef => ({ src: who === 'B' ? 'Bregstein, Complete Spanish Step-by-Step' : 'Nissenberg, Complete Spanish Grammar (Premium)', loc: `PDF p. ${pages}`, topic });
 /** Plan curricular del Instituto Cervantes, C1–C2 inventories. Used to decide what to teach, not copied. */
