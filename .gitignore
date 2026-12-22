@@ -1,0 +1,17 @@
+# Private source material and working extracts: never publish
+*.pdf
+.work/
+# Personal progress backups
+spanish-progress-*.json
+# Local
+.claude/
+node_modules/
+dist/
+coverage/
+test-results/
+playwright-report/
+.env*
+*.log
+# The original brief and exercise list stay on this computer
+Claude - Spanish App Master Prompt.md
+types of excersises.md

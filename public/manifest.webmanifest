@@ -1,0 +1,8 @@
+{
+  "id": "./", "name": "Sendero: learn Spanish", "short_name": "Sendero", "description": "A free Spanish course that works offline.",
+  "lang": "en", "start_url": "./#/learn", "scope": "./", "display": "standalone", "background_color": "#eef4f8", "theme_color": "#1f2a44", "categories": ["education"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" }, { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

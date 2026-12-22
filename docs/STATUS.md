@@ -1,0 +1,51 @@
+# Status
+
+Last updated 2026-12-22. Update this file with every batch of lessons.
+
+## What exists
+
+- The app: trail with videos on it, player, practice, stories, word list, profile, settings, backups, offline use, update prompt.
+- 46 of 126 planned units: all 8 Foundation units, all 28 A1 units and A2 units 1 to 10 (object pronouns and the two past tenses). Counts are in [COVERAGE.md](COVERAGE.md).
+- All 122 in-lesson exercise types on the list, plus 141 and 152 to 168. The list itself has no numbers 123 to 140 or 142 to 151. Changes to fit Spanish or an app without a server are named in COVERAGE.md.
+
+## What does not exist
+
+- A2 units 11 to 28, and all of B1 and B2. The plan names each unit, its grammar and its book pages, but no lessons are written. **This is not yet a course to B2.**
+- Recorded human audio. The app uses the voice installed on the device.
+- A real conversation partner. Conversations are scripted and accept many replies.
+- Pronunciation scoring. Speaking tasks compare recognised words where the browser supports it, otherwise the learner judges.
+
+## Sources
+
+- Both textbooks: contents read and linked to planned units by PDF page. Lessons were not copied.
+- YouTube: 72 videos sit on the trail, at least one in every written unit. Each was chosen after reading its captions (automatic captions, by an AI, not watched by a person) and plays inside the app. Two thirds (48) come from channels outside the supplied list, because those had nothing short on the exact subject or do not allow embedding. All are named in [SOURCES.md](SOURCES.md).
+
+## Language review
+
+Each batch was written, then read by a second AI reviewer, and its findings were checked and applied. **No teacher or native speaker has reviewed the Spanish.** That is the most useful next check.
+
+The reviews mostly found correct answers that the app refused. Common word pairs (shop/store, coche/carro) and digits are now accepted everywhere, but a learner will still meet correct answers that are marked wrong.
+
+## Tested
+
+| Check | How | Result |
+|---|---|---|
+| Every activity can be finished | Simulated browser plays all of them | See `npm test` |
+| Wrong answers, repeats, placement, skipping | Automated tests | See `npm test` |
+| Damaged save, full storage, two tabs, old versions | Automated tests | See `npm test` |
+| Damaged save | Chromium, by hand | Recovered, with a notice |
+| Export on one address, restore on a clean one | Chromium, by hand | Same progress, unfinished activity and review data |
+| Cut-off file, and a file from another app | Chromium, by hand | Refused, nothing changed |
+| Address with a subfolder, like GitHub Pages | Chromium, by hand | Works |
+| Update with saved progress, and offline start | Chromium, by hand | Works |
+
+## Not tested
+
+- A real phone, iPhone Safari, Firefox, or a screen reader.
+- Spanish audio. The computer used has no Spanish voice, so only the "no voice" path was seen.
+
+## Next
+
+1. A teacher or native speaker reads the published units.
+2. Try it on the learner's own phone, with sound.
+3. Write A2 units 11 to 28 in batches of five, then B1 and B2, following [AUTHORING.md](AUTHORING.md).

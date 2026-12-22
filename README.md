@@ -1,0 +1,48 @@
+# Sendero
+
+A Spanish course for English speakers that runs in the browser, works offline and can be installed on a phone. No account, no server, no tracking.
+
+**Open it:** <https://dawidofski.github.io/spnsh/>
+
+**Published so far:** Foundation (8 units), all of A1 (28 units) and the first 10 of 28 A2 units. The rest of A2, B1 and B2 are planned in [manifest.ts](src/content/manifest.ts) but not written. See [docs/STATUS.md](docs/STATUS.md).
+
+## Run it
+
+Needs Node 24.
+
+```
+npm ci
+npm run dev        # http://localhost:5199
+npm test           # everything, including content checks
+npm run build      # makes dist/ and checks it, including offline use
+npm run preview    # the finished build, http://localhost:5198
+```
+
+`node scripts/serve-subpath.mjs` serves the build under `/spanish/`, the way GitHub Pages does.
+
+## Publishing
+
+Every push to `main` is tested, built and published by `.github/workflows/deploy.yml`. You can also start it by hand under Actions. `.gitignore` keeps the textbooks, research files and progress backups out. In a copy of this repository, first set Settings, Pages, Source to **GitHub Actions**.
+
+Progress belongs to the address, so keep the repository name. If the address changes, export a backup at the old one and restore it at the new one.
+
+## Videos
+
+Videos are optional stops on the trail and play inside the app through YouTube's privacy-enhanced player. They need a connection, and YouTube receives a request only after "Play video" is pressed. Everything else works offline.
+
+## Install it on a phone
+
+- **Android, Chrome:** menu with three dots, Add to Home screen, Install.
+- **iPhone, Safari:** Share, Add to Home Screen, Add. On iPhone the installed app keeps separate progress from Safari, so move progress with a backup.
+
+## Progress and backups
+
+- Every answer is saved in the browser at once. Copies are also kept in the browser: the last 3 lessons, 7 days and 3 safety copies.
+- If the main save is damaged, the app goes back to the newest good copy and says so.
+- Those copies disappear if the browser data is cleared. **Only an exported file survives that.** Use Profile, Backup and restore.
+- Chrome and Edge on a computer can also keep one file up to date automatically.
+- New versions of the app wait until the learner presses "Update now", and never touch saved progress.
+
+## More
+
+[Writing lessons](docs/AUTHORING.md), [course coverage](docs/COVERAGE.md), [sources](docs/SOURCES.md), [status](docs/STATUS.md).

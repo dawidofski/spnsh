@@ -1,0 +1,2875 @@
+{
+ "bySkill": {
+  "vocab": 1204,
+  "reading": 567,
+  "writing": 908,
+  "grammar": 1064,
+  "listening": 644,
+  "speaking": 87
+ },
+ "byDifficulty": {
+  "1": 703,
+  "2": 2132,
+  "3": 1145,
+  "4": 494
+ },
+ "bySection": {
+  "foundation": 794,
+  "a1": 2753,
+  "a2": 927
+ },
+ "units": [
+  {
+   "id": "f1",
+   "title": "Say hello",
+   "activities": 6,
+   "exercises": 98,
+   "words": 9,
+   "videos": 1,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 27–28"
+   ]
+  },
+  {
+   "id": "f2",
+   "title": "Sounds you can trust",
+   "activities": 6,
+   "exercises": 102,
+   "words": 12,
+   "videos": 2,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 18–28"
+   ]
+  },
+  {
+   "id": "f3",
+   "title": "Words you already know",
+   "activities": 6,
+   "exercises": 96,
+   "words": 10,
+   "videos": 3,
+   "sources": [
+    "Language Transfer, Complete Spanish, Track 2",
+    "Language Transfer, Complete Spanish, Track 3",
+    "Language Transfer, Complete Spanish, Track 4",
+    "Language Transfer, Complete Spanish, Track 6",
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 45–61"
+   ]
+  },
+  {
+   "id": "f4",
+   "title": "The and a",
+   "activities": 6,
+   "exercises": 114,
+   "words": 12,
+   "videos": 1,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 30–44",
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 315–353"
+   ]
+  },
+  {
+   "id": "f5",
+   "title": "Who are you?",
+   "activities": 6,
+   "exercises": 97,
+   "words": 10,
+   "videos": 1,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 45–61",
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 60–63",
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 371–377",
+    "Butterfly Spanish, 01:07–02:22"
+   ]
+  },
+  {
+   "id": "f6",
+   "title": "How and where",
+   "activities": 7,
+   "exercises": 99,
+   "words": 10,
+   "videos": 2,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 45–61",
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 62–64",
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 59–70",
+    "Español con Juan, 00:00–02:02"
+   ]
+  },
+  {
+   "id": "f7",
+   "title": "Numbers and age",
+   "activities": 7,
+   "exercises": 103,
+   "words": 12,
+   "videos": 2,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 79–82",
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 117–131",
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 38–44"
+   ]
+  },
+  {
+   "id": "f8",
+   "title": "When you get stuck",
+   "activities": 7,
+   "exercises": 85,
+   "words": 10,
+   "videos": 2,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 62–78",
+    "Language Transfer, Complete Spanish, Track 6"
+   ]
+  },
+  {
+   "id": "a101",
+   "title": "Order at a café",
+   "activities": 6,
+   "exercises": 100,
+   "words": 12,
+   "videos": 2,
+   "sources": [
+    "Language Transfer, Complete Spanish, Track 4",
+    "Dreaming Spanish, 00:03–02:10",
+    "SpanishPod101, 00:18",
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 79–82"
+   ]
+  },
+  {
+   "id": "a102",
+   "title": "What do you do?",
+   "activities": 7,
+   "exercises": 94,
+   "words": 11,
+   "videos": 1,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 99–116",
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 19–28",
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 62–78"
+   ]
+  },
+  {
+   "id": "a103",
+   "title": "Family and home",
+   "activities": 6,
+   "exercises": 99,
+   "words": 13,
+   "videos": 2,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 132–186",
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 418–425",
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 45–61"
+   ]
+  },
+  {
+   "id": "a104",
+   "title": "Likes and dislikes",
+   "activities": 6,
+   "exercises": 100,
+   "words": 11,
+   "videos": 1,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 223–235",
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 398–402"
+   ]
+  },
+  {
+   "id": "a105",
+   "title": "Your day",
+   "activities": 7,
+   "exercises": 106,
+   "words": 11,
+   "videos": 2,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 99–116",
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 79–98",
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 132–155",
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 19–35",
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 128–130"
+   ]
+  },
+  {
+   "id": "a106",
+   "title": "Around the house",
+   "activities": 7,
+   "exercises": 110,
+   "words": 13,
+   "videos": 1,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 186–221",
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 455–463"
+   ]
+  },
+  {
+   "id": "a107",
+   "title": "This one, that one",
+   "activities": 8,
+   "exercises": 103,
+   "words": 12,
+   "videos": 1,
+   "sources": [
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 430–439",
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 156–186"
+   ]
+  },
+  {
+   "id": "a108",
+   "title": "Clothes and colours",
+   "activities": 7,
+   "exercises": 111,
+   "words": 14,
+   "videos": 2,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 156–186",
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 99–116"
+   ]
+  },
+  {
+   "id": "a109",
+   "title": "Numbers to a thousand",
+   "activities": 8,
+   "exercises": 100,
+   "words": 14,
+   "videos": 2,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 79–85",
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 506–517"
+   ]
+  },
+  {
+   "id": "a110",
+   "title": "Dates and birthdays",
+   "activities": 7,
+   "exercises": 109,
+   "words": 15,
+   "videos": 2,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 62–90",
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 45–78"
+   ]
+  },
+  {
+   "id": "a111",
+   "title": "What’s the weather like?",
+   "activities": 7,
+   "exercises": 97,
+   "words": 12,
+   "videos": 1,
+   "sources": [
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 38–44",
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 45–78"
+   ]
+  },
+  {
+   "id": "a112",
+   "title": "Can you? Do you want to?",
+   "activities": 7,
+   "exercises": 95,
+   "words": 11,
+   "videos": 2,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 117–131",
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 45–50"
+   ]
+  },
+  {
+   "id": "a113",
+   "title": "I have to…",
+   "activities": 7,
+   "exercises": 97,
+   "words": 12,
+   "videos": 2,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 117–131",
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 38–44"
+   ]
+  },
+  {
+   "id": "a114",
+   "title": "Getting up",
+   "activities": 7,
+   "exercises": 96,
+   "words": 11,
+   "videos": 1,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 275–293",
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 142–149"
+   ]
+  },
+  {
+   "id": "a115",
+   "title": "In town",
+   "activities": 7,
+   "exercises": 98,
+   "words": 13,
+   "videos": 2,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 186–221"
+   ]
+  },
+  {
+   "id": "a116",
+   "title": "Getting around",
+   "activities": 7,
+   "exercises": 99,
+   "words": 12,
+   "videos": 1,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 117–155"
+   ]
+  },
+  {
+   "id": "a117",
+   "title": "Hungry and thirsty",
+   "activities": 7,
+   "exercises": 103,
+   "words": 12,
+   "videos": 2,
+   "sources": [
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 38–44",
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 222–253"
+   ]
+  },
+  {
+   "id": "a118",
+   "title": "At the restaurant",
+   "activities": 7,
+   "exercises": 98,
+   "words": 12,
+   "videos": 2,
+   "sources": [
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 50–54"
+   ]
+  },
+  {
+   "id": "a119",
+   "title": "Asking good questions",
+   "activities": 7,
+   "exercises": 97,
+   "words": 12,
+   "videos": 2,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 62–78",
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 495–503"
+   ]
+  },
+  {
+   "id": "a120",
+   "title": "Hobbies",
+   "activities": 7,
+   "exercises": 96,
+   "words": 13,
+   "videos": 1,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 117–131",
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 440–450"
+   ]
+  },
+  {
+   "id": "a121",
+   "title": "Who do you know?",
+   "activities": 7,
+   "exercises": 93,
+   "words": 11,
+   "videos": 2,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 254–274",
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 464–465"
+   ]
+  },
+  {
+   "id": "a122",
+   "title": "Nobody and nothing",
+   "activities": 7,
+   "exercises": 92,
+   "words": 10,
+   "videos": 1,
+   "sources": [
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 482–490",
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 186–221"
+   ]
+  },
+  {
+   "id": "a123",
+   "title": "I do, I bring, I put",
+   "activities": 7,
+   "exercises": 93,
+   "words": 11,
+   "videos": 1,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 117–131",
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 29–37"
+   ]
+  },
+  {
+   "id": "a124",
+   "title": "On the phone",
+   "activities": 7,
+   "exercises": 91,
+   "words": 11,
+   "videos": 2,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 45–78"
+   ]
+  },
+  {
+   "id": "a125",
+   "title": "Short messages",
+   "activities": 7,
+   "exercises": 92,
+   "words": 11,
+   "videos": 1,
+   "sources": [
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 490–494"
+   ]
+  },
+  {
+   "id": "a126",
+   "title": "For you, for me",
+   "activities": 7,
+   "exercises": 94,
+   "words": 11,
+   "videos": 2,
+   "sources": [
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 376–378",
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 468–475"
+   ]
+  },
+  {
+   "id": "a127",
+   "title": "Everyday signs",
+   "activities": 7,
+   "exercises": 95,
+   "words": 12,
+   "videos": 1,
+   "sources": [
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 215–219",
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 504–510"
+   ]
+  },
+  {
+   "id": "a128",
+   "title": "A1 summit",
+   "activities": 7,
+   "exercises": 95,
+   "words": 10,
+   "videos": 1,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 45–78",
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 38–54"
+   ]
+  },
+  {
+   "id": "a201",
+   "title": "What are you doing?",
+   "activities": 7,
+   "exercises": 91,
+   "words": 10,
+   "videos": 1,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 441–463",
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 164–171"
+   ]
+  },
+  {
+   "id": "a202",
+   "title": "I see it",
+   "activities": 7,
+   "exercises": 91,
+   "words": 10,
+   "videos": 1,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 254–274",
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 379–386"
+   ]
+  },
+  {
+   "id": "a203",
+   "title": "Give me, tell me",
+   "activities": 7,
+   "exercises": 90,
+   "words": 10,
+   "videos": 1,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 223–253",
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 387–394"
+   ]
+  },
+  {
+   "id": "a204",
+   "title": "Give it to me",
+   "activities": 7,
+   "exercises": 93,
+   "words": 10,
+   "videos": 1,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 361–394",
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 395–397"
+   ]
+  },
+  {
+   "id": "a205",
+   "title": "It bothers me, it interests me",
+   "activities": 7,
+   "exercises": 94,
+   "words": 11,
+   "videos": 1,
+   "sources": [
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 398–402"
+   ]
+  },
+  {
+   "id": "a206",
+   "title": "Yesterday",
+   "activities": 7,
+   "exercises": 94,
+   "words": 11,
+   "videos": 1,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 333–345",
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 71–76"
+   ]
+  },
+  {
+   "id": "a207",
+   "title": "Where did you go?",
+   "activities": 7,
+   "exercises": 90,
+   "words": 10,
+   "videos": 3,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 333–360",
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 84–88"
+   ]
+  },
+  {
+   "id": "a208",
+   "title": "What happened?",
+   "activities": 7,
+   "exercises": 96,
+   "words": 10,
+   "videos": 2,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 333–360",
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 84–91"
+   ]
+  },
+  {
+   "id": "a209",
+   "title": "Spelling the past",
+   "activities": 7,
+   "exercises": 94,
+   "words": 11,
+   "videos": 2,
+   "sources": [
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 77–83"
+   ]
+  },
+  {
+   "id": "a210",
+   "title": "When I was small",
+   "activities": 7,
+   "exercises": 94,
+   "words": 11,
+   "videos": 2,
+   "sources": [
+    "Bregstein, Complete Spanish Step-by-Step, PDF p. 361–380",
+    "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 92–102"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "id": "greet",
+   "name": "Greetings and goodbyes",
+   "introduced": "f1",
+   "needs": [],
+   "usedBy": [
+    "f1 name",
+    "f1 courtesy",
+    "a124 hello"
+   ]
+  },
+  {
+   "id": "name",
+   "name": "Saying your name",
+   "introduced": "f1",
+   "needs": [
+    "greet"
+   ],
+   "usedBy": [
+    "a102 arverbs",
+    "a114 reflexive"
+   ]
+  },
+  {
+   "id": "courtesy",
+   "name": "Please and thank you",
+   "introduced": "f1",
+   "needs": [
+    "greet"
+   ],
+   "usedBy": [
+    "f8 repair",
+    "a101 order",
+    "a118 bringme",
+    "a126 por"
+   ]
+  },
+  {
+   "id": "vowels",
+   "name": "Five steady vowels",
+   "introduced": "f2",
+   "needs": [],
+   "usedBy": [
+    "f2 letters",
+    "f2 stress",
+    "f3 cognates"
+   ]
+  },
+  {
+   "id": "letters",
+   "name": "Letters that surprise you",
+   "introduced": "f2",
+   "needs": [
+    "vowels"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "stress",
+   "name": "Where the beat falls",
+   "introduced": "f2",
+   "needs": [
+    "vowels"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "cognates",
+   "name": "Shared words",
+   "introduced": "f3",
+   "needs": [
+    "vowels"
+   ],
+   "usedBy": [
+    "f3 is"
+   ]
+  },
+  {
+   "id": "is",
+   "name": "es and no es",
+   "introduced": "f3",
+   "needs": [
+    "cognates"
+   ],
+   "usedBy": [
+    "f3 want",
+    "f4 gender",
+    "f5 ser",
+    "f8 because"
+   ]
+  },
+  {
+   "id": "want",
+   "name": "quiero",
+   "introduced": "f3",
+   "needs": [
+    "is"
+   ],
+   "usedBy": [
+    "f8 speak",
+    "a101 order",
+    "a104 gustar",
+    "a105 plans",
+    "a112 wantto"
+   ]
+  },
+  {
+   "id": "gender",
+   "name": "Masculine and feminine nouns",
+   "introduced": "f4",
+   "needs": [
+    "is"
+   ],
+   "usedBy": [
+    "f4 articles",
+    "f4 plural",
+    "a103 family",
+    "a117 much",
+    "a202 itthem"
+   ]
+  },
+  {
+   "id": "articles",
+   "name": "un, una, unos, unas",
+   "introduced": "f4",
+   "needs": [
+    "gender"
+   ],
+   "usedBy": [
+    "f4 plural",
+    "f6 hay",
+    "f7 tener",
+    "a105 time",
+    "a106 rooms",
+    "a106 del",
+    "a107 demon",
+    "a108 clothes",
+    "a110 months"
+   ]
+  },
+  {
+   "id": "plural",
+   "name": "More than one",
+   "introduced": "f4",
+   "needs": [
+    "gender",
+    "articles"
+   ],
+   "usedBy": [
+    "f4 agree",
+    "f7 howmany",
+    "a102 days",
+    "a103 possess",
+    "a104 gustar",
+    "a108 clothes",
+    "a108 colours",
+    "a119 quien",
+    "a202 itthem"
+   ]
+  },
+  {
+   "id": "agree",
+   "name": "Adjectives match",
+   "introduced": "f4",
+   "needs": [
+    "plural"
+   ],
+   "usedBy": [
+    "a103 describe",
+    "a107 demon",
+    "a107 theone",
+    "a108 colours",
+    "a109 hundreds",
+    "a109 ordinals"
+   ]
+  },
+  {
+   "id": "ser",
+   "name": "ser: soy, eres, es, somos, son",
+   "introduced": "f5",
+   "needs": [
+    "is"
+   ],
+   "usedBy": [
+    "f5 subject",
+    "f5 origin",
+    "f6 estar",
+    "f6 serestar",
+    "a103 describe",
+    "a110 party"
+   ]
+  },
+  {
+   "id": "subject",
+   "name": "yo, tú, él, ella…",
+   "introduced": "f5",
+   "needs": [
+    "ser"
+   ],
+   "usedBy": [
+    "f5 register",
+    "a103 possess"
+   ]
+  },
+  {
+   "id": "origin",
+   "name": "De dónde eres",
+   "introduced": "f5",
+   "needs": [
+    "ser"
+   ],
+   "usedBy": [
+    "a119 quecual",
+    "a119 prepq"
+   ]
+  },
+  {
+   "id": "register",
+   "name": "tú and usted",
+   "introduced": "f5",
+   "needs": [
+    "subject"
+   ],
+   "usedBy": [
+    "a115 steps",
+    "a118 forme"
+   ]
+  },
+  {
+   "id": "estar",
+   "name": "estar: states and places",
+   "introduced": "f6",
+   "needs": [
+    "ser"
+   ],
+   "usedBy": [
+    "f6 serestar",
+    "a106 place",
+    "a111 sky",
+    "a115 town",
+    "a124 isthere",
+    "a201 nowing",
+    "a207 stayed"
+   ]
+  },
+  {
+   "id": "hay",
+   "name": "hay",
+   "introduced": "f6",
+   "needs": [
+    "articles"
+   ],
+   "usedBy": [
+    "a106 place",
+    "a111 sky",
+    "a115 town"
+   ]
+  },
+  {
+   "id": "serestar",
+   "name": "ser or estar?",
+   "introduced": "f6",
+   "needs": [
+    "estar",
+    "ser"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "numbers",
+   "name": "0 to 20",
+   "introduced": "f7",
+   "needs": [],
+   "usedBy": [
+    "f7 age",
+    "f7 howmany",
+    "a101 price",
+    "a105 time",
+    "a109 tens",
+    "a110 dates"
+   ]
+  },
+  {
+   "id": "tener",
+   "name": "tener: tengo, tienes, tiene",
+   "introduced": "f7",
+   "needs": [
+    "articles"
+   ],
+   "usedBy": [
+    "f7 age",
+    "a103 family",
+    "a113 haveto",
+    "a117 feel",
+    "a128 arrive"
+   ]
+  },
+  {
+   "id": "age",
+   "name": "Tengo … años",
+   "introduced": "f7",
+   "needs": [
+    "tener",
+    "numbers"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "howmany",
+   "name": "¿Cuántos? ¿Cuántas?",
+   "introduced": "f7",
+   "needs": [
+    "plural",
+    "numbers"
+   ],
+   "usedBy": [
+    "a111 weather"
+   ]
+  },
+  {
+   "id": "repair",
+   "name": "Repair phrases",
+   "introduced": "f8",
+   "needs": [
+    "courtesy"
+   ],
+   "usedBy": [
+    "a122 doubleneg"
+   ]
+  },
+  {
+   "id": "speak",
+   "name": "hablo, entiendo, sé",
+   "introduced": "f8",
+   "needs": [
+    "want"
+   ],
+   "usedBy": [
+    "a102 arverbs"
+   ]
+  },
+  {
+   "id": "because",
+   "name": "y, pero, porque",
+   "introduced": "f8",
+   "needs": [
+    "is"
+   ],
+   "usedBy": [
+    "a125 join",
+    "a125 reason"
+   ]
+  },
+  {
+   "id": "order",
+   "name": "Ordering politely",
+   "introduced": "a101",
+   "needs": [
+    "want",
+    "courtesy"
+   ],
+   "usedBy": [
+    "a101 withwithout",
+    "a101 price",
+    "a118 forme",
+    "a118 bringme"
+   ]
+  },
+  {
+   "id": "withwithout",
+   "name": "con and sin",
+   "introduced": "a101",
+   "needs": [
+    "order"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "price",
+   "name": "¿Cuánto cuesta?",
+   "introduced": "a101",
+   "needs": [
+    "numbers",
+    "order"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "arverbs",
+   "name": "Regular -ar verbs",
+   "introduced": "a102",
+   "needs": [
+    "name",
+    "speak"
+   ],
+   "usedBy": [
+    "a102 presentuse",
+    "a105 erir",
+    "a108 wear",
+    "a112 boot",
+    "a113 need",
+    "a114 reflexive",
+    "a115 steps",
+    "a206 pastar"
+   ]
+  },
+  {
+   "id": "presentuse",
+   "name": "What the present covers",
+   "introduced": "a102",
+   "needs": [
+    "arverbs"
+   ],
+   "usedBy": [
+    "a201 nowusual"
+   ]
+  },
+  {
+   "id": "days",
+   "name": "Days and parts of the day",
+   "introduced": "a102",
+   "needs": [
+    "plural"
+   ],
+   "usedBy": [
+    "a120 often"
+   ]
+  },
+  {
+   "id": "family",
+   "name": "Family words",
+   "introduced": "a103",
+   "needs": [
+    "gender",
+    "tener"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "possess",
+   "name": "mi, tu, su, nuestro",
+   "introduced": "a103",
+   "needs": [
+    "plural",
+    "subject"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "describe",
+   "name": "Describing people",
+   "introduced": "a103",
+   "needs": [
+    "agree",
+    "ser"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "gustar",
+   "name": "Me gusta, me gustan",
+   "introduced": "a104",
+   "needs": [
+    "plural",
+    "want"
+   ],
+   "usedBy": [
+    "a104 who",
+    "a117 hurts"
+   ]
+  },
+  {
+   "id": "who",
+   "name": "me, te, le, nos, les",
+   "introduced": "a104",
+   "needs": [
+    "gustar"
+   ],
+   "usedBy": [
+    "a104 agreeing"
+   ]
+  },
+  {
+   "id": "agreeing",
+   "name": "también, tampoco",
+   "introduced": "a104",
+   "needs": [
+    "who"
+   ],
+   "usedBy": [
+    "a205 likegustar"
+   ]
+  },
+  {
+   "id": "erir",
+   "name": "-er and -ir verbs",
+   "introduced": "a105",
+   "needs": [
+    "arverbs"
+   ],
+   "usedBy": [
+    "a105 plans",
+    "a111 rain",
+    "a112 boot",
+    "a113 should",
+    "a116 goyo",
+    "a206 pasteir"
+   ]
+  },
+  {
+   "id": "time",
+   "name": "Telling the time",
+   "introduced": "a105",
+   "needs": [
+    "numbers",
+    "articles"
+   ],
+   "usedBy": [
+    "a114 parts",
+    "a116 transport"
+   ]
+  },
+  {
+   "id": "plans",
+   "name": "Voy a…",
+   "introduced": "a105",
+   "needs": [
+    "erir",
+    "want"
+   ],
+   "usedBy": [
+    "a124 later",
+    "a128 aday",
+    "a207 wentwas"
+   ]
+  },
+  {
+   "id": "rooms",
+   "name": "Rooms and furniture",
+   "introduced": "a106",
+   "needs": [
+    "articles"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "place",
+   "name": "Where things are",
+   "introduced": "a106",
+   "needs": [
+    "estar",
+    "hay"
+   ],
+   "usedBy": [
+    "a106 del",
+    "a115 town",
+    "a115 turn"
+   ]
+  },
+  {
+   "id": "del",
+   "name": "de + el = del",
+   "introduced": "a106",
+   "needs": [
+    "articles",
+    "place"
+   ],
+   "usedBy": [
+    "a116 fromto"
+   ]
+  },
+  {
+   "id": "demon",
+   "name": "este, ese, aquel",
+   "introduced": "a107",
+   "needs": [
+    "articles",
+    "agree"
+   ],
+   "usedBy": [
+    "a107 neuter",
+    "a107 theone"
+   ]
+  },
+  {
+   "id": "neuter",
+   "name": "esto and eso",
+   "introduced": "a107",
+   "needs": [
+    "demon"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "theone",
+   "name": "“The red one”",
+   "introduced": "a107",
+   "needs": [
+    "agree",
+    "demon"
+   ],
+   "usedBy": [
+    "a119 quecual"
+   ]
+  },
+  {
+   "id": "clothes",
+   "name": "Clothes",
+   "introduced": "a108",
+   "needs": [
+    "articles",
+    "plural"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "colours",
+   "name": "Colours agree",
+   "introduced": "a108",
+   "needs": [
+    "agree",
+    "plural"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "wear",
+   "name": "llevar and buscar",
+   "introduced": "a108",
+   "needs": [
+    "arverbs"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "tens",
+   "name": "Tens and ones",
+   "introduced": "a109",
+   "needs": [
+    "numbers"
+   ],
+   "usedBy": [
+    "a109 hundreds"
+   ]
+  },
+  {
+   "id": "hundreds",
+   "name": "Hundreds",
+   "introduced": "a109",
+   "needs": [
+    "tens",
+    "agree"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "ordinals",
+   "name": "First, second, third",
+   "introduced": "a109",
+   "needs": [
+    "agree"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "months",
+   "name": "Months and seasons",
+   "introduced": "a110",
+   "needs": [
+    "articles"
+   ],
+   "usedBy": [
+    "a110 dates"
+   ]
+  },
+  {
+   "id": "dates",
+   "name": "Dates",
+   "introduced": "a110",
+   "needs": [
+    "numbers",
+    "months"
+   ],
+   "usedBy": [
+    "a110 party"
+   ]
+  },
+  {
+   "id": "party",
+   "name": "Birthdays and events",
+   "introduced": "a110",
+   "needs": [
+    "ser",
+    "dates"
+   ],
+   "usedBy": [
+    "a125 when"
+   ]
+  },
+  {
+   "id": "weather",
+   "name": "Weather with hace",
+   "introduced": "a111",
+   "needs": [
+    "howmany"
+   ],
+   "usedBy": [
+    "a111 sky",
+    "a111 rain",
+    "a117 feel"
+   ]
+  },
+  {
+   "id": "sky",
+   "name": "está and hay in the weather",
+   "introduced": "a111",
+   "needs": [
+    "estar",
+    "hay",
+    "weather"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "rain",
+   "name": "llueve and nieva",
+   "introduced": "a111",
+   "needs": [
+    "weather",
+    "erir"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "boot",
+   "name": "Verbs that change inside",
+   "introduced": "a112",
+   "needs": [
+    "erir",
+    "arverbs"
+   ],
+   "usedBy": [
+    "a112 can",
+    "a112 wantto",
+    "a116 goyo",
+    "a118 eitoi",
+    "a120 playtwo"
+   ]
+  },
+  {
+   "id": "can",
+   "name": "poder + verb",
+   "introduced": "a112",
+   "needs": [
+    "boot"
+   ],
+   "usedBy": [
+    "a121 knowhow",
+    "a127 allowed",
+    "a202 beforeverb"
+   ]
+  },
+  {
+   "id": "wantto",
+   "name": "querer + verb",
+   "introduced": "a112",
+   "needs": [
+    "boot",
+    "want"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "haveto",
+   "name": "tener que + verb",
+   "introduced": "a113",
+   "needs": [
+    "tener"
+   ],
+   "usedBy": [
+    "a113 should",
+    "a114 reflplace"
+   ]
+  },
+  {
+   "id": "need",
+   "name": "necesitar",
+   "introduced": "a113",
+   "needs": [
+    "arverbs"
+   ],
+   "usedBy": [
+    "a128 solve"
+   ]
+  },
+  {
+   "id": "should",
+   "name": "deber + verb",
+   "introduced": "a113",
+   "needs": [
+    "erir",
+    "haveto"
+   ],
+   "usedBy": [
+    "a127 infsign"
+   ]
+  },
+  {
+   "id": "reflexive",
+   "name": "Doing it to yourself",
+   "introduced": "a114",
+   "needs": [
+    "arverbs",
+    "name"
+   ],
+   "usedBy": [
+    "a114 reflplace",
+    "a127 sesign",
+    "a128 arrive",
+    "a128 aday"
+   ]
+  },
+  {
+   "id": "reflplace",
+   "name": "Where the small word goes",
+   "introduced": "a114",
+   "needs": [
+    "reflexive",
+    "haveto"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "parts",
+   "name": "Parts of the day",
+   "introduced": "a114",
+   "needs": [
+    "time"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "town",
+   "name": "Places in town",
+   "introduced": "a115",
+   "needs": [
+    "hay",
+    "estar",
+    "place"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "turn",
+   "name": "Left, right, straight",
+   "introduced": "a115",
+   "needs": [
+    "place"
+   ],
+   "usedBy": [
+    "a115 steps"
+   ]
+  },
+  {
+   "id": "steps",
+   "name": "Directions with usted and tú",
+   "introduced": "a115",
+   "needs": [
+    "register",
+    "arverbs",
+    "turn"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "transport",
+   "name": "ir en + vehicle",
+   "introduced": "a116",
+   "needs": [
+    "time"
+   ],
+   "usedBy": [
+    "a116 fromto"
+   ]
+  },
+  {
+   "id": "goyo",
+   "name": "salgo and vengo",
+   "introduced": "a116",
+   "needs": [
+    "erir",
+    "boot"
+   ],
+   "usedBy": [
+    "a120 dosport",
+    "a121 twoknow",
+    "a123 irregyo",
+    "a201 nowing"
+   ]
+  },
+  {
+   "id": "fromto",
+   "name": "de … a …",
+   "introduced": "a116",
+   "needs": [
+    "del",
+    "transport"
+   ],
+   "usedBy": [
+    "a120 playtwo",
+    "a121 personala",
+    "a126 para"
+   ]
+  },
+  {
+   "id": "feel",
+   "name": "tener for feelings",
+   "introduced": "a117",
+   "needs": [
+    "tener",
+    "weather"
+   ],
+   "usedBy": [
+    "a117 much"
+   ]
+  },
+  {
+   "id": "much",
+   "name": "mucho or mucha",
+   "introduced": "a117",
+   "needs": [
+    "feel",
+    "gender"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "hurts",
+   "name": "me duele",
+   "introduced": "a117",
+   "needs": [
+    "gustar"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "eitoi",
+   "name": "Verbs that change e to i",
+   "introduced": "a118",
+   "needs": [
+    "boot"
+   ],
+   "usedBy": [
+    "a123 saythat",
+    "a201 ingform",
+    "a209 vowelpast"
+   ]
+  },
+  {
+   "id": "forme",
+   "name": "para mí, para ti",
+   "introduced": "a118",
+   "needs": [
+    "order",
+    "register"
+   ],
+   "usedBy": [
+    "a126 para",
+    "a126 withme",
+    "a205 amitoo"
+   ]
+  },
+  {
+   "id": "bringme",
+   "name": "¿Me trae…?",
+   "introduced": "a118",
+   "needs": [
+    "order",
+    "courtesy"
+   ],
+   "usedBy": [
+    "a128 solve"
+   ]
+  },
+  {
+   "id": "quecual",
+   "name": "qué or cuál",
+   "introduced": "a119",
+   "needs": [
+    "theone",
+    "origin"
+   ],
+   "usedBy": [
+    "a119 prepq"
+   ]
+  },
+  {
+   "id": "prepq",
+   "name": "Little words come first",
+   "introduced": "a119",
+   "needs": [
+    "origin",
+    "quecual"
+   ],
+   "usedBy": [
+    "a119 quien"
+   ]
+  },
+  {
+   "id": "quien",
+   "name": "quién and quiénes",
+   "introduced": "a119",
+   "needs": [
+    "plural",
+    "prepq"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "playtwo",
+   "name": "jugar and tocar",
+   "introduced": "a120",
+   "needs": [
+    "boot",
+    "fromto"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "often",
+   "name": "How often",
+   "introduced": "a120",
+   "needs": [
+    "days"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "dosport",
+   "name": "hacer for activities",
+   "introduced": "a120",
+   "needs": [
+    "goyo"
+   ],
+   "usedBy": [
+    "a123 irregyo",
+    "a207 didmade"
+   ]
+  },
+  {
+   "id": "twoknow",
+   "name": "saber and conocer",
+   "introduced": "a121",
+   "needs": [
+    "goyo"
+   ],
+   "usedBy": [
+    "a121 knowhow",
+    "a121 personala"
+   ]
+  },
+  {
+   "id": "knowhow",
+   "name": "saber + verb",
+   "introduced": "a121",
+   "needs": [
+    "twoknow",
+    "can"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "personala",
+   "name": "The personal “a”",
+   "introduced": "a121",
+   "needs": [
+    "twoknow",
+    "fromto"
+   ],
+   "usedBy": [
+    "a122 someone",
+    "a123 give",
+    "a124 later",
+    "a202 meyou"
+   ]
+  },
+  {
+   "id": "someone",
+   "name": "Something, anything, nothing",
+   "introduced": "a122",
+   "needs": [
+    "personala"
+   ],
+   "usedBy": [
+    "a122 doubleneg"
+   ]
+  },
+  {
+   "id": "doubleneg",
+   "name": "Two negatives",
+   "introduced": "a122",
+   "needs": [
+    "someone",
+    "repair"
+   ],
+   "usedBy": [
+    "a122 frontneg",
+    "a128 solve"
+   ]
+  },
+  {
+   "id": "frontneg",
+   "name": "Negative word first",
+   "introduced": "a122",
+   "needs": [
+    "doubleneg"
+   ],
+   "usedBy": [
+    "a210 thennow"
+   ]
+  },
+  {
+   "id": "irregyo",
+   "name": "Irregular only with yo",
+   "introduced": "a123",
+   "needs": [
+    "goyo",
+    "dosport"
+   ],
+   "usedBy": [
+    "a123 give",
+    "a123 saythat"
+   ]
+  },
+  {
+   "id": "give",
+   "name": "dar",
+   "introduced": "a123",
+   "needs": [
+    "irregyo",
+    "personala"
+   ],
+   "usedBy": [
+    "a203 towhom"
+   ]
+  },
+  {
+   "id": "saythat",
+   "name": "decir que",
+   "introduced": "a123",
+   "needs": [
+    "eitoi",
+    "irregyo"
+   ],
+   "usedBy": [
+    "a203 ledouble",
+    "a205 seemto",
+    "a208 jstems"
+   ]
+  },
+  {
+   "id": "hello",
+   "name": "Answering a call",
+   "introduced": "a124",
+   "needs": [
+    "greet"
+   ],
+   "usedBy": [
+    "a124 isthere"
+   ]
+  },
+  {
+   "id": "isthere",
+   "name": "Is Ana there?",
+   "introduced": "a124",
+   "needs": [
+    "estar",
+    "hello"
+   ],
+   "usedBy": [
+    "a128 arrive"
+   ]
+  },
+  {
+   "id": "later",
+   "name": "Calling back",
+   "introduced": "a124",
+   "needs": [
+    "personala",
+    "plans"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "join",
+   "name": "y, o, pero",
+   "introduced": "a125",
+   "needs": [
+    "because"
+   ],
+   "usedBy": [
+    "a125 reason",
+    "a125 when"
+   ]
+  },
+  {
+   "id": "reason",
+   "name": "porque, por eso, entonces",
+   "introduced": "a125",
+   "needs": [
+    "because",
+    "join"
+   ],
+   "usedBy": [
+    "a128 aday",
+    "a208 inorder"
+   ]
+  },
+  {
+   "id": "when",
+   "name": "cuando",
+   "introduced": "a125",
+   "needs": [
+    "join",
+    "party"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "para",
+   "name": "para looks forward",
+   "introduced": "a126",
+   "needs": [
+    "forme",
+    "fromto"
+   ],
+   "usedBy": [
+    "a126 por"
+   ]
+  },
+  {
+   "id": "por",
+   "name": "por looks back or through",
+   "introduced": "a126",
+   "needs": [
+    "para",
+    "courtesy"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "withme",
+   "name": "conmigo, contigo",
+   "introduced": "a126",
+   "needs": [
+    "forme"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "sesign",
+   "name": "se habla, se vende",
+   "introduced": "a127",
+   "needs": [
+    "reflexive"
+   ],
+   "usedBy": [
+    "a127 infsign",
+    "a127 allowed"
+   ]
+  },
+  {
+   "id": "infsign",
+   "name": "Instructions on signs",
+   "introduced": "a127",
+   "needs": [
+    "should",
+    "sesign"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "allowed",
+   "name": "se puede",
+   "introduced": "a127",
+   "needs": [
+    "can",
+    "sesign"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "arrive",
+   "name": "Arriving",
+   "introduced": "a128",
+   "needs": [
+    "tener",
+    "reflexive",
+    "isthere"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "aday",
+   "name": "A whole day",
+   "introduced": "a128",
+   "needs": [
+    "reflexive",
+    "plans",
+    "reason"
+   ],
+   "usedBy": [
+    "a208 inorder"
+   ]
+  },
+  {
+   "id": "solve",
+   "name": "Solving problems",
+   "introduced": "a128",
+   "needs": [
+    "need",
+    "bringme",
+    "doubleneg"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "nowing",
+   "name": "estar + -ando, -iendo",
+   "introduced": "a201",
+   "needs": [
+    "estar",
+    "goyo"
+   ],
+   "usedBy": [
+    "a201 ingform",
+    "a201 nowusual"
+   ]
+  },
+  {
+   "id": "ingform",
+   "name": "Making the -ing form",
+   "introduced": "a201",
+   "needs": [
+    "nowing",
+    "eitoi"
+   ],
+   "usedBy": [
+    "a209 yforms"
+   ]
+  },
+  {
+   "id": "nowusual",
+   "name": "Now or usually",
+   "introduced": "a201",
+   "needs": [
+    "nowing",
+    "presentuse"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "itthem",
+   "name": "lo, la, los, las",
+   "introduced": "a202",
+   "needs": [
+    "gender",
+    "plural"
+   ],
+   "usedBy": [
+    "a202 beforeverb",
+    "a202 meyou",
+    "a203 towhom",
+    "a204 twowords"
+   ]
+  },
+  {
+   "id": "beforeverb",
+   "name": "In front of the verb",
+   "introduced": "a202",
+   "needs": [
+    "itthem",
+    "can"
+   ],
+   "usedBy": [
+    "a204 attached"
+   ]
+  },
+  {
+   "id": "meyou",
+   "name": "me, te, lo, la, nos",
+   "introduced": "a202",
+   "needs": [
+    "itthem",
+    "personala"
+   ],
+   "usedBy": [
+    "a203 loorle"
+   ]
+  },
+  {
+   "id": "towhom",
+   "name": "me, te, le, nos, les",
+   "introduced": "a203",
+   "needs": [
+    "itthem",
+    "give"
+   ],
+   "usedBy": [
+    "a203 ledouble",
+    "a203 loorle",
+    "a204 twowords",
+    "a205 likegustar"
+   ]
+  },
+  {
+   "id": "ledouble",
+   "name": "Le … a Ana",
+   "introduced": "a203",
+   "needs": [
+    "towhom",
+    "saythat"
+   ],
+   "usedBy": [
+    "a204 selo"
+   ]
+  },
+  {
+   "id": "loorle",
+   "name": "Lo or le?",
+   "introduced": "a203",
+   "needs": [
+    "towhom",
+    "meyou"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "twowords",
+   "name": "Person first, then thing",
+   "introduced": "a204",
+   "needs": [
+    "towhom",
+    "itthem"
+   ],
+   "usedBy": [
+    "a204 selo",
+    "a204 attached"
+   ]
+  },
+  {
+   "id": "selo",
+   "name": "le + lo becomes se lo",
+   "introduced": "a204",
+   "needs": [
+    "twowords",
+    "ledouble"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "attached",
+   "name": "Attached with an accent",
+   "introduced": "a204",
+   "needs": [
+    "twowords",
+    "beforeverb"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "likegustar",
+   "name": "Verbs like gustar",
+   "introduced": "a205",
+   "needs": [
+    "agreeing",
+    "towhom"
+   ],
+   "usedBy": [
+    "a205 seemto",
+    "a205 amitoo"
+   ]
+  },
+  {
+   "id": "seemto",
+   "name": "me parece",
+   "introduced": "a205",
+   "needs": [
+    "likegustar",
+    "saythat"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "amitoo",
+   "name": "A mí sí, a mí no",
+   "introduced": "a205",
+   "needs": [
+    "likegustar",
+    "forme"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "pastar",
+   "name": "The past of -ar verbs",
+   "introduced": "a206",
+   "needs": [
+    "arverbs"
+   ],
+   "usedBy": [
+    "a206 pasteir",
+    "a206 pasttime",
+    "a209 keepsound",
+    "a210 usedto"
+   ]
+  },
+  {
+   "id": "pasteir",
+   "name": "The past of -er and -ir verbs",
+   "introduced": "a206",
+   "needs": [
+    "pastar",
+    "erir"
+   ],
+   "usedBy": [
+    "a209 yforms",
+    "a209 vowelpast",
+    "a210 usedto"
+   ]
+  },
+  {
+   "id": "pasttime",
+   "name": "Words for past time",
+   "introduced": "a206",
+   "needs": [
+    "pastar"
+   ],
+   "usedBy": [
+    "a207 wentwas"
+   ]
+  },
+  {
+   "id": "wentwas",
+   "name": "fui, fuiste, fue",
+   "introduced": "a207",
+   "needs": [
+    "pasttime",
+    "plans"
+   ],
+   "usedBy": [
+    "a207 didmade",
+    "a207 stayed"
+   ]
+  },
+  {
+   "id": "didmade",
+   "name": "hice, hiciste, hizo",
+   "introduced": "a207",
+   "needs": [
+    "wentwas",
+    "dosport"
+   ],
+   "usedBy": [
+    "a208 oddstems"
+   ]
+  },
+  {
+   "id": "stayed",
+   "name": "estuve, estuviste, estuvo",
+   "introduced": "a207",
+   "needs": [
+    "wentwas",
+    "estar"
+   ],
+   "usedBy": [
+    "a208 oddstems"
+   ]
+  },
+  {
+   "id": "oddstems",
+   "name": "New stems, same endings",
+   "introduced": "a208",
+   "needs": [
+    "didmade",
+    "stayed"
+   ],
+   "usedBy": [
+    "a208 jstems"
+   ]
+  },
+  {
+   "id": "jstems",
+   "name": "Stems with j",
+   "introduced": "a208",
+   "needs": [
+    "oddstems",
+    "saythat"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "inorder",
+   "name": "Telling it in order",
+   "introduced": "a208",
+   "needs": [
+    "reason",
+    "aday"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "keepsound",
+   "name": "Keep the sound before -é",
+   "introduced": "a209",
+   "needs": [
+    "pastar"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "yforms",
+   "name": "i becomes y",
+   "introduced": "a209",
+   "needs": [
+    "pasteir",
+    "ingform"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "vowelpast",
+   "name": "pidió, durmió",
+   "introduced": "a209",
+   "needs": [
+    "pasteir",
+    "eitoi"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "usedto",
+   "name": "The past for habits",
+   "introduced": "a210",
+   "needs": [
+    "pastar",
+    "pasteir"
+   ],
+   "usedBy": [
+    "a210 threeodd",
+    "a210 thennow"
+   ]
+  },
+  {
+   "id": "threeodd",
+   "name": "Only three are irregular",
+   "introduced": "a210",
+   "needs": [
+    "usedto"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "thennow",
+   "name": "Then and now",
+   "introduced": "a210",
+   "needs": [
+    "usedto",
+    "frontneg"
+   ],
+   "usedBy": []
+  }
+ ],
+ "totals": {
+  "units": 46,
+  "nodes": 316,
+  "exercises": 4474,
+  "onPath": 2116,
+  "words": 522,
+  "concepts": 141
+ },
+ "catalog": {
+  "1": {
+   "mechanic": "tiles",
+   "items": 11,
+   "sample": "f1.dias.tilesEn"
+  },
+  "2": {
+   "mechanic": "tiles",
+   "items": 402,
+   "sample": "f1.bye.tilesEs"
+  },
+  "3": {
+   "mechanic": "typed",
+   "items": 402,
+   "sample": "f1.diego.typeEn"
+  },
+  "4": {
+   "mechanic": "typed",
+   "items": 402,
+   "sample": "f1.thanks.typeEs"
+  },
+  "5": {
+   "mechanic": "choice",
+   "items": 7,
+   "sample": "f1.ana.mcEn"
+  },
+  "6": {
+   "mechanic": "typed",
+   "items": 522,
+   "sample": "f1.w-por_favor.one"
+  },
+  "7": {
+   "mechanic": "gaps",
+   "items": 1,
+   "sample": "f1.luis.partial"
+  },
+  "8": {
+   "mechanic": "speak",
+   "items": 1,
+   "sample": "f3.spk"
+  },
+  "9": {
+   "mechanic": "choice",
+   "items": 1,
+   "sample": "f8.slow.phraseMc"
+  },
+  "10": {
+   "mechanic": "gaps",
+   "items": 1,
+   "sample": "f1.ana.assist"
+  },
+  "11": {
+   "mechanic": "choice",
+   "items": 7,
+   "sample": "f2.w-casa.pic"
+  },
+  "12": {
+   "mechanic": "choice",
+   "items": 75,
+   "sample": "f2.w-gato.picWord"
+  },
+  "13": {
+   "mechanic": "typed",
+   "items": 10,
+   "sample": "f2.w-perro.label"
+  },
+  "14": {
+   "mechanic": "choice",
+   "items": 4,
+   "sample": "f1.w-gracias.sel"
+  },
+  "15": {
+   "mechanic": "choice",
+   "items": 523,
+   "sample": "f1.w-hola.mean"
+  },
+  "16": {
+   "mechanic": "choice",
+   "items": 2,
+   "sample": "f3.ff2"
+  },
+  "17": {
+   "mechanic": "choice",
+   "items": 2,
+   "sample": "f3.syn"
+  },
+  "18": {
+   "mechanic": "choice",
+   "items": 6,
+   "sample": "f4.w-manzana.def"
+  },
+  "19": {
+   "mechanic": "flash",
+   "items": 2,
+   "sample": "f1.w-buenas_noches.card"
+  },
+  "20": {
+   "mechanic": "flash",
+   "items": 1,
+   "sample": "f4.w-flor.imgCard"
+  },
+  "21": {
+   "mechanic": "tap",
+   "items": 1,
+   "sample": "f4.tapB"
+  },
+  "22": {
+   "mechanic": "match",
+   "items": 24,
+   "sample": "f1.pairs"
+  },
+  "23": {
+   "mechanic": "match",
+   "items": 2,
+   "sample": "f1.heard"
+  },
+  "24": {
+   "mechanic": "match",
+   "items": 4,
+   "sample": "f7.m3"
+  },
+  "25": {
+   "mechanic": "match",
+   "items": 3,
+   "sample": "f4.imm"
+  },
+  "26": {
+   "mechanic": "match",
+   "items": 1,
+   "sample": "f2.snd"
+  },
+  "27": {
+   "mechanic": "match",
+   "items": 1,
+   "sample": "f2.chr"
+  },
+  "28": {
+   "mechanic": "match",
+   "items": 9,
+   "sample": "f3.grp"
+  },
+  "29": {
+   "mechanic": "match",
+   "items": 2,
+   "sample": "f7.m1"
+  },
+  "30": {
+   "mechanic": "match",
+   "items": 4,
+   "sample": "f7.m2"
+  },
+  "31": {
+   "mechanic": "typed",
+   "items": 63,
+   "sample": "f1.bye.dict"
+  },
+  "32": {
+   "mechanic": "tiles",
+   "items": 402,
+   "sample": "f1.diego.hearTiles"
+  },
+  "33": {
+   "mechanic": "choice",
+   "items": 21,
+   "sample": "f1.ana.hearMc"
+  },
+  "34": {
+   "mechanic": "typed",
+   "items": 5,
+   "sample": "f3.notn.hearEn"
+  },
+  "35": {
+   "mechanic": "gaps",
+   "items": 6,
+   "sample": "f1.ask.hearGap"
+  },
+  "36": {
+   "mechanic": "gaps",
+   "items": 24,
+   "sample": "f6.tired.hearPick"
+  },
+  "37": {
+   "mechanic": "choice",
+   "items": 4,
+   "sample": "f2.disc"
+  },
+  "38": {
+   "mechanic": "choice",
+   "items": 10,
+   "sample": "f2.mp1"
+  },
+  "39": {
+   "mechanic": "choice",
+   "items": 42,
+   "sample": "f7.phone"
+  },
+  "40": {
+   "mechanic": "choice",
+   "items": 5,
+   "sample": "f1.ck1"
+  },
+  "41": {
+   "mechanic": "choice",
+   "items": 6,
+   "sample": "f4.lh"
+  },
+  "42": {
+   "mechanic": "multi",
+   "items": 4,
+   "sample": "f1.luis.heard"
+  },
+  "43": {
+   "mechanic": "choice",
+   "items": 13,
+   "sample": "f1.replyHear"
+  },
+  "44": {
+   "mechanic": "choice",
+   "items": 3,
+   "sample": "f2.syl"
+  },
+  "45": {
+   "mechanic": "choice",
+   "items": 29,
+   "sample": "f8.long"
+  },
+  "46": {
+   "mechanic": "speak",
+   "items": 11,
+   "sample": "f2.boy.read"
+  },
+  "47": {
+   "mechanic": "speak",
+   "items": 10,
+   "sample": "f1.tardes.repeat"
+  },
+  "48": {
+   "mechanic": "speak",
+   "items": 1,
+   "sample": "f2.w-mesa.say"
+  },
+  "49": {
+   "mechanic": "speak",
+   "items": 3,
+   "sample": "f1.ask.sayPhrase"
+  },
+  "50": {
+   "mechanic": "speak",
+   "items": 45,
+   "sample": "f3.visit.sayEs"
+  },
+  "51": {
+   "mechanic": "speak",
+   "items": 2,
+   "sample": "f2.w-jugo.sayPic"
+  },
+  "52": {
+   "mechanic": "speak",
+   "items": 1,
+   "sample": "f8.mc"
+  },
+  "53": {
+   "mechanic": "speak",
+   "items": 1,
+   "sample": "a101.spd"
+  },
+  "54": {
+   "mechanic": "speak",
+   "items": 2,
+   "sample": "f1.sayName"
+  },
+  "55": {
+   "mechanic": "speak",
+   "items": 2,
+   "sample": "f7.sayAge"
+  },
+  "56": {
+   "mechanic": "speak",
+   "items": 1,
+   "sample": "f2.rr"
+  },
+  "57": {
+   "mechanic": "speak",
+   "items": 1,
+   "sample": "f2.alpha"
+  },
+  "58": {
+   "mechanic": "dialog",
+   "items": 2,
+   "sample": "f8.cap"
+  },
+  "59": {
+   "mechanic": "gaps",
+   "items": 1,
+   "sample": "f8.little.gapOne"
+  },
+  "60": {
+   "mechanic": "gaps",
+   "items": 32,
+   "sample": "f4.g4"
+  },
+  "61": {
+   "mechanic": "gaps",
+   "items": 403,
+   "sample": "f1.ana.gapPick"
+  },
+  "62": {
+   "mechanic": "gaps",
+   "items": 401,
+   "sample": "f1.dias.gapType"
+  },
+  "63": {
+   "mechanic": "gaps",
+   "items": 8,
+   "sample": "f1.dias.gapBank"
+  },
+  "64": {
+   "mechanic": "gaps",
+   "items": 2,
+   "sample": "f8.guess"
+  },
+  "65": {
+   "mechanic": "gaps",
+   "items": 3,
+   "sample": "f4.p3"
+  },
+  "66": {
+   "mechanic": "gaps",
+   "items": 5,
+   "sample": "f3.use"
+  },
+  "67": {
+   "mechanic": "gaps, typed",
+   "items": 2,
+   "sample": "f4.im"
+  },
+  "68": {
+   "mechanic": "gaps, typed",
+   "items": 9,
+   "sample": "f1.dlg"
+  },
+  "69": {
+   "mechanic": "gaps",
+   "items": 10,
+   "sample": "a102.para"
+  },
+  "70": {
+   "mechanic": "gaps",
+   "items": 1,
+   "sample": "f5.polite.audioGap"
+  },
+  "71": {
+   "mechanic": "typed",
+   "items": 39,
+   "sample": "f5.c1"
+  },
+  "72": {
+   "mechanic": "choice",
+   "items": 3,
+   "sample": "a102.ten"
+  },
+  "73": {
+   "mechanic": "choice",
+   "items": 2,
+   "sample": "f4.g1"
+  },
+  "74": {
+   "mechanic": "gaps",
+   "items": 3,
+   "sample": "f4.new1"
+  },
+  "75": {
+   "mechanic": "typed, choice",
+   "items": 10,
+   "sample": "f4.p1"
+  },
+  "76": {
+   "mechanic": "gaps, choice",
+   "items": 26,
+   "sample": "f4.ad1"
+  },
+  "77": {
+   "mechanic": "choice, typed",
+   "items": 13,
+   "sample": "f5.acc"
+  },
+  "78": {
+   "mechanic": "gaps, choice, tap",
+   "items": 6,
+   "sample": "f5.prep"
+  },
+  "79": {
+   "mechanic": "choice, gaps",
+   "items": 2,
+   "sample": "f5.cas"
+  },
+  "80": {
+   "mechanic": "choice, gaps",
+   "items": 2,
+   "sample": "f6.part"
+  },
+  "81": {
+   "mechanic": "tiles",
+   "items": 13,
+   "sample": "f3.eat.wordOrder"
+  },
+  "82": {
+   "mechanic": "typed, choice",
+   "items": 16,
+   "sample": "f3.neg"
+  },
+  "83": {
+   "mechanic": "typed, choice",
+   "items": 9,
+   "sample": "f1.think"
+  },
+  "84": {
+   "mechanic": "choice",
+   "items": 27,
+   "sample": "f2.hw"
+  },
+  "85": {
+   "mechanic": "choice",
+   "items": 9,
+   "sample": "f3.form"
+  },
+  "86": {
+   "mechanic": "tiles",
+   "items": 3,
+   "sample": "f3.notn.order"
+  },
+  "87": {
+   "mechanic": "tiles",
+   "items": 5,
+   "sample": "f1.ana.build"
+  },
+  "88": {
+   "mechanic": "typed",
+   "items": 3,
+   "sample": "a102.fin"
+  },
+  "89": {
+   "mechanic": "choice",
+   "items": 2,
+   "sample": "f3.end"
+  },
+  "90": {
+   "mechanic": "tiles",
+   "items": 1,
+   "sample": "f1.luis.chunks"
+  },
+  "91": {
+   "mechanic": "tiles",
+   "items": 2,
+   "sample": "f2.house.rebuild"
+  },
+  "92": {
+   "mechanic": "tiles",
+   "items": 1,
+   "sample": "f1.thanks.distract"
+  },
+  "93": {
+   "mechanic": "tiles",
+   "items": 13,
+   "sample": "f3.long"
+  },
+  "94": {
+   "mechanic": "choice",
+   "items": 7,
+   "sample": "f4.room"
+  },
+  "95": {
+   "mechanic": "choice",
+   "items": 4,
+   "sample": "f5.blog2"
+  },
+  "96": {
+   "mechanic": "choice",
+   "items": 4,
+   "sample": "f8.main"
+  },
+  "97": {
+   "mechanic": "choice",
+   "items": 38,
+   "sample": "f5.blog"
+  },
+  "98": {
+   "mechanic": "choice",
+   "items": 17,
+   "sample": "f5.who"
+  },
+  "99": {
+   "mechanic": "choice",
+   "items": 16,
+   "sample": "f8.ctx"
+  },
+  "100": {
+   "mechanic": "tap",
+   "items": 7,
+   "sample": "f4.tapR"
+  },
+  "101": {
+   "mechanic": "choice",
+   "items": 8,
+   "sample": "a102.next"
+  },
+  "102": {
+   "mechanic": "gaps, typed",
+   "items": 7,
+   "sample": "f6.comp"
+  },
+  "103": {
+   "mechanic": "choice",
+   "items": 3,
+   "sample": "f8.esOnly"
+  },
+  "104": {
+   "mechanic": "choice",
+   "items": 2,
+   "sample": "f1.ck2"
+  },
+  "105": {
+   "mechanic": "choice",
+   "items": 10,
+   "sample": "f1.reply"
+  },
+  "106": {
+   "mechanic": "choice, gaps",
+   "items": 3,
+   "sample": "f8.s3"
+  },
+  "107": {
+   "mechanic": "dialog",
+   "items": 2,
+   "sample": "f8.brk"
+  },
+  "108": {
+   "mechanic": "choice",
+   "items": 17,
+   "sample": "f1.time"
+  },
+  "109": {
+   "mechanic": "dialog",
+   "items": 5,
+   "sample": "f1.meet"
+  },
+  "110": {
+   "mechanic": "dialog",
+   "items": 5,
+   "sample": "a101.role"
+  },
+  "111": {
+   "mechanic": "dialog",
+   "items": 4,
+   "sample": "f6.vr"
+  },
+  "112": {
+   "mechanic": "dialog",
+   "items": 7,
+   "sample": "a102.chat"
+  },
+  "113": {
+   "mechanic": "dialog",
+   "items": 1,
+   "sample": "a104.free"
+  },
+  "114": {
+   "mechanic": "dialog",
+   "items": 15,
+   "sample": "f7.form"
+  },
+  "115": {
+   "mechanic": "typed",
+   "items": 5,
+   "sample": "f2.acc"
+  },
+  "116": {
+   "mechanic": "typed, write",
+   "items": 5,
+   "sample": "f3.notn.write"
+  },
+  "117": {
+   "mechanic": "write",
+   "items": 25,
+   "sample": "f1.selfIntro"
+  },
+  "118": {
+   "mechanic": "write",
+   "items": 7,
+   "sample": "f4.desc"
+  },
+  "119": {
+   "mechanic": "write",
+   "items": 3,
+   "sample": "a103.sum"
+  },
+  "120": {
+   "mechanic": "write",
+   "items": 1,
+   "sample": "a102.resp"
+  },
+  "121": {
+   "mechanic": "dialog, write",
+   "items": 5,
+   "sample": "f5.chat"
+  },
+  "122": {
+   "mechanic": "write",
+   "items": 2,
+   "sample": "a103.own"
+  }
+ }
+}
