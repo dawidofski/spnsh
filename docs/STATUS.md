@@ -7,12 +7,12 @@ Last updated 2026-12-22. Update this file with every batch of lessons.
 ## What exists
 
 - The app: trail, player with videos inside the lessons, practice, stories, word list, profile, settings, backups, offline use, update prompt.
-- 64 of 176 planned units: all 8 Foundation units, all 28 A1 units and all 28 A2 units. Counts are in [COVERAGE.md](COVERAGE.md).
+- 79 of 176 planned units: all of Foundation (8), A1 (28) and A2 (28), and B1 units 1 to 15 (past perfect, conditional, and the present subjunctive in its main uses). Counts are in [COVERAGE.md](COVERAGE.md).
 - All 122 in-lesson exercise types on the list, plus 141 and 152 to 168. The list itself has no numbers 123 to 140 or 142 to 151. Changes to fit Spanish or an app without a server are named in COVERAGE.md.
 
 ## What does not exist
 
-- All of B1, B2, C1 and C2: 112 units. The plan names each unit, its language and its source, but no lessons are written. **This is not yet a course to C2.**
+- B1 units 16 to 32, and all of B2, C1 and C2: 97 units. The plan names each unit, its language and its source, but no lessons are written. **This is not yet a course to C2.**
 - Recorded human audio. The app uses the voice installed on the device.
 - A real conversation partner. Conversations are scripted and accept many replies.
 - Pronunciation scoring. Speaking tasks compare recognised words where the browser supports it, otherwise the learner judges.
@@ -21,7 +21,7 @@ Last updated 2026-12-22. Update this file with every batch of lessons.
 
 - Both textbooks: contents read and linked to planned units by PDF page. Lessons were not copied. The books stop around B2.
 - C1 and C2 are planned from the C1–C2 inventories of the Instituto Cervantes’ [Plan curricular](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/). It decides what to teach. Nothing is copied from it.
-- YouTube: 101 videos are steps inside the lessons, at least one in every written unit. Each was chosen after reading its captions (automatic captions, by an AI, not watched by a person) and plays inside the app. Most come from channels outside the supplied list, because those had nothing short on the exact subject or do not allow embedding. All are named in [SOURCES.md](SOURCES.md).
+- YouTube: 124 videos are steps inside the lessons, at least one in every written unit. Each was chosen after reading its captions (automatic captions, by an AI, not watched by a person) and plays inside the app. Most come from channels outside the supplied list, because those had nothing short on the exact subject or do not allow embedding. All are named in [SOURCES.md](SOURCES.md).
 
 ## Language review
 

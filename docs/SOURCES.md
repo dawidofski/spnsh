@@ -8,8 +8,8 @@ All lessons are original. The sources decided what to teach and in which order. 
 
 - Both books were read as text and their chapters are mapped to units.
 - All six supplied YouTube addresses open. Two of them are the same channel (Dreaming Spanish), so there are five channels.
-- 2112 different videos are listed by title and length.
-- Captions were extracted for **129** videos. **37** more were requested and refused because YouTube limited the requests. The limit was not bypassed.
+- 2135 different videos are listed by title and length.
+- Captions were extracted for **154** videos. **37** more were requested and refused because YouTube limited the requests. The limit was not bypassed.
 - Every video in the app was chosen after reading its captions, and may be played inside other sites. Videos whose owner blocks that are left out. This rules out most of Dreaming Spanish.
 - Where the five supplied channels had no short video on the exact subject, another channel was used. The table at the end names every one.
 
@@ -32,7 +32,7 @@ C1 and C2 are planned from the C1–C2 inventories of the Instituto Cervantes, *
 | Dreaming Spanish | 542 (newest 300 plus playlists) | 2 | Listening made understandable by pictures and gestures, sorted by level. Shaped the graded input. Embedding is switched off for most of its videos, so none are in the app. |
 | Language Transfer | 391 (newest 300 plus playlists) | 5 | The Complete Spanish course. Shaped the 'work it out' activities: notice, derive, then speak. |
 | SpanishPod101 | 429 (newest 300 plus playlists) | 15 | Short situations with one listening question. Shaped the short listening items. |
-| Español con Juan | 471 (newest 300 plus playlists) | 14 | Grammar told as stories, entirely in Spanish. Used for optional input. |
+| Español con Juan | 471 (newest 300 plus playlists) | 16 | Grammar told as stories, entirely in Spanish. Used for optional input. |
 
 ## Official Language Transfer pages
 
@@ -83,6 +83,8 @@ Captions are automatic and contain errors. Notes are our own.
 - [¿Qué o cuál?](https://www.youtube.com/watch?v=xJlA207-s1s) (4:55). 
 - [El Objeto Directo y el Objeto Indirecto.](https://www.youtube.com/watch?v=jQIAUId2ci4) (12:42). 
 - [Los pasados en español: cómo contar historias](https://www.youtube.com/watch?v=eQ7cilORd1A) (9:44). 
+- [Indefinido o imperfecto: ¿tenía o tuve 18 años?](https://www.youtube.com/watch?v=_PV1yQeQO2A) (7:52). 
+- [¡Me cae mal!](https://www.youtube.com/watch?v=euiumjNgyCg) (9:12). 
 - [por o para | la diferencia más importante](https://www.youtube.com/watch?v=q7GkZyIm-F4) (15:59). 
 - [Complete Spanish, Track 1 - Language Transfer, The Thinking Method](https://www.youtube.com/watch?v=6OZbL91GXGI) (5:36). Sets the rules of the method: no memorising, no notes, pause and answer before the learner on the recording. 20 minutes a day beats one long session.
 - [Complete Spanish, Track 2 - Language Transfer, The Thinking Method](https://www.youtube.com/watch?v=qP8YV5Dh250) (8:00). English and Spanish share Latin words. Words in -al carry over (normal, legal, ideal). 'Es' covers is, he is, she is, it is; 'no es' negates. Warns against an English z sound in 'es'.
@@ -122,6 +124,29 @@ Captions are automatic and contain errors. Notes are our own.
 - [Do you understand this easy Spanish Story? 🇪🇸A1/A2: Mi viaje desastrose 🇪🇸Spanish Listening Exercise](https://www.youtube.com/watch?v=8kUO22V7H00) (8:03). 
 - [La próxima semana... Nivel A2](https://www.youtube.com/watch?v=c2qsXvJ28C4) (4:09). 
 - [El futuro en español - Simple Future Tense Spanish](https://www.youtube.com/watch?v=RtBsU75Ng0s) (5:53). 
+- [Pretérito pluscuamperfecto. Nivel B1](https://www.youtube.com/watch?v=ilXDIjzxSdw) (4:39). 
+- [Spanish Past Perfect Tense Explained (había + past participle) | Pluscuamperfecto](https://www.youtube.com/watch?v=AeMCjLkK2NI) (5:48). 
+- [¿ESTUVE or ESTABA – The key difference | Past Progressive Spanish](https://www.youtube.com/watch?v=Py07_fmQhHQ) (12:07). 
+- [TUVE vs. TENÍA: The difference in 3 minutes!💡 (Spanish Past Tense)](https://www.youtube.com/watch?v=iCP7U9btZkQ) (3:45). 
+- [Spanish Future of Probability: ¿Dónde estará? Serán las ocho | Intermediate Spanish (4/4)](https://www.youtube.com/watch?v=JumOe7dh0Ks) (5:38). 
+- [Condicional Simple en Español | Gramática fácil del Español](https://www.youtube.com/watch?v=to0ona6zWU4) (7:12). 
+- [The Present Subjunctive in Spanish - Explained for Beginners](https://www.youtube.com/watch?v=CyJo0_uLh4w) (5:18). 
+- [✅CONDICIONALES en Español✅ Nivel A2. 💯Aprende español💯 Spanish](https://www.youtube.com/watch?v=ERtjlvs_Bcs) (4:46). 
+- [🔸Emociones + subjuntivo 🔸](https://www.youtube.com/watch?v=DKQHEd2CfkI) (5:45). 
+- [Spanish Subjunctive with Creer and No Creer | Doubt vs Certainty | Easy Spanish Conversations](https://www.youtube.com/watch?v=_yde5uHyM0A) (5:11). 
+- [Spanish Subjunctive With Doubt and Denial (No Creo Que Sea)](https://www.youtube.com/watch?v=cEOR50Q-vds) (4:05). 
+- [Learn Spanish Subjunctive | Impersonal Expressions | Easy Spanish Conversations](https://www.youtube.com/watch?v=Yg3vIeua3lA) (4:44). 
+- [EL SUBJUNTIVO en español 🇪🇸 | Expresiones impersonales + Ejemplos prácticos (B1-B2)](https://www.youtube.com/watch?v=ip0hws-YR7k) (3:55). 
+- [SUBJUNCTIVE with verbs of REQUEST or RECOMMENDATION (pedir, mandar, sugerir) R](https://www.youtube.com/watch?v=uMZfLOiGrG0) (5:54). 
+- [Advise and suggest in Spanish | Aconsejar y sugerir en español](https://www.youtube.com/watch?v=pl999RbUZ1U) (6:02). 
+- [CUANDO + Subjunctive (Spanish Grammar)](https://www.youtube.com/watch?v=Pwp1cizUGEo) (2:18). 
+- [Spanish Subjunctive in Adjective Clauses (Busco Un Apartamento Que)](https://www.youtube.com/watch?v=oZdKNwYiXOA) (4:22). 
+- [How to use OBJECT PRONOUNS with COMMANDS in Spanish](https://www.youtube.com/watch?v=SwaoK5EfGzs) (3:51). 
+- [Spanish Commands Explained: Tú, Usted, Negative Commands and Pronouns (with Practice)](https://www.youtube.com/watch?v=hZmezGE7x9U) (8:28). 
+- [Explaining the RELATIVE PRONOUNS: que, lo que, quien, quienes in Spanish](https://www.youtube.com/watch?v=dct8hDp3GK0) (6:09). 
+- [El MODO SUBJUNTIVO en oraciones de RELATIVO en ESPAÑOL](https://www.youtube.com/watch?v=zl6pxGqvW9M) (4:51). 
+- [*Cuando + Subjuntivo e indicativo *](https://www.youtube.com/watch?v=7IiKMixBKi0) (4:51). 
+- [La DIFERENCIA entre LO QUE y EL QUE - Los pronombres relativos](https://www.youtube.com/watch?v=ZOnUsdc1RuI) (8:55). 
 - [Basic Spanish Conversation: Greetings and Introductions](https://www.youtube.com/watch?v=ZI5fW7kj5es) (3:38). 
 - [Definite and Indefinite Articles in Spanish | The Language Tutor *Lesson 11*](https://www.youtube.com/watch?v=YeTIwDcKwZ4) (5:37). 
 - [How to Use the Verb Ser in Spanish](https://www.youtube.com/watch?v=XxUzg_olyGA) (4:10). 
@@ -305,6 +330,29 @@ Run `python scripts/research/fetch_captions.py` later to retry these, then rebui
 | [La próxima semana... Nivel A2](https://www.youtube.com/watch?v=c2qsXvJ28C4) | VideoEle | 4:09 | a227 |
 | [El futuro en español - Simple Future Tense Spanish](https://www.youtube.com/watch?v=RtBsU75Ng0s) | ProfeDeELE.es | 5:53 | a227 |
 | [Do you understand this easy Spanish Story? 🇪🇸A1/A2: Mi viaje desastrose 🇪🇸Spanish Listening Exercise](https://www.youtube.com/watch?v=8kUO22V7H00) | The Comprehension Lab (ES) | 8:03 | a228 |
+| [Pretérito pluscuamperfecto. Nivel B1](https://www.youtube.com/watch?v=ilXDIjzxSdw) | VideoEle | 4:39 | b101 |
+| [Spanish Past Perfect Tense Explained (había + past participle) / Pluscuamperfecto](https://www.youtube.com/watch?v=AeMCjLkK2NI) | Spanish Notes | 5:48 | b101 |
+| [¿ESTUVE or ESTABA – The key difference / Past Progressive Spanish](https://www.youtube.com/watch?v=Py07_fmQhHQ) | Speak Spanish With Paula | 12:07 | b102 |
+| [TUVE vs. TENÍA: The difference in 3 minutes!💡 (Spanish Past Tense)](https://www.youtube.com/watch?v=iCP7U9btZkQ) | Sol Cabrera - Learn Spanish | 3:45 | b103 |
+| [Spanish Future of Probability: ¿Dónde estará? Serán las ocho / Intermediate Spanish (4/4)](https://www.youtube.com/watch?v=JumOe7dh0Ks) | Spanish Notes | 5:38 | b104 |
+| [Condicional Simple en Español / Gramática fácil del Español](https://www.youtube.com/watch?v=to0ona6zWU4) | Spanish with Vicente | 7:12 | b105 |
+| [✅CONDICIONALES en Español✅ Nivel A2. 💯Aprende español💯 Spanish](https://www.youtube.com/watch?v=ERtjlvs_Bcs) | Profes por el Mundo | 4:46 | b106 |
+| [The Present Subjunctive in Spanish - Explained for Beginners](https://www.youtube.com/watch?v=CyJo0_uLh4w) | BaseLang | 5:18 | b107 |
+| [🔸Emociones + subjuntivo 🔸](https://www.youtube.com/watch?v=DKQHEd2CfkI) | Spanish with Sonia | 5:45 | b108 |
+| [Spanish Subjunctive with Creer and No Creer / Doubt vs Certainty / Easy Spanish Conversations](https://www.youtube.com/watch?v=_yde5uHyM0A) | Spanish Playground | 5:11 | b109 |
+| [Spanish Subjunctive With Doubt and Denial (No Creo Que Sea)](https://www.youtube.com/watch?v=cEOR50Q-vds) | Naturalengua | 4:05 | b109 |
+| [Learn Spanish Subjunctive / Impersonal Expressions / Easy Spanish Conversations](https://www.youtube.com/watch?v=Yg3vIeua3lA) | Spanish Playground | 4:44 | b110 |
+| [EL SUBJUNTIVO en español 🇪🇸 / Expresiones impersonales + Ejemplos prácticos (B1-B2)](https://www.youtube.com/watch?v=ip0hws-YR7k) | Spanish with prof. Clara Gómez | 3:55 | b110 |
+| [SUBJUNCTIVE with verbs of REQUEST or RECOMMENDATION (pedir, mandar, sugerir) R](https://www.youtube.com/watch?v=uMZfLOiGrG0) | MaestroKaplan | 5:54 | b111 |
+| [Advise and suggest in Spanish / Aconsejar y sugerir en español](https://www.youtube.com/watch?v=pl999RbUZ1U) | LAE Madrid Spanish Language School | 6:02 | b111 |
+| [CUANDO + Subjunctive (Spanish Grammar)](https://www.youtube.com/watch?v=Pwp1cizUGEo) | Mexican Spanish | 2:18 | b112 |
+| [*Cuando + Subjuntivo e indicativo *](https://www.youtube.com/watch?v=7IiKMixBKi0) | Spanish with Sonia | 4:51 | b112 |
+| [Spanish Subjunctive in Adjective Clauses (Busco Un Apartamento Que)](https://www.youtube.com/watch?v=oZdKNwYiXOA) | Naturalengua | 4:22 | b113 |
+| [El MODO SUBJUNTIVO en oraciones de RELATIVO en ESPAÑOL](https://www.youtube.com/watch?v=zl6pxGqvW9M) | Clases con Clau | 4:51 | b113 |
+| [How to use OBJECT PRONOUNS with COMMANDS in Spanish](https://www.youtube.com/watch?v=SwaoK5EfGzs) | MaestroKaplan | 3:51 | b114 |
+| [Spanish Commands Explained: Tú, Usted, Negative Commands and Pronouns (with Practice)](https://www.youtube.com/watch?v=hZmezGE7x9U) | Learn Spanish with stories | 8:28 | b114 |
+| [Explaining the RELATIVE PRONOUNS: que, lo que, quien, quienes in Spanish](https://www.youtube.com/watch?v=dct8hDp3GK0) | MaestroKaplan | 6:09 | b115 |
+| [La DIFERENCIA entre LO QUE y EL QUE - Los pronombres relativos](https://www.youtube.com/watch?v=ZOnUsdc1RuI) | Spanish with Vicente | 8:55 | b115 |
 | [Basic Spanish Conversation: Greetings and Introductions](https://www.youtube.com/watch?v=ZI5fW7kj5es) | FluencyProf | 3:38 | f1 |
 | [Learn how to say the vowels in Spanish - A E I O U](https://www.youtube.com/watch?v=orOW9eRQfpE) | Butterfly Spanish | 6:16 | f2 |
 | [Learn how to say the letters and sounds in Spanish](https://www.youtube.com/watch?v=hsLYD1Jyf3A) | Butterfly Spanish | 11:56 | f2 |

@@ -78,7 +78,7 @@ a228 | A2 summit | plan a trip, solve a problem and tell the story | review and 
   ...rows('b1', `
 b101 | What had happened | order past events | past perfect | B 598–611; N 187–190
 b102 | What was going on | tell a vivid story | past progressive | B 464–478; N 172–174
-b103 | Verbs that change in the past | use supe, conocí, quise | meaning shifts in the preterite | N 88–91
+b103 | Verbs that change in the past | choose tuve que or tenía que, hubo or había | meaning shifts in the preterite | N 88–91
 b104 | It must be | guess and suppose | future of probability | N 124–130
 b105 | I would | be polite and imagine | conditional | B 635–653; N 131–141
 b106 | If I can, I’ll go | talk about real conditions | si + present | N 285–291

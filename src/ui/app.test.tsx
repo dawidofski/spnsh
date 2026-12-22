@@ -30,7 +30,7 @@ it('lets the learner overrule the marking, which clears the mistake and the extr
   click(button('I don’t know')); expect(button('Mine was right too')).toBeFalsy();
 });
 it('locks later activities, explains why and offers a skip test', () => {
-  nav('learn'); click($('[id="n-f1.day"]')); expect($('dialog[open]')?.textContent).toContain('Finish “First words” first'); expect(button('Start')).toBeFalsy(); click($('dialog[open] [aria-label=Close]')); click($('[id="n-f3.learn"]')); click(button('Take the test')); expect(store.state.session?.mode).toBe('skip'); expect(playThrough()).toEqual([]); expect(store.state.skipped).toEqual(['f1', 'f2', 'f3']);
+  nav('learn'); click($('[id="n-f1.day"]')); expect($('dialog[open]')?.textContent).toContain('Finish “First words” first'); expect(all('dialog[open] button').filter((b) => b.textContent === 'Start')).toEqual([]); click($('dialog[open] [aria-label=Close]')); click($('[id="n-f3.learn"]')); click(button('Take the test')); expect(store.state.session?.mode).toBe('skip'); expect(playThrough()).toEqual([]); expect(store.state.skipped).toEqual(['f1', 'f2', 'f3']);
 });
 // Split so each part stays well inside the time limit as the course grows.
 describe('opens without an error', () => {
