@@ -1,5 +1,7 @@
 # Status
 
+Live at <https://dawidofski.github.io/spnsh/>.
+
 Last updated 2026-12-22. Update this file with every batch of lessons.
 
 ## What exists
@@ -38,6 +40,8 @@ The reviews mostly found correct answers that the app refused. Common word pairs
 | Cut-off file, and a file from another app | Chromium, by hand | Refused, nothing changed |
 | Address with a subfolder, like GitHub Pages | Chromium, by hand | Works |
 | Update with saved progress, and offline start | Chromium, by hand | Works |
+| Live address, 2026-12-22 | Chrome, phone-sized window | Loads, a video plays inside the app, and with the network cut the trail and a lesson still open |
+| Every video still exists and may be embedded, 2026-12-22 | `scripts/research/check_videos.mjs` | 72 of 72 |
 
 ## Not tested
 
