@@ -8,8 +8,8 @@ All lessons are original. The sources decided what to teach and in which order. 
 
 - Both books were read as text and their chapters are mapped to units.
 - All six supplied YouTube addresses open. Two of them are the same channel (Dreaming Spanish), so there are five channels.
-- 2135 different videos are listed by title and length.
-- Captions were extracted for **155** videos. **37** more were requested and refused because YouTube limited the requests. The limit was not bypassed.
+- 2163 different videos are listed by title and length.
+- Captions were extracted for **183** videos. **37** more were requested and refused because YouTube limited the requests. The limit was not bypassed.
 - Every video in the app was chosen after reading its captions, and may be played inside other sites. Videos whose owner blocks that are left out. This rules out most of Dreaming Spanish.
 - Where the five supplied channels had no short video on the exact subject, another channel was used. The table at the end names every one.
 
@@ -148,6 +148,34 @@ Captions are automatic and contain errors. Notes are our own.
 - [El MODO SUBJUNTIVO en oraciones de RELATIVO en ESPAÑOL](https://www.youtube.com/watch?v=zl6pxGqvW9M) (4:51). 
 - [*Cuando + Subjuntivo e indicativo *](https://www.youtube.com/watch?v=7IiKMixBKi0) (4:51). 
 - [La DIFERENCIA entre LO QUE y EL QUE - Los pronombres relativos](https://www.youtube.com/watch?v=ZOnUsdc1RuI) (8:55). 
+- [Voz pasiva en español: pasiva refleja vs. pasiva con SER](https://www.youtube.com/watch?v=dO4okeGikp8) (12:46). 
+- [Spanish verbs of change: hacerse, volverse, ponerse, quedarse](https://www.youtube.com/watch?v=TTIZj6p5TUA) (8:07). 
+- [¿Cuál es la diferencia entre AUNQUE y SIN EMBARGO?](https://www.youtube.com/watch?v=eEUvXt-7W34) (6:16). 
+- [Spanish Guess the Word #1: Body Parts | Understand Spanish Clues](https://www.youtube.com/watch?v=iXaemtJc1wc) (3:11). 
+- [TWO Must-Know Ways to Say "I WONDER" in Spanish](https://www.youtube.com/watch?v=Nh_KE9BuxtQ) (6:09). 
+- [¿Cuándo usar tildes en los interrogativos y exclamativos? [en 3 minutos]](https://www.youtube.com/watch?v=2C6yRYtfu5Q) (2:57). 
+- [Los VERBOS de CAMBIO en español: PONERSE, VOLVERSE, HACERSE | ¿Qué son? ¿Cómo se usan? 🇪🇸](https://www.youtube.com/watch?v=p5QGnUw6Uj4) (9:02). 
+- [Estudia español. Describir objetos en español. Lección 31.](https://www.youtube.com/watch?v=h4bnmVka6gQ) (4:14). 
+- [Llevar + Gerundio in Spanish](https://www.youtube.com/watch?v=qryYrFVtnWo) (7:48). 
+- [LLEVAR vs SEGUIR con GERUNDIO | Aprender Español con Ejemplos](https://www.youtube.com/watch?v=A79sNLjz7DI) (1:54). 
+- [Dictado en español B1 — Aprende el vocabulario de las noticias | Listening practice](https://www.youtube.com/watch?v=pHKxu5WLRlM) (10:05). 
+- [PARA /PARA QUE  || NIVEL intermedio y avanzado (subjuntivo) || Aprender español](https://www.youtube.com/watch?v=ZDe3o6s8sYs) (5:08). 
+- [🤔Caer Bien vs. Llevarse Bien: The Difference Explained💡](https://www.youtube.com/watch?v=5wGMyb4WNJg) (3:22). 
+- [Expresar causa en español | Oraciones causales para el DELE B1 y el DELE B2](https://www.youtube.com/watch?v=ArAv_xt79_w) (6:31). 
+- [Hablar del MEDIO AMBIENTE| Spanish listening Skills | Español B1](https://www.youtube.com/watch?v=Zbu9OXq4zTo) (3:31). 
+- [T1🎙️EPISODIO 2 Intermedio: La hora de comer: ¿cuándo y cómo se come en el mundo hispano?](https://www.youtube.com/watch?v=HdqMUC8Zqhs) (7:40). 
+- [Learn Equality and Inequality Comparisons in Spanish](https://www.youtube.com/watch?v=VMnyajAwoO8) (5:30). 
+- [¿Cómo escribir un correo electrónico formal en ESPAÑOL? 📧 (GUÍA + EJEMPLOS)](https://www.youtube.com/watch?v=csXGUjxt-Ew) (11:30). 
+- [Write a Formal Email in Spanish](https://www.youtube.com/watch?v=Wr_vdXD6_lw) (9:47). 
+- [12 Spanish fillers (muletillas) in Spanish | Domingos de Vocabulario | The Colombian Linguist](https://www.youtube.com/watch?v=dnGO-EM6H-Q) (7:58). 
+- [Chilean Spanish Listening Activity: Interview with a Traveling Group of Friends: Atrapasueños.](https://www.youtube.com/watch?v=qxe64YHMykQ) (11:40). 
+- [Aprende a contar historias en español: Clase de español sobre marcadores | Español con María](https://www.youtube.com/watch?v=uv_txUKzdf0) (7:38). 
+- [Cómo contar una HISTORIA en ESPAÑOL de forma FLUIDA 💡](https://www.youtube.com/watch?v=t8DjjcqPGV4) (6:22). 
+- [Master the Accidental SE in 3 minutes 🚀](https://www.youtube.com/watch?v=SqgjMqakMTQ) (3:46). 
+- [El "SE" accidental | Comprehensible Input en español | Learn Spanish](https://www.youtube.com/watch?v=dEXzs7PA88g) (10:33). 
+- [9 Phrases with ECHAR you'll actually use 🚀](https://www.youtube.com/watch?v=HH5rFDr6Kfs) (5:26). 
+- [💪🏽 #9 Expresiones DIVERTIDAS con PARTES del CUERPO en español. ❤️✅](https://www.youtube.com/watch?v=sFWy45vVKlY) (5:47). 
+- [🟡 4. La vida rural vs la vida urbana en España | B1-B2 | Historia en español para aprender español](https://www.youtube.com/watch?v=_j3TS7iPsOY) (7:18). 
 - [Basic Spanish Conversation: Greetings and Introductions](https://www.youtube.com/watch?v=ZI5fW7kj5es) (3:38). 
 - [Definite and Indefinite Articles in Spanish | The Language Tutor *Lesson 11*](https://www.youtube.com/watch?v=YeTIwDcKwZ4) (5:37). 
 - [How to Use the Verb Ser in Spanish](https://www.youtube.com/watch?v=XxUzg_olyGA) (4:10). 
@@ -354,6 +382,35 @@ Run `python scripts/research/fetch_captions.py` later to retry these, then rebui
 | [Spanish Commands Explained: Tú, Usted, Negative Commands and Pronouns (with Practice)](https://www.youtube.com/watch?v=hZmezGE7x9U) | Learn Spanish with stories | 8:28 | b114 |
 | [Explaining the RELATIVE PRONOUNS: que, lo que, quien, quienes in Spanish](https://www.youtube.com/watch?v=dct8hDp3GK0) | MaestroKaplan | 6:09 | b115 |
 | [La DIFERENCIA entre LO QUE y EL QUE - Los pronombres relativos](https://www.youtube.com/watch?v=ZOnUsdc1RuI) | Spanish with Vicente | 8:55 | b115 |
+| [TWO Must-Know Ways to Say "I WONDER" in Spanish](https://www.youtube.com/watch?v=Nh_KE9BuxtQ) | Spanish Unraveled | 6:09 | b116 |
+| [¿Cuándo usar tildes en los interrogativos y exclamativos? [en 3 minutos]](https://www.youtube.com/watch?v=2C6yRYtfu5Q) | TICMAS Educación | 2:57 | b116 |
+| [Voz pasiva en español: pasiva refleja vs. pasiva con SER](https://www.youtube.com/watch?v=dO4okeGikp8) | Linguatua | 12:46 | b117 |
+| [Spanish verbs of change: hacerse, volverse, ponerse, quedarse](https://www.youtube.com/watch?v=TTIZj6p5TUA) | Berges Institute Spanish Classes | 8:07 | b118 |
+| [Los VERBOS de CAMBIO en español: PONERSE, VOLVERSE, HACERSE / ¿Qué son? ¿Cómo se usan? 🇪🇸](https://www.youtube.com/watch?v=p5QGnUw6Uj4) | Burbuja del Español | 9:02 | b118 |
+| [¿Cuál es la diferencia entre AUNQUE y SIN EMBARGO?](https://www.youtube.com/watch?v=eEUvXt-7W34) | Español con Guada | 6:16 | b119 |
+| [Spanish Guess the Word #1: Body Parts / Understand Spanish Clues](https://www.youtube.com/watch?v=iXaemtJc1wc) | LanguaPal | 3:11 | b120 |
+| [Estudia español. Describir objetos en español. Lección 31.](https://www.youtube.com/watch?v=h4bnmVka6gQ) | SergiMartinSpanish | 4:14 | b120 |
+| [Llevar + Gerundio in Spanish](https://www.youtube.com/watch?v=qryYrFVtnWo) | Spanish With Qroo Paul | 7:48 | b121 |
+| [LLEVAR vs SEGUIR con GERUNDIO / Aprender Español con Ejemplos](https://www.youtube.com/watch?v=A79sNLjz7DI) | Learn Spanish Online | 1:54 | b121 |
+| [Dictado en español B1 — Aprende el vocabulario de las noticias / Listening practice](https://www.youtube.com/watch?v=pHKxu5WLRlM) | Dictados en Español | 10:05 | b122 |
+| [PARA /PARA QUE  // NIVEL intermedio y avanzado (subjuntivo) // Aprender español](https://www.youtube.com/watch?v=ZDe3o6s8sYs) | María Español | 5:08 | b123 |
+| [¡Me cae mal!](https://www.youtube.com/watch?v=euiumjNgyCg) | Español con Juan | 9:12 | b124 |
+| [🤔Caer Bien vs. Llevarse Bien: The Difference Explained💡](https://www.youtube.com/watch?v=5wGMyb4WNJg) | Sol Cabrera - Learn Spanish | 3:22 | b124 |
+| [Expresar causa en español / Oraciones causales para el DELE B1 y el DELE B2](https://www.youtube.com/watch?v=ArAv_xt79_w) | a por el DELE | 6:31 | b125 |
+| [Hablar del MEDIO AMBIENTE/ Spanish listening Skills / Español B1](https://www.youtube.com/watch?v=Zbu9OXq4zTo) | Spanish with Hispanic Horizons | 3:31 | b125 |
+| [T1🎙️EPISODIO 2 Intermedio: La hora de comer: ¿cuándo y cómo se come en el mundo hispano?](https://www.youtube.com/watch?v=HdqMUC8Zqhs) | Charlas con Sabor | 7:40 | b126 |
+| [Learn Equality and Inequality Comparisons in Spanish](https://www.youtube.com/watch?v=VMnyajAwoO8) | Sonia Rodriguez Spanish Coach | 5:30 | b126 |
+| [¿Cómo escribir un correo electrónico formal en ESPAÑOL? 📧 (GUÍA + EJEMPLOS)](https://www.youtube.com/watch?v=csXGUjxt-Ew) | Mar Lorente - Español en pijama | 11:30 | b127 |
+| [Write a Formal Email in Spanish](https://www.youtube.com/watch?v=Wr_vdXD6_lw) | Speak Spanish UK | 9:47 | b127 |
+| [12 Spanish fillers (muletillas) in Spanish / Domingos de Vocabulario / The Colombian Linguist](https://www.youtube.com/watch?v=dnGO-EM6H-Q) | The Colombian Linguist | 7:58 | b128 |
+| [Chilean Spanish Listening Activity: Interview with a Traveling Group of Friends: Atrapasueños.](https://www.youtube.com/watch?v=qxe64YHMykQ) | Why Not Spanish? | 11:40 | b128 |
+| [Aprende a contar historias en español: Clase de español sobre marcadores / Español con María](https://www.youtube.com/watch?v=uv_txUKzdf0) | Español con María - Spanish with María | 7:38 | b129 |
+| [Cómo contar una HISTORIA en ESPAÑOL de forma FLUIDA 💡](https://www.youtube.com/watch?v=t8DjjcqPGV4) | Clases con Clau | 6:22 | b129 |
+| [Master the Accidental SE in 3 minutes 🚀](https://www.youtube.com/watch?v=SqgjMqakMTQ) | Sol Cabrera - Learn Spanish | 3:46 | b130 |
+| [El "SE" accidental / Comprehensible Input en español / Learn Spanish](https://www.youtube.com/watch?v=dEXzs7PA88g) | Spanish con Daniela | 10:33 | b130 |
+| [9 Phrases with ECHAR you'll actually use 🚀](https://www.youtube.com/watch?v=HH5rFDr6Kfs) | Sol Cabrera - Learn Spanish | 5:26 | b131 |
+| [💪🏽 #9 Expresiones DIVERTIDAS con PARTES del CUERPO en español. ❤️✅](https://www.youtube.com/watch?v=sFWy45vVKlY) | LUISA BOLÍVAR | 5:47 | b131 |
+| [🟡 4. La vida rural vs la vida urbana en España / B1-B2 / Historia en español para aprender español](https://www.youtube.com/watch?v=_j3TS7iPsOY) | Historias Español | 7:18 | b132 |
 | [Basic Spanish Conversation: Greetings and Introductions](https://www.youtube.com/watch?v=ZI5fW7kj5es) | FluencyProf | 3:38 | f1 |
 | [Learn how to say the vowels in Spanish - A E I O U](https://www.youtube.com/watch?v=orOW9eRQfpE) | Butterfly Spanish | 6:16 | f2 |
 | [Learn how to say the letters and sounds in Spanish](https://www.youtube.com/watch?v=hsLYD1Jyf3A) | Butterfly Spanish | 11:56 | f2 |
