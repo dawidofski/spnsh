@@ -4,11 +4,15 @@ import { describe, expect, it } from 'vitest';
 import f from './pack-foundation';
 import a from './pack-a1';
 import a2 from './pack-a2';
+import { compile, NAMES, type UnitSrc } from './dsl';
 import { gradeGaps, gradeText, gradeTiles, isGood } from '../engine/grade';
 import { ART } from '../media/art-names';
 import type { Exercise, Option } from '../types';
 
-const units = [...f, ...a, ...a2], exs = units.flatMap((u) => u.exercises), concepts = units.flatMap((u) => u.concepts);
+/** DRAFT=a2-c checks units/a2-c.ts on top of the published course, before it is added to a pack. */
+const drafts = (process.env.DRAFT ?? '').split(',').filter(Boolean);
+const draft = (await Promise.all(drafts.map((d) => import(`./units/${d}.ts`)))).flatMap((m: Record<string, UnitSrc>) => Object.values(m).map(compile));
+const units = [...f, ...a, ...a2, ...draft], exs = units.flatMap((u) => u.exercises), concepts = units.flatMap((u) => u.concepts);
 const bad: string[] = []; const flag = (e: { id: string }, m: string) => bad.push(`${e.id}: ${m}`);
 const key = (o: Option) => o.t ?? o.img ?? o.audio;
 describe('published course', () => {
@@ -46,7 +50,7 @@ describe('published course', () => {
   });
   it('never asks for a Spanish word the learner has not met', () => {
     const cut = (t: string) => t.toLowerCase().split(/[^\p{L}]+/u).filter((w) => w.length > 2), seen = new Set<string>(), say = (x: unknown): void => { if (typeof x === 'string') cut(x).forEach((w) => seen.add(w)); else if (x && typeof x === 'object') Object.values(x).forEach(say); };
-    const names = new Set(cut('Ana Luis Marta Diego Carmen Pablo Sofía Emma Sol Lima Madrid México España Perú Chile Colombia Bogotá Canadá Londres')), late: string[] = [];
+    const names = new Set(cut([...NAMES].join(' '))), late: string[] = [];
     for (const { unit: u } of units) for (const n of u.nodes) { say(n.story ?? []); for (const id of n.exercises) {
       const e = exs.find((x) => x.id === id)!, want = e.kind === 'typed' && e.lang === 'es' ? e.answers[0] : e.kind === 'speak' && !e.open && !e.stim?.text ? e.sample : e.kind === 'gaps' && e.mode === 'type' ? e.parts.map((p) => (typeof p === 'string' ? '' : p.answers[0])).join(' ') : '';
       const stem = (w: string) => w.slice(0, Math.max(3, Math.min(5, w.length - 3))), known = (w: string) => [...seen].some((k) => k.startsWith(stem(w))); // applying a rule to a known stem is the point of many items
@@ -59,6 +63,7 @@ describe('published course', () => {
     const by = new Map<number, Exercise[]>(); for (const e of exs) if (e.type) by.set(e.type, [...(by.get(e.type) ?? []), e]);
     const onPath = new Set(units.flatMap((u) => u.unit.nodes.flatMap((n) => n.exercises)));
     const missing = Array.from({ length: 122 }, (_, i) => i + 1).filter((t) => !by.get(t)?.some((e) => onPath.has(e.id)));
+    expect(missing).toEqual([]); if (drafts.length) return;
     mkdirSync('docs', { recursive: true });
     const tally = (f: (e: Exercise) => string | number) => exs.filter((e) => e.type).reduce<Record<string, number>>((m, e) => ({ ...m, [f(e)]: (m[f(e)] ?? 0) + 1 }), {});
     writeFileSync('docs/coverage.json', JSON.stringify({
@@ -68,7 +73,6 @@ describe('published course', () => {
       totals: { units: units.length, nodes: units.reduce((n, u) => n + u.unit.nodes.length, 0), exercises: exs.filter((e) => e.type).length, onPath: onPath.size, words: units.reduce((n, u) => n + u.unit.words.length, 0), concepts: concepts.length },
       catalog: Object.fromEntries([...by].sort((x, y) => x[0] - y[0]).map(([t, es]) => [t, { mechanic: [...new Set(es.map((e) => e.kind))].join(', '), items: es.length, sample: es.find((e) => onPath.has(e.id))?.id ?? es[0].id }])),
     }, null, 1));
-    expect(missing).toEqual([]);
   });
 });
 function check(e: Exercise) {
