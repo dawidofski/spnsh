@@ -10,7 +10,7 @@ export const SECTIONS: { id: SectionId; name: string; level: string; blurb: stri
   { id: 'a2', name: 'River road', level: 'A2', blurb: 'Past events, travel and problems', load: () => import('./pack-a2') },
   { id: 'b1', name: 'High pass', level: 'B1', blurb: 'Opinions, advice and stories', load: () => import('./pack-b1') },
   { id: 'b2', name: 'Ridge', level: 'B2', blurb: 'Nuance, debate and long texts', load: () => import('./pack-b2') },
-  { id: 'c1', name: 'Glacier', level: 'C1', blurb: 'Precision, style and formal writing' },
+  { id: 'c1', name: 'Glacier', level: 'C1', blurb: 'Precision, style and formal writing', load: () => import('./pack-c1') },
   { id: 'c2', name: 'Summit', level: 'C2', blurb: 'Everything Spanish can do' },
 ];
 export const units: Unit[] = [];

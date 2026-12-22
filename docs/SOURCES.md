@@ -8,8 +8,8 @@ All lessons are original. The sources decided what to teach and in which order. 
 
 - Both books were read as text and their chapters are mapped to units.
 - All six supplied YouTube addresses open. Two of them are the same channel (Dreaming Spanish), so there are five channels.
-- 2200 different videos are listed by title and length.
-- Captions were extracted for **218** videos. **37** more were requested and refused because YouTube limited the requests. The limit was not bypassed.
+- 2211 different videos are listed by title and length.
+- Captions were extracted for **229** videos. **37** more were requested and refused because YouTube limited the requests. The limit was not bypassed.
 - Every video in the app was chosen after reading its captions, and may be played inside other sites. Videos whose owner blocks that are left out. This rules out most of Dreaming Spanish.
 - Where the five supplied channels had no short video on the exact subject, another channel was used. The table at the end names every one.
 
@@ -204,6 +204,7 @@ Captions are automatic and contain errors. Notes are our own.
 - [Guía básica para entender los estudios científicos y saber si son confiables](https://www.youtube.com/watch?v=wMA0k0EKGt0) (7:37). 
 - [Cómo expresar y defender tu opinión](https://www.youtube.com/watch?v=ldCnmyRh2Do) (7:10). 
 - [Conectores condicionales](https://www.youtube.com/watch?v=mgz_CwtBPzk) (12:20). 
+- [Expresar condición sin usar el conector "SI" (niveles B2-C2)|| Aprender español](https://www.youtube.com/watch?v=g_xxCnT3jNQ) (12:38). 
 - [Escribe un ARTÍCULO DE OPINIÓN fácilmente siguiendo estos pasos | Guía definitiva 📝](https://www.youtube.com/watch?v=6BtbOIrNXk0) (8:33). 
 - [Cómo escribir diálogos (1): puntuar los diálogos correctamente.](https://www.youtube.com/watch?v=utYWBsD7pps) (7:30). 
 - [Vocabulario del empleo en español / Employment and work vocabulary in Spanish](https://www.youtube.com/watch?v=Zzw4-ZS0u50) (5:37). 
@@ -211,6 +212,16 @@ Captions are automatic and contain errors. Notes are our own.
 - [6 Maneras Distintas de Expresar Opinión en Español - Ejemplo DELE B2 Tarea 1 Oral 2026](https://www.youtube.com/watch?v=8jsoJjK_yc0) (8:38). 
 - [How Will Technology Change Us? | Easy Spanish 278](https://www.youtube.com/watch?v=x21yJNitBBo) (11:02). 
 - [Mastering the Passive Voice in Spanish | The Language Tutor *Lesson 69*](https://www.youtube.com/watch?v=x1sh5raIbwo) (11:17). 
+- [Conectores concesivos en español: "aunque", "a pesar de", "pese a", "si bien"](https://www.youtube.com/watch?v=hmWReGOeTBs) (10:25). 
+- [SUBJUNTIVO - frases CAUSALES - subordinadas ADVERBIALES](https://www.youtube.com/watch?v=GOWI7L0_Vl4) (6:18). 
+- [Por qué deberías narrar usando el imperfecto](https://www.youtube.com/watch?v=wZRxObeIeLA) (3:55). 
+- [Para qué sirve de verdad el pretérito imperfecto](https://www.youtube.com/watch?v=JsW1BY6pBXQ) (4:47). 
+- [¿(A)dondequiera (junto) o (a)donde quiera (separado)?](https://www.youtube.com/watch?v=95oqPys2goo) (5:38). 
+- [Gerundio: ¿estarás cometiendo el error capital?](https://www.youtube.com/watch?v=Bwf5caJj8w8) (6:28). 
+- [🟠 11 perífrasis verbales AVANZADAS -DELE C1-](https://www.youtube.com/watch?v=7PwpCIfU-xM) (10:54). 
+- [Una herencia del latín: construcciones absolutas de participio](https://www.youtube.com/watch?v=yv4h6vS5Zlc) (4:55). 
+- [Diferencias entre Comer y Comerse | Clase de español](https://www.youtube.com/watch?v=hf9q6qAiaaU) (3:26). 
+- [Se me hace: ¿cómo se usa? || Aprender español](https://www.youtube.com/watch?v=1EA25Dtdfc0) (5:27). 
 - [Basic Spanish Conversation: Greetings and Introductions](https://www.youtube.com/watch?v=ZI5fW7kj5es) (3:38). 
 - [Definite and Indefinite Articles in Spanish | The Language Tutor *Lesson 11*](https://www.youtube.com/watch?v=YeTIwDcKwZ4) (5:37). 
 - [How to Use the Verb Ser in Spanish](https://www.youtube.com/watch?v=XxUzg_olyGA) (4:10). 
@@ -483,6 +494,17 @@ Run `python scripts/research/fetch_captions.py` later to retry these, then rebui
 | [🔥 Los MODISMOS más comunes del español 🇪🇸 / Qué significan y cuándo Usarlos como un Nativo 🎯](https://www.youtube.com/watch?v=83joQoi-op4) | Burbuja del Español | 12:36 | b229 |
 | [TEST your SPANISH with these SILLY JOKES! 😂 Can you get them? (before the explanation)](https://www.youtube.com/watch?v=megSgLv0iT0) | Spanish by Fede | 6:23 | b229 |
 | [6 Maneras Distintas de Expresar Opinión en Español - Ejemplo DELE B2 Tarea 1 Oral 2026](https://www.youtube.com/watch?v=8jsoJjK_yc0) | a por el DELE | 8:38 | b230 |
+| [Por qué deberías narrar usando el imperfecto](https://www.youtube.com/watch?v=wZRxObeIeLA) | Blog de Lengua | 3:55 | c101 |
+| [Para qué sirve de verdad el pretérito imperfecto](https://www.youtube.com/watch?v=JsW1BY6pBXQ) | Blog de Lengua | 4:47 | c101 |
+| [Expresar condición sin usar el conector "SI" (niveles B2-C2)// Aprender español](https://www.youtube.com/watch?v=g_xxCnT3jNQ) | Espacio ELEX | 12:38 | c102 |
+| [¿(A)dondequiera (junto) o (a)donde quiera (separado)?](https://www.youtube.com/watch?v=95oqPys2goo) | Blog de Lengua | 5:38 | c103 |
+| [Conectores concesivos en español: "aunque", "a pesar de", "pese a", "si bien"](https://www.youtube.com/watch?v=hmWReGOeTBs) | R que Erre | 10:25 | c104 |
+| [SUBJUNTIVO - frases CAUSALES - subordinadas ADVERBIALES](https://www.youtube.com/watch?v=GOWI7L0_Vl4) | Linguriosa | 6:18 | c105 |
+| [Una herencia del latín: construcciones absolutas de participio](https://www.youtube.com/watch?v=yv4h6vS5Zlc) | Blog de Lengua | 4:55 | c106 |
+| [Gerundio: ¿estarás cometiendo el error capital?](https://www.youtube.com/watch?v=Bwf5caJj8w8) | Blog de Lengua | 6:28 | c107 |
+| [Se me hace: ¿cómo se usa? // Aprender español](https://www.youtube.com/watch?v=1EA25Dtdfc0) | Espacio ELEX | 5:27 | c108 |
+| [Diferencias entre Comer y Comerse / Clase de español](https://www.youtube.com/watch?v=hf9q6qAiaaU) | Spanish with Vicente | 3:26 | c109 |
+| [🟠 11 perífrasis verbales AVANZADAS -DELE C1-](https://www.youtube.com/watch?v=7PwpCIfU-xM) | Español con Carmen | 10:54 | c110 |
 | [Basic Spanish Conversation: Greetings and Introductions](https://www.youtube.com/watch?v=ZI5fW7kj5es) | FluencyProf | 3:38 | f1 |
 | [Learn how to say the vowels in Spanish - A E I O U](https://www.youtube.com/watch?v=orOW9eRQfpE) | Butterfly Spanish | 6:16 | f2 |
 | [Learn how to say the letters and sounds in Spanish](https://www.youtube.com/watch?v=hsLYD1Jyf3A) | Butterfly Spanish | 11:56 | f2 |

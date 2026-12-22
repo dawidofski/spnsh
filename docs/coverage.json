@@ -1,24 +1,25 @@
 {
  "bySkill": {
-  "vocab": 3244,
-  "reading": 1934,
-  "writing": 2711,
-  "grammar": 3234,
-  "listening": 1823,
-  "speaking": 225
+  "vocab": 3510,
+  "reading": 2133,
+  "writing": 2935,
+  "grammar": 3491,
+  "listening": 1961,
+  "speaking": 240
  },
  "byDifficulty": {
-  "1": 1771,
-  "2": 6651,
-  "3": 3256,
-  "4": 1493
+  "1": 1910,
+  "2": 7217,
+  "3": 3519,
+  "4": 1624
  },
  "bySection": {
   "foundation": 794,
   "a1": 2753,
   "a2": 2795,
   "b1": 3434,
-  "b2": 3395
+  "b2": 3395,
+  "c1": 1099
  },
  "units": [
   {
@@ -1487,6 +1488,126 @@
    "videos": 1,
    "sources": [
     "Nissenberg, Complete Spanish Grammar (Premium), PDF p. 248–258"
+   ]
+  },
+  {
+   "id": "c101",
+   "title": "Finding your feet again",
+   "activities": 8,
+   "exercises": 116,
+   "words": 12,
+   "videos": 2,
+   "sources": [
+    "Instituto Cervantes, Plan curricular (C1–C2), Gramática 9.1",
+    "Instituto Cervantes, Plan curricular (C1–C2), Funciones 2.23"
+   ]
+  },
+  {
+   "id": "c102",
+   "title": "Had I known",
+   "activities": 8,
+   "exercises": 108,
+   "words": 12,
+   "videos": 1,
+   "sources": [
+    "Instituto Cervantes, Plan curricular (C1–C2), Gramática 9.2",
+    "Instituto Cervantes, Plan curricular (C1–C2), Gramática 15.3.6"
+   ]
+  },
+  {
+   "id": "c103",
+   "title": "Whoever, whatever, wherever",
+   "activities": 8,
+   "exercises": 109,
+   "words": 12,
+   "videos": 1,
+   "sources": [
+    "Instituto Cervantes, Plan curricular (C1–C2), Gramática 9.2",
+    "Instituto Cervantes, Plan curricular (C1–C2), Gramática 15.3.9"
+   ]
+  },
+  {
+   "id": "c104",
+   "title": "As much as I try",
+   "activities": 8,
+   "exercises": 102,
+   "words": 12,
+   "videos": 1,
+   "sources": [
+    "Instituto Cervantes, Plan curricular (C1–C2), Gramática 9.2",
+    "Instituto Cervantes, Plan curricular (C1–C2), Gramática 15.3.9",
+    "Instituto Cervantes, Plan curricular (C1–C2), Tácticas y estrategias pragmáticas 1.2"
+   ]
+  },
+  {
+   "id": "c105",
+   "title": "Not because… but because",
+   "activities": 8,
+   "exercises": 112,
+   "words": 12,
+   "videos": 1,
+   "sources": [
+    "Instituto Cervantes, Plan curricular (C1–C2), Funciones 1.3",
+    "Instituto Cervantes, Plan curricular (C1–C2), Tácticas y estrategias pragmáticas 1.7",
+    "Instituto Cervantes, Plan curricular (C1–C2), Gramática 9.2.1"
+   ]
+  },
+  {
+   "id": "c106",
+   "title": "On arriving, having said that",
+   "activities": 7,
+   "exercises": 104,
+   "words": 12,
+   "videos": 1,
+   "sources": [
+    "Instituto Cervantes, Plan curricular (C1–C2), Gramática 9.4.1–9.4.3"
+   ]
+  },
+  {
+   "id": "c107",
+   "title": "The gerund trap",
+   "activities": 8,
+   "exercises": 113,
+   "words": 12,
+   "videos": 1,
+   "sources": [
+    "Instituto Cervantes, Plan curricular (C1–C2), Gramática 9.4.1–9.4.2"
+   ]
+  },
+  {
+   "id": "c108",
+   "title": "It got broken on me",
+   "activities": 8,
+   "exercises": 113,
+   "words": 12,
+   "videos": 1,
+   "sources": [
+    "Instituto Cervantes, Plan curricular (C1–C2), Gramática 7.1.3–7.1.5",
+    "Instituto Cervantes, Plan curricular (C1–C2), Gramática 12.2.3"
+   ]
+  },
+  {
+   "id": "c109",
+   "title": "Take it all",
+   "activities": 8,
+   "exercises": 115,
+   "words": 12,
+   "videos": 1,
+   "sources": [
+    "Instituto Cervantes, Plan curricular (C1–C2), Gramática 7.1.4",
+    "Instituto Cervantes, Plan curricular (C1–C2), Gramática 12.2.3"
+   ]
+  },
+  {
+   "id": "c110",
+   "title": "To end up, to keep on",
+   "activities": 8,
+   "exercises": 107,
+   "words": 12,
+   "videos": 1,
+   "sources": [
+    "Instituto Cervantes, Plan curricular (C1–C2), Gramática 12.1",
+    "Instituto Cervantes, Plan curricular (C1–C2), Gramática 9.4.1–9.4.3"
    ]
   }
  ],
@@ -4187,7 +4308,9 @@
     "b208 backstep",
     "b224 taleset",
     "b228 beenmade",
-    "b230 imagout"
+    "b230 imagout",
+    "c101 pastmap",
+    "c102 dehaber"
    ]
   },
   {
@@ -4227,7 +4350,9 @@
    ],
    "usedBy": [
     "b102 wholetime",
-    "b102 vivid"
+    "b102 vivid",
+    "c106 gerclause",
+    "c107 gerlater"
    ]
   },
   {
@@ -4239,7 +4364,8 @@
     "stayed"
    ],
    "usedBy": [
-    "b103 limits"
+    "b103 limits",
+    "c101 pastmap"
    ]
   },
   {
@@ -4274,7 +4400,9 @@
     "turnsense",
     "couldpast"
    ],
-   "usedBy": []
+   "usedBy": [
+    "c101 canexact"
+   ]
   },
   {
    "id": "therewas",
@@ -4295,7 +4423,10 @@
     "viewpoint",
     "wholetime"
    ],
-   "usedBy": []
+   "usedBy": [
+    "c101 pastalmost",
+    "c101 canexact"
+   ]
   },
   {
    "id": "guessnow",
@@ -4360,7 +4491,8 @@
     "b206 hadresult",
     "b207 asif",
     "b208 backstep",
-    "b222 dealoffer"
+    "b222 dealoffer",
+    "c102 dehaber"
    ]
   },
   {
@@ -4379,7 +4511,8 @@
     "b217 askweight",
     "b221 debatefloor",
     "b222 dealoffer",
-    "b225 worklife"
+    "b225 worklife",
+    "c101 pastslant"
    ]
   },
   {
@@ -4423,7 +4556,9 @@
     "b206 ifhad",
     "b207 asif",
     "b210 condition",
-    "b222 dealif"
+    "b222 dealif",
+    "c102 deinf",
+    "c102 porsi"
    ]
   },
   {
@@ -4448,7 +4583,9 @@
    "needs": [
     "ifresult"
    ],
-   "usedBy": []
+   "usedBy": [
+    "c102 exceptif"
+   ]
   },
   {
    "id": "subjform",
@@ -4465,7 +4602,15 @@
     "b107 wishque",
     "b204 impsubjform",
     "b220 maybeque",
-    "b222 dealif"
+    "b222 dealif",
+    "c102 exceptif",
+    "c102 porsi",
+    "c102 comowarn",
+    "c103 whoever",
+    "c103 doublesubj",
+    "c104 pormas",
+    "c104 auncuando",
+    "c105 noporque"
    ]
   },
   {
@@ -4492,7 +4637,13 @@
     "b109 nocreo",
     "b110 impque",
     "b203 hayaform",
-    "b209 evenif"
+    "b209 evenif",
+    "c102 exceptif",
+    "c103 whoever",
+    "c103 doublesubj",
+    "c104 porcaro",
+    "c104 asisubj",
+    "c105 noporque"
    ]
   },
   {
@@ -4512,7 +4663,8 @@
     "b207 threewish",
     "b208 reportcmd",
     "b210 purpose",
-    "b226 hopedoubt"
+    "b226 hopedoubt",
+    "c103 likeornot"
    ]
   },
   {
@@ -4591,7 +4743,8 @@
     "b203 hayadoubt",
     "b220 provenque",
     "b221 debatenot",
-    "b226 hopedoubt"
+    "b226 hopedoubt",
+    "c105 noesque"
    ]
   },
   {
@@ -4642,7 +4795,8 @@
     "impque"
    ],
    "usedBy": [
-    "b223 opimp"
+    "b223 opimp",
+    "c107 infnoun"
    ]
   },
   {
@@ -4727,7 +4881,8 @@
     "turnsense"
    ],
    "usedBy": [
-    "b226 pacewith"
+    "b226 pacewith",
+    "c106 alinf"
    ]
   },
   {
@@ -4759,7 +4914,9 @@
    "usedBy": [
     "b113 nonerel",
     "b113 knownrel",
-    "b227 tunedrec"
+    "b227 tunedrec",
+    "c103 whoever",
+    "c107 gerrel"
    ]
   },
   {
@@ -4857,7 +5014,8 @@
     "b115 relcomma",
     "b211 cuyoagree",
     "b211 relregister",
-    "b227 describework"
+    "b227 describework",
+    "c107 gerrel"
    ]
   },
   {
@@ -4890,7 +5048,8 @@
     "b212 loadj",
     "b212 cleftlo",
     "b219 talkstress",
-    "b227 bestpart"
+    "b227 bestpart",
+    "c103 doublesubj"
    ]
   },
   {
@@ -4977,7 +5136,8 @@
    "usedBy": [
     "b117 byagent",
     "b117 eventresult",
-    "b228 beenmade"
+    "b228 beenmade",
+    "c106 abspart"
    ]
   },
   {
@@ -5073,7 +5233,9 @@
     "stayed",
     "turnponer"
    ],
-   "usedBy": []
+   "usedBy": [
+    "c109 sestay"
+   ]
   },
   {
    "id": "turnllegar",
@@ -5125,7 +5287,10 @@
    ],
    "usedBy": [
     "b221 debategive",
-    "b230 finestance"
+    "b230 finestance",
+    "c104 pormas",
+    "c104 auncuando",
+    "c104 sibien"
    ]
   },
   {
@@ -5138,7 +5303,8 @@
    ],
    "usedBy": [
     "b225 worktrend",
-    "b226 notthat"
+    "b226 notthat",
+    "c104 sibien"
    ]
   },
   {
@@ -5201,7 +5367,9 @@
    "usedBy": [
     "b121 llevarsin",
     "b121 keepdoing",
-    "b123 mypath"
+    "b123 mypath",
+    "c110 pergrad",
+    "c110 percount"
    ]
   },
   {
@@ -5212,7 +5380,9 @@
     "llevardoing",
     "withwithout"
    ],
-   "usedBy": []
+   "usedBy": [
+    "c101 skillpath"
+   ]
   },
   {
    "id": "keepdoing",
@@ -5223,7 +5393,10 @@
     "thennow"
    ],
    "usedBy": [
-    "b121 habitverbs"
+    "b121 habitverbs",
+    "c101 skillpath",
+    "c110 perend",
+    "c110 pergrad"
    ]
   },
   {
@@ -5355,7 +5528,10 @@
     "quarrel"
    ],
    "usedBy": [
-    "b124 verbsmall"
+    "b124 verbsmall",
+    "c109 sewhole",
+    "c109 seleave",
+    "c109 sestart"
    ]
   },
   {
@@ -5379,7 +5555,8 @@
    "usedBy": [
     "b125 thankblame",
     "b125 comofirst",
-    "b228 timechain"
+    "b228 timechain",
+    "c105 noporque"
    ]
   },
   {
@@ -5399,7 +5576,10 @@
     "causenoun",
     "reason"
    ],
-   "usedBy": []
+   "usedBy": [
+    "c102 comowarn",
+    "c106 alinf"
+   ]
   },
   {
    "id": "wayout",
@@ -5556,7 +5736,8 @@
    ],
    "usedBy": [
     "b129 saidthat",
-    "b224 taleend"
+    "b224 taleend",
+    "c101 pastmap"
    ]
   },
   {
@@ -5595,7 +5776,9 @@
    "usedBy": [
     "b130 accidentagree",
     "b130 blameornot",
-    "b132 solvedeal"
+    "b132 solvedeal",
+    "c108 affected",
+    "c108 seme"
    ]
   },
   {
@@ -5606,7 +5789,9 @@
     "accidentse",
     "likegustar"
    ],
-   "usedBy": []
+   "usedBy": [
+    "c108 seme"
+   ]
   },
   {
    "id": "blameornot",
@@ -5656,7 +5841,9 @@
     "idiomwhole",
     "likegustar"
    ],
-   "usedBy": []
+   "usedBy": [
+    "c108 affected"
+   ]
   },
   {
    "id": "idiomthrow",
@@ -7152,15 +7339,542 @@
     "hadhappened"
    ],
    "usedBy": []
+  },
+  {
+   "id": "pastmap",
+   "name": "One story, four pasts",
+   "introduced": "c101",
+   "needs": [
+    "tensejob",
+    "hadhappened",
+    "wholetime"
+   ],
+   "usedBy": [
+    "c101 pastslant",
+    "c101 pastalmost"
+   ]
+  },
+  {
+   "id": "pastslant",
+   "name": "The imperfect that holds back",
+   "introduced": "c101",
+   "needs": [
+    "pastmap",
+    "wouldpolite"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "pastalmost",
+   "name": "Almost, but not quite",
+   "introduced": "c101",
+   "needs": [
+    "pastmap",
+    "limits"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "canexact",
+   "name": "How much, exactly?",
+   "introduced": "c101",
+   "needs": [
+    "limits",
+    "refusefail"
+   ],
+   "usedBy": [
+    "c101 skillpath"
+   ]
+  },
+  {
+   "id": "skillpath",
+   "name": "How a skill comes and goes",
+   "introduced": "c101",
+   "needs": [
+    "canexact",
+    "llevarsin",
+    "keepdoing"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "dehaber",
+   "name": "De haberlo sabido",
+   "introduced": "c102",
+   "needs": [
+    "wouldform",
+    "hadhappened"
+   ],
+   "usedBy": [
+    "c102 deinf",
+    "c102 llegoa"
+   ]
+  },
+  {
+   "id": "deinf",
+   "name": "De seguir así",
+   "introduced": "c102",
+   "needs": [
+    "ifpresent",
+    "dehaber"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "exceptif",
+   "name": "A no ser que, salvo que",
+   "introduced": "c102",
+   "needs": [
+    "subjform",
+    "subjsix",
+    "ifnot"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "porsi",
+   "name": "Por si",
+   "introduced": "c102",
+   "needs": [
+    "ifpresent",
+    "subjform"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "comowarn",
+   "name": "Como llegues tarde…",
+   "introduced": "c102",
+   "needs": [
+    "subjform",
+    "comofirst"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "llegoa",
+   "name": "Si llego a saberlo",
+   "introduced": "c102",
+   "needs": [
+    "dehaber"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "whoever",
+   "name": "Quienquiera que, dondequiera que",
+   "introduced": "c103",
+   "needs": [
+    "subjform",
+    "subjsix",
+    "unknownrel"
+   ],
+   "usedBy": [
+    "c103 anyeasy"
+   ]
+  },
+  {
+   "id": "anyeasy",
+   "name": "Quien sea, lo que sea",
+   "introduced": "c103",
+   "needs": [
+    "whoever"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "doublesubj",
+   "name": "Pase lo que pase",
+   "introduced": "c103",
+   "needs": [
+    "subjform",
+    "subjsix",
+    "loquerel"
+   ],
+   "usedBy": [
+    "c103 seacual",
+    "c103 likeornot"
+   ]
+  },
+  {
+   "id": "seacual",
+   "name": "Sea cual sea el motivo",
+   "introduced": "c103",
+   "needs": [
+    "doublesubj"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "likeornot",
+   "name": "Quieras o no",
+   "introduced": "c103",
+   "needs": [
+    "doublesubj",
+    "wishque"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "pormas",
+   "name": "Por más que, por mucho que",
+   "introduced": "c104",
+   "needs": [
+    "aunquefact",
+    "subjform"
+   ],
+   "usedBy": [
+    "c104 porcaro",
+    "c104 asisubj"
+   ]
+  },
+  {
+   "id": "porcaro",
+   "name": "Por caro que sea",
+   "introduced": "c104",
+   "needs": [
+    "pormas",
+    "subjsix"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "auncuando",
+   "name": "Aun cuando",
+   "introduced": "c104",
+   "needs": [
+    "aunquefact",
+    "subjform"
+   ],
+   "usedBy": [
+    "c104 aungerund"
+   ]
+  },
+  {
+   "id": "sibien",
+   "name": "Si bien",
+   "introduced": "c104",
+   "needs": [
+    "aunquefact",
+    "contrastlink"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "asisubj",
+   "name": "Así me paguen el doble",
+   "introduced": "c104",
+   "needs": [
+    "pormas",
+    "subjsix"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "aungerund",
+   "name": "Aun sabiendo",
+   "introduced": "c104",
+   "needs": [
+    "auncuando"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "noporque",
+   "name": "No porque…, sino porque…",
+   "introduced": "c105",
+   "needs": [
+    "causenoun",
+    "subjform",
+    "subjsix"
+   ],
+   "usedBy": [
+    "c105 scopewhy",
+    "c105 noesque"
+   ]
+  },
+  {
+   "id": "scopewhy",
+   "name": "What does the no deny?",
+   "introduced": "c105",
+   "needs": [
+    "noporque"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "noesque",
+   "name": "No es que…, es que…",
+   "introduced": "c105",
+   "needs": [
+    "noporque",
+    "denyque"
+   ],
+   "usedBy": [
+    "c105 tampocoes",
+    "c105 nini",
+    "c105 onething"
+   ]
+  },
+  {
+   "id": "tampocoes",
+   "name": "Tampoco es que…",
+   "introduced": "c105",
+   "needs": [
+    "noesque"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "nini",
+   "name": "Ni… ni…",
+   "introduced": "c105",
+   "needs": [
+    "noesque"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "onething",
+   "name": "Una cosa es… y otra…",
+   "introduced": "c105",
+   "needs": [
+    "noesque"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "alinf",
+   "name": "Al llegar",
+   "introduced": "c106",
+   "needs": [
+    "whenreal",
+    "comofirst"
+   ],
+   "usedBy": [
+    "c106 abspart",
+    "c106 gerclause"
+   ]
+  },
+  {
+   "id": "abspart",
+   "name": "Terminada la cena",
+   "introduced": "c106",
+   "needs": [
+    "alinf",
+    "serpassive"
+   ],
+   "usedBy": [
+    "c106 shorttone",
+    "c110 percount"
+   ]
+  },
+  {
+   "id": "gerclause",
+   "name": "Estando yo allí",
+   "introduced": "c106",
+   "needs": [
+    "alinf",
+    "pastprog"
+   ],
+   "usedBy": [
+    "c106 shorttone",
+    "c107 gerlater"
+   ]
+  },
+  {
+   "id": "shorttone",
+   "name": "Written or spoken?",
+   "introduced": "c106",
+   "needs": [
+    "abspart",
+    "gerclause"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "gerlater",
+   "name": "What came later",
+   "introduced": "c107",
+   "needs": [
+    "gerclause",
+    "pastprog"
+   ],
+   "usedBy": [
+    "c107 gerfine"
+   ]
+  },
+  {
+   "id": "gerrel",
+   "name": "A box that contains",
+   "introduced": "c107",
+   "needs": [
+    "relque",
+    "unknownrel"
+   ],
+   "usedBy": [
+    "c107 gerfine"
+   ]
+  },
+  {
+   "id": "infnoun",
+   "name": "Smoking, reading, waiting",
+   "introduced": "c107",
+   "needs": [
+    "impinf"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "gerfine",
+   "name": "Where it belongs",
+   "introduced": "c107",
+   "needs": [
+    "gerlater",
+    "gerrel"
+   ],
+   "usedBy": [
+    "c110 perend"
+   ]
+  },
+  {
+   "id": "affected",
+   "name": "Who it happens to",
+   "introduced": "c108",
+   "needs": [
+    "accidentse",
+    "idiomgive"
+   ],
+   "usedBy": [
+    "c108 seme",
+    "c108 ethicdat"
+   ]
+  },
+  {
+   "id": "seme",
+   "name": "Se me: beyond accidents",
+   "introduced": "c108",
+   "needs": [
+    "accidentse",
+    "accidentagree",
+    "affected"
+   ],
+   "usedBy": [
+    "c108 withorwithout"
+   ]
+  },
+  {
+   "id": "ethicdat",
+   "name": "No me come",
+   "introduced": "c108",
+   "needs": [
+    "affected"
+   ],
+   "usedBy": [
+    "c108 withorwithout"
+   ]
+  },
+  {
+   "id": "withorwithout",
+   "name": "With and without it",
+   "introduced": "c108",
+   "needs": [
+    "seme",
+    "ethicdat"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "sewhole",
+   "name": "Comerse: the whole of it",
+   "introduced": "c109",
+   "needs": [
+    "withse"
+   ],
+   "usedBy": [
+    "c109 seleave"
+   ]
+  },
+  {
+   "id": "seleave",
+   "name": "Irse, llevarse: away from here",
+   "introduced": "c109",
+   "needs": [
+    "withse",
+    "sewhole"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "sestart",
+   "name": "Dormirse: crossing the line",
+   "introduced": "c109",
+   "needs": [
+    "withse"
+   ],
+   "usedBy": [
+    "c109 sestay"
+   ]
+  },
+  {
+   "id": "sestay",
+   "name": "Quedar and quedarse",
+   "introduced": "c109",
+   "needs": [
+    "turnquedar",
+    "sestart"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "perend",
+   "name": "How it ended",
+   "introduced": "c110",
+   "needs": [
+    "keepdoing",
+    "gerfine"
+   ],
+   "usedBy": [
+    "c110 perstart"
+   ]
+  },
+  {
+   "id": "pergrad",
+   "name": "Little by little, on and on",
+   "introduced": "c110",
+   "needs": [
+    "keepdoing",
+    "llevardoing"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "perstart",
+   "name": "A sudden start",
+   "introduced": "c110",
+   "needs": [
+    "perend"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "percount",
+   "name": "So far, and that’s that",
+   "introduced": "c110",
+   "needs": [
+    "llevardoing",
+    "abspart"
+   ],
+   "usedBy": []
   }
  ],
  "totals": {
-  "units": 126,
-  "nodes": 932,
-  "exercises": 13171,
-  "onPath": 6777,
-  "words": 1468,
-  "concepts": 455
+  "units": 136,
+  "nodes": 1011,
+  "exercises": 14270,
+  "onPath": 7379,
+  "words": 1588,
+  "concepts": 503
  },
  "catalog": {
   "1": {
@@ -7170,17 +7884,17 @@
   },
   "2": {
    "mechanic": "tiles",
-   "items": 1208,
+   "items": 1301,
    "sample": "f1.bye.tilesEs"
   },
   "3": {
    "mechanic": "typed",
-   "items": 1210,
+   "items": 1303,
    "sample": "f1.diego.typeEn"
   },
   "4": {
    "mechanic": "typed",
-   "items": 1208,
+   "items": 1301,
    "sample": "f1.thanks.typeEs"
   },
   "5": {
@@ -7190,7 +7904,7 @@
   },
   "6": {
    "mechanic": "typed",
-   "items": 1468,
+   "items": 1588,
    "sample": "f1.w-por_favor.one"
   },
   "7": {
@@ -7220,7 +7934,7 @@
   },
   "12": {
    "mechanic": "choice",
-   "items": 75,
+   "items": 76,
    "sample": "f2.w-gato.picWord"
   },
   "13": {
@@ -7230,12 +7944,12 @@
   },
   "14": {
    "mechanic": "choice",
-   "items": 4,
+   "items": 5,
    "sample": "f1.w-gracias.sel"
   },
   "15": {
    "mechanic": "choice",
-   "items": 1469,
+   "items": 1589,
    "sample": "f1.w-hola.mean"
   },
   "16": {
@@ -7250,7 +7964,7 @@
   },
   "18": {
    "mechanic": "choice, match",
-   "items": 32,
+   "items": 40,
    "sample": "f4.w-manzana.def"
   },
   "19": {
@@ -7270,7 +7984,7 @@
   },
   "22": {
    "mechanic": "match",
-   "items": 93,
+   "items": 103,
    "sample": "f1.pairs"
   },
   "23": {
@@ -7300,7 +8014,7 @@
   },
   "28": {
    "mechanic": "match",
-   "items": 53,
+   "items": 59,
    "sample": "f3.grp"
   },
   "29": {
@@ -7315,12 +8029,12 @@
   },
   "31": {
    "mechanic": "typed",
-   "items": 143,
+   "items": 153,
    "sample": "f1.bye.dict"
   },
   "32": {
    "mechanic": "tiles",
-   "items": 1208,
+   "items": 1301,
    "sample": "f1.diego.hearTiles"
   },
   "33": {
@@ -7340,7 +8054,7 @@
   },
   "36": {
    "mechanic": "gaps",
-   "items": 88,
+   "items": 98,
    "sample": "f6.tired.hearPick"
   },
   "37": {
@@ -7375,7 +8089,7 @@
   },
   "43": {
    "mechanic": "choice",
-   "items": 48,
+   "items": 53,
    "sample": "f1.replyHear"
   },
   "44": {
@@ -7385,7 +8099,7 @@
   },
   "45": {
    "mechanic": "choice",
-   "items": 121,
+   "items": 131,
    "sample": "f8.long"
   },
   "46": {
@@ -7410,7 +8124,7 @@
   },
   "50": {
    "mechanic": "speak",
-   "items": 151,
+   "items": 161,
    "sample": "f3.visit.sayEs"
   },
   "51": {
@@ -7460,17 +8174,17 @@
   },
   "60": {
    "mechanic": "gaps",
-   "items": 117,
+   "items": 134,
    "sample": "f4.g4"
   },
   "61": {
    "mechanic": "gaps",
-   "items": 1209,
+   "items": 1302,
    "sample": "f1.ana.gapPick"
   },
   "62": {
    "mechanic": "gaps",
-   "items": 1228,
+   "items": 1321,
    "sample": "f1.dias.gapType"
   },
   "63": {
@@ -7505,7 +8219,7 @@
   },
   "69": {
    "mechanic": "gaps",
-   "items": 105,
+   "items": 114,
    "sample": "a102.para"
   },
   "70": {
@@ -7540,12 +8254,12 @@
   },
   "76": {
    "mechanic": "gaps, choice",
-   "items": 42,
+   "items": 44,
    "sample": "f4.ad1"
   },
   "77": {
    "mechanic": "choice, typed",
-   "items": 15,
+   "items": 16,
    "sample": "f5.acc"
   },
   "78": {
@@ -7570,17 +8284,17 @@
   },
   "82": {
    "mechanic": "typed, choice",
-   "items": 135,
+   "items": 161,
    "sample": "f3.neg"
   },
   "83": {
    "mechanic": "typed, choice",
-   "items": 13,
+   "items": 14,
    "sample": "f1.think"
   },
   "84": {
    "mechanic": "choice, multi",
-   "items": 108,
+   "items": 127,
    "sample": "f2.hw"
   },
   "85": {
@@ -7605,7 +8319,7 @@
   },
   "89": {
    "mechanic": "choice",
-   "items": 4,
+   "items": 5,
    "sample": "f3.end"
   },
   "90": {
@@ -7625,7 +8339,7 @@
   },
   "93": {
    "mechanic": "tiles",
-   "items": 35,
+   "items": 36,
    "sample": "f3.long"
   },
   "94": {
@@ -7640,22 +8354,22 @@
   },
   "96": {
    "mechanic": "choice",
-   "items": 15,
+   "items": 19,
    "sample": "f8.main"
   },
   "97": {
    "mechanic": "choice, multi",
-   "items": 128,
+   "items": 135,
    "sample": "f5.blog"
   },
   "98": {
    "mechanic": "choice, multi",
-   "items": 152,
+   "items": 198,
    "sample": "f5.who"
   },
   "99": {
    "mechanic": "choice",
-   "items": 152,
+   "items": 185,
    "sample": "f8.ctx"
   },
   "100": {
@@ -7665,7 +8379,7 @@
   },
   "101": {
    "mechanic": "choice",
-   "items": 37,
+   "items": 40,
    "sample": "a102.next"
   },
   "102": {
@@ -7680,12 +8394,12 @@
   },
   "104": {
    "mechanic": "choice",
-   "items": 28,
+   "items": 37,
    "sample": "f1.ck2"
   },
   "105": {
    "mechanic": "choice",
-   "items": 23,
+   "items": 24,
    "sample": "f1.reply"
   },
   "106": {
@@ -7700,27 +8414,27 @@
   },
   "108": {
    "mechanic": "choice",
-   "items": 105,
+   "items": 114,
    "sample": "f1.time"
   },
   "109": {
    "mechanic": "dialog",
-   "items": 8,
+   "items": 9,
    "sample": "f1.meet"
   },
   "110": {
    "mechanic": "dialog",
-   "items": 11,
+   "items": 12,
    "sample": "a101.role"
   },
   "111": {
    "mechanic": "dialog",
-   "items": 14,
+   "items": 17,
    "sample": "f6.vr"
   },
   "112": {
    "mechanic": "dialog",
-   "items": 47,
+   "items": 48,
    "sample": "a102.chat"
   },
   "113": {
@@ -7730,7 +8444,7 @@
   },
   "114": {
    "mechanic": "dialog",
-   "items": 40,
+   "items": 44,
    "sample": "f7.form"
   },
   "115": {
@@ -7740,27 +8454,27 @@
   },
   "116": {
    "mechanic": "typed, write",
-   "items": 12,
+   "items": 15,
    "sample": "f3.notn.write"
   },
   "117": {
    "mechanic": "write",
-   "items": 34,
+   "items": 44,
    "sample": "f1.selfIntro"
   },
   "118": {
    "mechanic": "write",
-   "items": 76,
+   "items": 85,
    "sample": "f4.desc"
   },
   "119": {
    "mechanic": "write",
-   "items": 12,
+   "items": 20,
    "sample": "a103.sum"
   },
   "120": {
    "mechanic": "write",
-   "items": 1,
+   "items": 2,
    "sample": "a102.resp"
   },
   "121": {
