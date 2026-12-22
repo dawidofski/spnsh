@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { concepts, getExercise, getNode, getUnit, nodes } from '../content';
 import { AWARDS, newAwards } from '../engine/awards';
+import { planFor } from '../engine/daily';
 import { evaluate, ready, restore, solve, spoken, type Value } from '../engine/evaluate';
 import { isGood } from '../engine/grade';
 import { currentNode } from '../engine/path';
@@ -14,6 +15,7 @@ import type { Exercise, Result } from '../types';
 import { Body, Lines, StimView } from './bodies';
 import { Bar, Icon, Rich, Say } from './kit';
 import { go, useNow } from './router';
+import { startStep } from './today';
 
 let last: Summary | null = null;
 /** Opens a node: resumes it if it is the one in progress, otherwise starts it. */
@@ -100,6 +102,7 @@ export function Done() {
   if (!r) return <div className="page"><h1>All saved</h1><a className="btn" href="#/learn">Go to the trail</a></div>;
   const next = currentNode(s), test = r.mode === 'checkpoint' || r.mode === 'skip', unit = r.unitId ? getUnit(r.unitId) : undefined, name = (c: string) => concepts.get(c)?.name ?? c;
   const later = [...r.weak, ...r.strong].map((c) => s.concepts[c]?.due).filter((d): d is number => !!d && d > now).sort((a, b) => a - b)[0], ask = s.settings.remindEvery > 0 && (s.nodesSinceExport >= s.settings.remindEvery || (r.mode === 'checkpoint' && r.passed && r.first));
+  const plan = planFor(s, now), inPlan = r.passed && (r.nodeId ? r.mode === 'node' || r.mode === 'checkpoint' : r.mode === 'today' || r.mode === 'words'), step = inPlan && plan.next && !(plan.next.id === 'trail' && r.nodeId) ? plan.next : undefined;
   return <main className="page done"><div className={'summit ' + (r.passed ? 'yes' : 'no')} aria-hidden="true"><Icon n={r.passed ? (test ? 'checkpoint' : 'check') : 'review'} size={52} /></div>
     <h1>{!r.passed ? 'Not there yet, and that is useful' : test ? `Passed: ${unit?.title ?? r.title}` : r.nodeId ? `${r.title}: done` : `${r.title}: finished`}</h1>
     {r.passed && r.mode === 'checkpoint' && unit && <><p>You can now:</p><ul className="ticks">{unit.goals.map((g) => <li key={g}><Icon n="check" size={18} /> {g}</li>)}</ul></>}
@@ -109,7 +112,8 @@ export function Done() {
     {r.strong.length > 0 && <section><h2>Practised</h2><ul className="plain">{r.strong.map((c) => <li key={c}>{name(c)} <span className="tag">{mastery(s.concepts[c], now)}</span></li>)}</ul></section>}
     {r.awards.length > 0 && <section className="award"><h2>New badge</h2>{r.awards.map((a) => <p key={a}><Icon n="star" fill /> <b>{AWARDS.find((x) => x.id === a)?.name}</b> {AWARDS.find((x) => x.id === a)?.how}</p>)}</section>}
     {ask && <p className="reminder"><Icon n="save" /> <span>Good moment to save a copy of your progress outside this browser. <a href="#/backup">Export a backup</a></span></p>}
-    <div className="acts col">{!r.passed && r.nodeId && r.mode === 'checkpoint' ? <><button className="btn wide" onClick={() => openNode(r.nodeId!)}>Try the checkpoint again</button>{unit && <a className="btn ghosty" href={'#/guide/' + unit.id}>Read the unit guide</a>}</> : r.nodeId && next ? <button className="btn wide" onClick={() => openNode(next.id)}>Next: {next.title}</button> : null}<a className={'btn' + (r.nodeId && (next || !r.passed) ? ' ghosty' : ' wide')} href={r.nodeId ? '#/learn' : '#/practice'}>{r.nodeId ? 'Back to the trail' : 'Back to practice'}</a></div>
+    {inPlan && plan.total > 0 && <p className="planline"><Icon n={plan.next ? 'checkpoint' : 'check'} size={20} /> {plan.next ? `Today: ${plan.done} of ${plan.total} done.` : 'That was today’s plan. Anything more is a bonus.'}</p>}
+    <div className="acts col">{step && <button className="btn wide" onClick={() => startStep(step.id)}>Next today: {step.title}</button>}{!r.passed && r.nodeId && r.mode === 'checkpoint' ? <><button className="btn wide" onClick={() => openNode(r.nodeId!)}>Try the checkpoint again</button>{unit && <a className="btn ghosty" href={'#/guide/' + unit.id}>Read the unit guide</a>}</> : r.nodeId && next ? <button className={'btn' + (step ? ' ghosty' : ' wide')} onClick={() => openNode(next.id)}>Next: {next.title}</button> : null}<a className={'btn' + (step || (r.nodeId && (next || !r.passed)) ? ' ghosty' : ' wide')} href={r.nodeId ? '#/learn' : '#/practice'}>{r.nodeId ? 'Back to the trail' : 'Back to practice'}</a></div>
     {r.nodeId && !next && r.passed && <p>You have completed everything that is published so far: {nodes.length} activities.</p>}
   </main>;
 }

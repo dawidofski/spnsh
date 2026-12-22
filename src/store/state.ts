@@ -29,6 +29,7 @@ export interface State {
   mistakes: Mistake[]; days: Record<string, Day>; achievements: Record<string, number>;
   bookmarks: string[]; seenMedia: Record<string, { at: number; sec: number }>; drafts: Record<string, string>;
   lastExport: number; nodesSinceExport: number;
+  /** practice steps of the daily plan that are finished on `day` */ today: { day: string; done: string[] };
 }
 export const CURRICULUM = '2026.12.1';
 export const MAX_ATTEMPTS = 400, MAX_MISTAKES = 150;
@@ -39,7 +40,7 @@ export const blank = (now = Date.now()): State => ({
   settings: { rate: 0.95, sound: true, recognition: false, speaking: true, listening: true, textSize: 1, reducedMotion: false, contrast: false, theme: 'auto', spanishUi: false, remindEvery: 10 },
   nodes: {}, skipped: [], session: null, concepts: {}, words: {}, wordMeta: {}, attempts: [],
   totals: { attempts: 0, good: 0, assisted: 0 }, mistakes: [], days: {}, achievements: {}, bookmarks: [], seenMedia: {}, drafts: {},
-  lastExport: 0, nodesSinceExport: 0,
+  lastExport: 0, nodesSinceExport: 0, today: { day: '', done: [] },
 });
 
 type Obj = Record<string, unknown>;
@@ -120,6 +121,7 @@ export function parseState(input: unknown): State {
     bookmarks: strs(o.bookmarks), seenMedia: rec(o.seenMedia, (x) => ({ at: num(x.at, 0), sec: num(x.sec, 0) })),
     drafts: isObj(o.drafts) ? Object.fromEntries(Object.entries(o.drafts).filter(([k, v]) => !BAD.has(k) && typeof v === 'string').map(([k, v]) => [k, (v as string).slice(0, 5000)])) : {},
     lastExport: num(o.lastExport, 0), nodesSinceExport: num(o.nodesSinceExport, 0),
+    today: isObj(o.today) ? { day: str(o.today.day, '', 10), done: strs(o.today.done, 5) } : d.today,
   };
 }
 

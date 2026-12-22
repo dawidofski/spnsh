@@ -9,6 +9,7 @@ import type { PathNode, Unit } from '../types';
 import { Bar, Icon, NODE_NAME, Sheet, when } from './kit';
 import { openNode, resume } from './player';
 import { go, useNow } from './router';
+import { TodayBar } from './today';
 
 const X = [-58, 26, 82, 34, -44, -86, -30, 54], ROW = 112, W = 340, C = W / 2;
 const SHAPE: Record<string, string> = {
@@ -61,7 +62,8 @@ export function Learn({ target }: { target?: string }) {
       <section className="trailend">{planned.length ? <><h2>The trail is still being built</h2><p>You can play {units.length} units today. Another {planned.length} are planned up to C2 and will join the end of this trail. They are not playable yet.</p><details><summary>See what is planned</summary>{SECTIONS.map((x) => { const l = planned.filter((p) => p.section === x.id); return l.length ? <div key={x.id}><h3>{x.level}</h3><ul>{l.map((p) => <li key={p.id}><b>{p.title}</b>: {p.cando}</li>)}</ul></div> : null; })}</details></> : <><h2>{cur ? 'The end of the trail' : 'You have walked the whole trail'}</h2><p>{cur ? `There are ${units.length} units from first words to C2. This is where they lead.` : `All ${units.length} units are done. What keeps a language alive now is using it: read, listen, write and talk. Practice still brings back what is due.`}</p><p className="note">Finishing the course is not a certificate. Only an official exam, such as DELE or SIELE, can give you one.</p><a className="btn" href="#/practice">Go to practice</a></>}</section>
     </div>
     {away && here && <button type="button" className="btn tohere" onClick={() => jump('n-' + here, true)}>Back to your place</button>}
-    {s.session && !s.session.nodeId && <button type="button" className="btn tohere" onClick={resume}>Resume {s.session.title}</button>}
+    {s.session && !s.session.nodeId && !['today', 'words'].includes(s.session.mode) && <button type="button" className="btn tohere" onClick={resume}>Resume {s.session.title}</button>}
+    <TodayBar />
     <Sheet open={!!n} onClose={() => setOpen(null)} title={n?.title ?? ''}>{n && <div className={'detail s-' + getUnit(n.unitId)!.section}>
       <p className="meta"><span className="tag"><Icon n={n.type} size={18} /> {NODE_NAME[n.type]}</span><span className="tag">About {n.minutes} min</span><span className="tag">{STATE[nst]}</span></p><p className="big">{n.goal}</p>
       {videosIn(n).map((v) => <p key={v.id} className="note"><Icon n="video" size={18} /> Includes a video: “{v.topic}”, {mins(v.seconds)}, in {v.lang === 'es' ? 'Spanish' : 'English'}.</p>)}

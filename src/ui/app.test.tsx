@@ -45,6 +45,15 @@ it('plays videos as a step inside the lesson, and lets the learner go on without
   click(button('Continue')); expect(store.state.seenMedia[v.id]).toBeTruthy(); expect($('iframe')).toBeFalsy(); expect(playThrough()).toEqual([]); expect(store.state.nodes[`f1.${v.at}`].done).toBe(1); expect(store.state.totals.attempts).toBeGreaterThan(0);
 });
 it('starts every practice mode', () => { act(() => { store.update((s) => ({ ...s, skipped: ['f1', 'f2', 'f3', 'f4'] })); }); for (const m of MODES.filter((x) => x.id !== 'mistakes')) { nav('practice'); click(all('.mode').find((b) => b.querySelector('b')?.textContent === m.name), m.name); expect(store.state.session?.mode, m.id).toBe(m.id); expect($('.item'), m.id).toBeTruthy(); if (m.seconds) expect($('[role=timer]')).toBeTruthy(); } });
+it('leads through the whole daily plan with one button', () => {
+  const old = { s: 1, due: Date.now() - 3_600_000, last: Date.now() - 86_400_000, n: 2, ok: 2, ind: 0, lap: 0, mods: {} };
+  act(() => openNode(nodes[0].id)); playThrough(); // opens the first unit, so there is something to review
+  act(() => { store.update((s) => ({ ...s, days: {}, concepts: Object.fromEntries(units[0].concepts.slice(0, 3).map((c) => [c, old])), words: Object.fromEntries(units[0].words.slice(0, 6).map((w) => [w.id, old])) })); });
+  nav('learn'); expect($('.today')?.textContent).toContain('0 of 3'); click($('.today .btn')); expect(store.state.session?.mode).toBe('today'); expect(playThrough()).toEqual([]);
+  expect($('.planline')?.textContent).toContain('1 of 3'); click(button('Next today: ' + nodes[1].title)); expect(store.state.session?.nodeId).toBe(nodes[1].id); expect(playThrough()).toEqual([]);
+  click(button('Next today: Word recall')); expect(store.state.session?.mode).toBe('words'); expect(playThrough()).toEqual([]); expect($('.planline')?.textContent).toContain('That was today’s plan');
+  nav('learn'); expect($('.today')?.textContent).toContain('Plan done'); expect(errors).toEqual([]);
+});
 it('has an ending for someone who finished every unit', () => {
   const before = store.state, done = { stars: 3, best: 1, at: Date.now(), plays: 1 };
   act(() => { store.update((s) => ({ ...s, session: null, skipped: units.map((u) => u.id), nodes: Object.fromEntries(nodes.map((n) => [n.id, { ...s.nodes[n.id], ...done }])) as typeof s.nodes })); });

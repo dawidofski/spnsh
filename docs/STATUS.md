@@ -6,7 +6,7 @@ Last updated 2026-12-22. Update this file with every batch of lessons.
 
 ## What exists
 
-- The app: trail, player with videos inside the lessons, practice, stories, word list, profile, settings, backups, offline use, update prompt.
+- The app: daily plan, trail, player with videos inside the lessons, practice, stories, word list, profile, settings, backups, offline use, update prompt.
 - 176 of 176 planned units: Foundation (8), A1 (28), A2 (28), B1 (32), B2 (30), C1 (28) and C2 (22), all complete. Counts are in [COVERAGE.md](COVERAGE.md).
 - All 122 in-lesson exercise types on the list, plus 141 and 152 to 168. The list itself has no numbers 123 to 140 or 142 to 151. Changes to fit Spanish or an app without a server are named in COVERAGE.md.
 

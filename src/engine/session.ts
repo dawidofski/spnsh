@@ -2,6 +2,7 @@
 import { exercisesOf, getExercise, getNode, getUnit, sibling } from '../content';
 import { dayKey, emptyDay, MAX_ATTEMPTS, MAX_MISTAKES, type Session, type State } from '../store/state';
 import type { Exercise, MediaRef, Result } from '../types';
+import { tick } from './daily';
 import { isGood } from './grade';
 import { shuffle } from './rand';
 import { review } from './srs';
@@ -75,7 +76,8 @@ export function finish(s: State, now: number, awards: (s: State, now: number) =>
   const { rows, graded, good, accuracy } = score(ses), test = ses.mode === 'checkpoint' || ses.mode === 'skip';
   // A test with almost everything skipped is not evidence of anything.
   const passed = !test || (graded >= 4 && accuracy >= PASS), first = !!ses.nodeId && !isDone(s, ses.nodeId);
-  let next: State = { ...s, session: null };
+  // Clicking through without answering is not a review.
+  let next: State = { ...s, session: null, today: rows.length >= Math.min(5, ses.queue.length) ? tick(s, ses.mode, now) : s.today };
   const k = dayKey(now), d = s.days[k] ?? emptyDay();
   if (ses.nodeId) {
     const old = s.nodes[ses.nodeId];
