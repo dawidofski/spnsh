@@ -7,12 +7,12 @@ Last updated 2026-12-22. Update this file with every batch of lessons.
 ## What exists
 
 - The app: trail, player with videos inside the lessons, practice, stories, word list, profile, settings, backups, offline use, update prompt.
-- 172 of 176 planned units: all of Foundation (8), A1 (28), A2 (28), B1 (32), B2 (30) and C1 (28), and C2 units 1 to 18. Counts are in [COVERAGE.md](COVERAGE.md).
+- 176 of 176 planned units: Foundation (8), A1 (28), A2 (28), B1 (32), B2 (30), C1 (28) and C2 (22), all complete. Counts are in [COVERAGE.md](COVERAGE.md).
 - All 122 in-lesson exercise types on the list, plus 141 and 152 to 168. The list itself has no numbers 123 to 140 or 142 to 151. Changes to fit Spanish or an app without a server are named in COVERAGE.md.
 
 ## What does not exist
 
-- C2 units 19 to 22: 4 units. The plan names each unit, its language and its source, but no lessons are written. **This is not yet a course to C2.**
+- Proof of level. The course follows the published descriptions of A1 to C2, but nobody has measured learners who finished it. It is not an official certificate.
 - Recorded human audio. The app uses the voice installed on the device.
 - A real conversation partner. Conversations are scripted and accept many replies.
 - Pronunciation scoring. Speaking tasks compare recognised words where the browser supports it, otherwise the learner judges.
@@ -21,7 +21,7 @@ Last updated 2026-12-22. Update this file with every batch of lessons.
 
 - Both textbooks: contents read and linked to planned units by PDF page. Lessons were not copied. The books stop around B2.
 - C1 and C2 are planned from the C1–C2 inventories of the Instituto Cervantes’ [Plan curricular](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/). It decides what to teach. Nothing is copied from it.
-- YouTube: 243 videos are steps inside the lessons, at least one in every written unit. Each was chosen after reading its captions (automatic captions, by an AI, not watched by a person) and plays inside the app. Most come from channels outside the supplied list, because those had nothing short on the exact subject or do not allow embedding. All are named in [SOURCES.md](SOURCES.md).
+- YouTube: 248 videos are steps inside the lessons, at least one in every written unit. Each was chosen after reading its captions (automatic captions, by an AI, not watched by a person) and plays inside the app. Most come from channels outside the supplied list, because those had nothing short on the exact subject or do not allow embedding. All are named in [SOURCES.md](SOURCES.md).
 
 ## Language review
 
@@ -42,7 +42,7 @@ The reviews mostly found correct answers that the app refused. Common word pairs
 | Address with a subfolder, like GitHub Pages | Chromium, by hand | Works |
 | Update with saved progress, and offline start | Chromium, by hand | Works |
 | Live address, 2026-12-22 | Chrome, phone-sized window | Loads, a video plays inside the app, and with the network cut the trail and a lesson still open |
-| Every video still exists and may be embedded, 2026-12-22 | `scripts/research/check_videos.mjs` | 72 of 72 |
+| Every video still exists and may be embedded, 2026-12-22 | `scripts/research/check_videos.mjs` | All playable, see the count above |
 
 ## Not tested
 
@@ -53,4 +53,4 @@ The reviews mostly found correct answers that the app refused. Common word pairs
 
 1. A teacher or native speaker reads the published units.
 2. Try it on the learner's own phone, with sound.
-3. Write A2 units 11 to 28 in batches of five, then B1 and B2, following [AUTHORING.md](AUTHORING.md).
+3. Settle the open language questions with that teacher, then widen accepted answers from what learners report.

@@ -8,8 +8,8 @@ All lessons are original. The sources decided what to teach and in which order. 
 
 - Both books were read as text and their chapters are mapped to units.
 - All six supplied YouTube addresses open. Two of them are the same channel (Dreaming Spanish), so there are five channels.
-- 2253 different videos are listed by title and length.
-- Captions were extracted for **271** videos. **37** more were requested and refused because YouTube limited the requests. The limit was not bypassed.
+- 2258 different videos are listed by title and length.
+- Captions were extracted for **276** videos. **37** more were requested and refused because YouTube limited the requests. The limit was not bypassed.
 - Every video in the app was chosen after reading its captions, and may be played inside other sites. Videos whose owner blocks that are left out. This rules out most of Dreaming Spanish.
 - Where the five supplied channels had no short video on the exact subject, another channel was used. The table at the end names every one.
 
@@ -264,6 +264,11 @@ Captions are automatic and contain errors. Notes are our own.
 - [La Técnica de Feynman](https://www.youtube.com/watch?v=inZe9kW5djI) (2:05). 
 - [La sinalefa: aprender a contar versos de forma sencilla (truco de métrica)](https://www.youtube.com/watch?v=vdfKZcHxyAw) (5:30). 
 - [Estilo directo, estilo indirecto y estilo indirecto libre (explicación, diferencias y ejemplos)](https://www.youtube.com/watch?v=5E5ITdNLmx8) (4:09). 
+- [EL LENGUAJE CLARO: El Derecho de los Justiciables a entender⚖️](https://www.youtube.com/watch?v=weZQbNDUUK0) (4:59). 
+- [TRADUCCIÓN de películas | LATINOAMÉRICA vs. ESPAÑA](https://www.youtube.com/watch?v=aVcBviJrGk8) (11:50). 
+- [Los 5 errores que puedes corregir al editar tus textos](https://www.youtube.com/watch?v=hKoZ6_2u_-c) (9:11). 
+- [How I PASSED The Spanish C2 Exam (tips & regrets)](https://www.youtube.com/watch?v=6b03WjcrV7Q) (7:04). 
+- [La toma de notas para la interpretación consecutiva](https://www.youtube.com/watch?v=R3mZOyPw6yc) (4:00). 
 - [Basic Spanish Conversation: Greetings and Introductions](https://www.youtube.com/watch?v=ZI5fW7kj5es) (3:38). 
 - [Definite and Indefinite Articles in Spanish | The Language Tutor *Lesson 11*](https://www.youtube.com/watch?v=YeTIwDcKwZ4) (5:37). 
 - [How to Use the Verb Ser in Spanish](https://www.youtube.com/watch?v=XxUzg_olyGA) (4:10). 
@@ -589,6 +594,11 @@ Run `python scripts/research/fetch_captions.py` later to retry these, then rebui
 | [La Técnica de Feynman](https://www.youtube.com/watch?v=inZe9kW5djI) | Sprouts Español | 2:05 | c216 |
 | [La sinalefa: aprender a contar versos de forma sencilla (truco de métrica)](https://www.youtube.com/watch?v=vdfKZcHxyAw) | El Edén de los Cínicos | 5:30 | c217 |
 | [Estilo directo, estilo indirecto y estilo indirecto libre (explicación, diferencias y ejemplos)](https://www.youtube.com/watch?v=5E5ITdNLmx8) | El Edén de los Cínicos | 4:09 | c218 |
+| [EL LENGUAJE CLARO: El Derecho de los Justiciables a entender⚖️](https://www.youtube.com/watch?v=weZQbNDUUK0) | Adriana | 4:59 | c219 |
+| [TRADUCCIÓN de películas / LATINOAMÉRICA vs. ESPAÑA](https://www.youtube.com/watch?v=aVcBviJrGk8) | Linguriosa | 11:50 | c220 |
+| [Los 5 errores que puedes corregir al editar tus textos](https://www.youtube.com/watch?v=hKoZ6_2u_-c) | Maïder Tomasena | 9:11 | c221 |
+| [How I PASSED The Spanish C2 Exam (tips & regrets)](https://www.youtube.com/watch?v=6b03WjcrV7Q) | Jerry Registre | 7:04 | c222 |
+| [La toma de notas para la interpretación consecutiva](https://www.youtube.com/watch?v=R3mZOyPw6yc) | Verena Laouari | 4:00 | c222 |
 | [Basic Spanish Conversation: Greetings and Introductions](https://www.youtube.com/watch?v=ZI5fW7kj5es) | FluencyProf | 3:38 | f1 |
 | [Learn how to say the vowels in Spanish - A E I O U](https://www.youtube.com/watch?v=orOW9eRQfpE) | Butterfly Spanish | 6:16 | f2 |
 | [Learn how to say the letters and sounds in Spanish](https://www.youtube.com/watch?v=hsLYD1Jyf3A) | Butterfly Spanish | 11:56 | f2 |

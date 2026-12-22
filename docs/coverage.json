@@ -1,17 +1,17 @@
 {
  "bySkill": {
-  "vocab": 4533,
-  "reading": 2958,
-  "writing": 3781,
-  "grammar": 4367,
-  "listening": 2461,
-  "speaking": 300
+  "vocab": 4634,
+  "reading": 3043,
+  "writing": 3872,
+  "grammar": 4461,
+  "listening": 2511,
+  "speaking": 308
  },
  "byDifficulty": {
-  "1": 2443,
-  "2": 9368,
-  "3": 4483,
-  "4": 2106
+  "1": 2498,
+  "2": 9588,
+  "3": 4583,
+  "4": 2160
  },
  "bySection": {
   "foundation": 794,
@@ -20,7 +20,7 @@
   "b1": 3434,
   "b2": 3395,
   "c1": 3206,
-  "c2": 2023
+  "c2": 2452
  },
  "units": [
   {
@@ -2041,6 +2041,53 @@
    "sources": [
     "Instituto Cervantes, Plan curricular (C1–C2), Tácticas y estrategias pragmáticas 1.5.2",
     "Instituto Cervantes, Plan curricular (C1–C2), Géneros discursivos y productos textuales 3.4"
+   ]
+  },
+  {
+   "id": "c219",
+   "title": "The law and its language",
+   "activities": 9,
+   "exercises": 111,
+   "words": 13,
+   "videos": 1,
+   "sources": [
+    "Instituto Cervantes, Plan curricular (C1–C2), Nociones específicas 17.3",
+    "Instituto Cervantes, Plan curricular (C1–C2), Objetivos generales 1.1"
+   ]
+  },
+  {
+   "id": "c220",
+   "title": "Between two languages",
+   "activities": 9,
+   "exercises": 114,
+   "words": 13,
+   "videos": 1,
+   "sources": [
+    "Instituto Cervantes, Plan curricular (C1–C2), Tácticas y estrategias pragmáticas 1.8",
+    "Instituto Cervantes, Plan curricular (C1–C2), Objetivos generales 1.2"
+   ]
+  },
+  {
+   "id": "c221",
+   "title": "Your own Spanish",
+   "activities": 9,
+   "exercises": 110,
+   "words": 12,
+   "videos": 1,
+   "sources": [
+    "Instituto Cervantes, Plan curricular (C1–C2), Objetivos generales 1.3",
+    "Instituto Cervantes, Plan curricular (C1–C2), Tácticas y estrategias pragmáticas 1.3.3"
+   ]
+  },
+  {
+   "id": "c222",
+   "title": "C2 summit",
+   "activities": 8,
+   "exercises": 94,
+   "words": 8,
+   "videos": 2,
+   "sources": [
+    "Instituto Cervantes, Plan curricular (C1–C2), Objetivos generales 1.1–1.3"
    ]
   }
  ],
@@ -4405,7 +4452,8 @@
    ],
    "usedBy": [
     "b114 nopron",
-    "c202 rareenc"
+    "c202 rareenc",
+    "c219 lawclitic"
    ]
   },
   {
@@ -5363,7 +5411,8 @@
     "b203 hayaorpres",
     "b226 pacewith",
     "c124 clauseread",
-    "c202 rarefut"
+    "c202 rarefut",
+    "c219 lawtense"
    ]
   },
   {
@@ -7013,7 +7062,9 @@
     "relque"
    ],
    "usedBy": [
-    "c207 longbuild"
+    "c207 longbuild",
+    "c219 lawlink",
+    "c222 fullread"
    ]
   },
   {
@@ -7308,7 +7359,10 @@
     "ustedcmd",
     "tucmd"
    ],
-   "usedBy": []
+   "usedBy": [
+    "c220 xaddress",
+    "c221 ownaddress"
+   ]
   },
   {
    "id": "askweight",
@@ -7356,7 +7410,8 @@
    ],
    "usedBy": [
     "b218 vosotrosforms",
-    "b218 localwords"
+    "b218 localwords",
+    "c221 ownaddress"
    ]
   },
   {
@@ -7397,7 +7452,8 @@
     "vosforms"
    ],
    "usedBy": [
-    "c212 agewhere"
+    "c212 agewhere",
+    "c221 ownpick"
    ]
   },
   {
@@ -7912,7 +7968,8 @@
    "usedBy": [
     "b229 gotit",
     "c208 refplay",
-    "c209 metdead"
+    "c209 metdead",
+    "c220 xpun"
    ]
   },
   {
@@ -7937,7 +7994,8 @@
    "usedBy": [
     "b229 idiomfit",
     "c208 refcore",
-    "c209 metdead"
+    "c209 metdead",
+    "c220 xidiom"
    ]
   },
   {
@@ -7950,7 +8008,8 @@
    ],
    "usedBy": [
     "c208 reffit",
-    "c210 ironrisk"
+    "c210 ironrisk",
+    "c220 xfalse"
    ]
   },
   {
@@ -10587,15 +10646,224 @@
     "voicemark"
    ],
    "usedBy": []
+  },
+  {
+   "id": "lawlink",
+   "name": "En virtud de, a tenor de",
+   "introduced": "c219",
+   "needs": [
+    "relregister"
+   ],
+   "usedBy": [
+    "c219 lawsafe",
+    "c219 lawtense",
+    "c219 lawclitic"
+   ]
+  },
+  {
+   "id": "lawsafe",
+   "name": "Sin perjuicio de",
+   "introduced": "c219",
+   "needs": [
+    "lawlink"
+   ],
+   "usedBy": [
+    "c219 lawplain"
+   ]
+  },
+  {
+   "id": "lawtense",
+   "name": "Si no hubiere, quien solicitare",
+   "introduced": "c219",
+   "needs": [
+    "lawlink",
+    "whenfuture"
+   ],
+   "usedBy": [
+    "c219 lawplain",
+    "c222 fullread"
+   ]
+  },
+  {
+   "id": "lawclitic",
+   "name": "Notifíquese, dícese",
+   "introduced": "c219",
+   "needs": [
+    "lawlink",
+    "cmdplace"
+   ],
+   "usedBy": [
+    "c219 lawplain"
+   ]
+  },
+  {
+   "id": "lawplain",
+   "name": "From clause to plain Spanish",
+   "introduced": "c219",
+   "needs": [
+    "lawsafe",
+    "lawtense",
+    "lawclitic"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "xfalse",
+   "name": "False friends, second round",
+   "introduced": "c220",
+   "needs": [
+    "idiomfit"
+   ],
+   "usedBy": [
+    "c220 xidiom"
+   ]
+  },
+  {
+   "id": "xidiom",
+   "name": "Idiom for idiom",
+   "introduced": "c220",
+   "needs": [
+    "idiompic",
+    "xfalse"
+   ],
+   "usedBy": [
+    "c220 xpun"
+   ]
+  },
+  {
+   "id": "xpun",
+   "name": "Puns and titles",
+   "introduced": "c220",
+   "needs": [
+    "twosenses",
+    "xidiom"
+   ],
+   "usedBy": [
+    "c220 xlose"
+   ]
+  },
+  {
+   "id": "xaddress",
+   "name": "Tú, usted and plain “you”",
+   "introduced": "c220",
+   "needs": [
+    "treatkeep"
+   ],
+   "usedBy": [
+    "c220 xlose"
+   ]
+  },
+  {
+   "id": "xlose",
+   "name": "Choosing what to lose",
+   "introduced": "c220",
+   "needs": [
+    "xpun",
+    "xaddress"
+   ],
+   "usedBy": [
+    "c222 fullmediate"
+   ]
+  },
+  {
+   "id": "ownpick",
+   "name": "A variety to live in",
+   "introduced": "c221",
+   "needs": [
+    "localwords"
+   ],
+   "usedBy": [
+    "c221 ownaddress",
+    "c221 ownpast",
+    "c221 ownstages",
+    "c222 fullvoice"
+   ]
+  },
+  {
+   "id": "ownaddress",
+   "name": "One text, one way of addressing",
+   "introduced": "c221",
+   "needs": [
+    "ownpick",
+    "treatkeep",
+    "vosforms"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "ownpast",
+   "name": "One system for the past",
+   "introduced": "c221",
+   "needs": [
+    "ownpick"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "ownstages",
+   "name": "Edit in stages",
+   "introduced": "c221",
+   "needs": [
+    "ownpick"
+   ],
+   "usedBy": [
+    "c221 owncut"
+   ]
+  },
+  {
+   "id": "owncut",
+   "name": "Cutting",
+   "introduced": "c221",
+   "needs": [
+    "ownstages"
+   ],
+   "usedBy": [
+    "c222 fullvoice"
+   ]
+  },
+  {
+   "id": "fullread",
+   "name": "Everything at once",
+   "introduced": "c222",
+   "needs": [
+    "lawtense",
+    "relregister"
+   ],
+   "usedBy": [
+    "c222 fullmediate"
+   ]
+  },
+  {
+   "id": "fullmediate",
+   "name": "The person in the middle",
+   "introduced": "c222",
+   "needs": [
+    "fullread",
+    "xlose"
+   ],
+   "usedBy": [
+    "c222 fullvoice"
+   ]
+  },
+  {
+   "id": "fullvoice",
+   "name": "In your own voice",
+   "introduced": "c222",
+   "needs": [
+    "fullmediate",
+    "ownpick",
+    "owncut"
+   ],
+   "usedBy": []
   }
  ],
  "totals": {
-  "units": 172,
-  "nodes": 1317,
-  "exercises": 18400,
-  "onPath": 9584,
-  "words": 2045,
-  "concepts": 692
+  "units": 176,
+  "nodes": 1352,
+  "exercises": 18829,
+  "onPath": 9811,
+  "words": 2091,
+  "concepts": 710
  },
  "catalog": {
   "1": {
@@ -10605,17 +10873,17 @@
   },
   "2": {
    "mechanic": "tiles",
-   "items": 1659,
+   "items": 1698,
    "sample": "f1.bye.tilesEs"
   },
   "3": {
    "mechanic": "typed",
-   "items": 1661,
+   "items": 1700,
    "sample": "f1.diego.typeEn"
   },
   "4": {
    "mechanic": "typed",
-   "items": 1659,
+   "items": 1698,
    "sample": "f1.thanks.typeEs"
   },
   "5": {
@@ -10625,7 +10893,7 @@
   },
   "6": {
    "mechanic": "typed",
-   "items": 2045,
+   "items": 2091,
    "sample": "f1.w-por_favor.one"
   },
   "7": {
@@ -10670,7 +10938,7 @@
   },
   "15": {
    "mechanic": "choice",
-   "items": 2046,
+   "items": 2092,
    "sample": "f1.w-hola.mean"
   },
   "16": {
@@ -10685,7 +10953,7 @@
   },
   "18": {
    "mechanic": "choice, match",
-   "items": 72,
+   "items": 76,
    "sample": "f4.w-manzana.def"
   },
   "19": {
@@ -10705,7 +10973,7 @@
   },
   "22": {
    "mechanic": "match",
-   "items": 136,
+   "items": 141,
    "sample": "f1.pairs"
   },
   "23": {
@@ -10750,12 +11018,12 @@
   },
   "31": {
    "mechanic": "typed",
-   "items": 191,
+   "items": 192,
    "sample": "f1.bye.dict"
   },
   "32": {
    "mechanic": "tiles",
-   "items": 1659,
+   "items": 1698,
    "sample": "f1.diego.hearTiles"
   },
   "33": {
@@ -10845,7 +11113,7 @@
   },
   "50": {
    "mechanic": "speak",
-   "items": 202,
+   "items": 208,
    "sample": "f3.visit.sayEs"
   },
   "51": {
@@ -10870,7 +11138,7 @@
   },
   "55": {
    "mechanic": "speak",
-   "items": 11,
+   "items": 13,
    "sample": "f7.sayAge"
   },
   "56": {
@@ -10900,12 +11168,12 @@
   },
   "61": {
    "mechanic": "gaps",
-   "items": 1660,
+   "items": 1699,
    "sample": "f1.ana.gapPick"
   },
   "62": {
    "mechanic": "gaps, typed",
-   "items": 1681,
+   "items": 1720,
    "sample": "f1.dias.gapType"
   },
   "63": {
@@ -10940,7 +11208,7 @@
   },
   "69": {
    "mechanic": "gaps",
-   "items": 166,
+   "items": 171,
    "sample": "a102.para"
   },
   "70": {
@@ -10975,7 +11243,7 @@
   },
   "76": {
    "mechanic": "gaps, choice",
-   "items": 44,
+   "items": 47,
    "sample": "f4.ad1"
   },
   "77": {
@@ -11005,7 +11273,7 @@
   },
   "82": {
    "mechanic": "typed, choice, tap",
-   "items": 221,
+   "items": 229,
    "sample": "f3.neg"
   },
   "83": {
@@ -11015,7 +11283,7 @@
   },
   "84": {
    "mechanic": "choice, multi",
-   "items": 177,
+   "items": 185,
    "sample": "f2.hw"
   },
   "85": {
@@ -11085,17 +11353,17 @@
   },
   "98": {
    "mechanic": "choice, multi",
-   "items": 421,
+   "items": 446,
    "sample": "f5.who"
   },
   "99": {
    "mechanic": "choice",
-   "items": 293,
+   "items": 302,
    "sample": "f8.ctx"
   },
   "100": {
    "mechanic": "tap, choice, multi",
-   "items": 25,
+   "items": 26,
    "sample": "f4.tapR"
   },
   "101": {
@@ -11115,7 +11383,7 @@
   },
   "104": {
    "mechanic": "choice",
-   "items": 72,
+   "items": 76,
    "sample": "f1.ck2"
   },
   "105": {
@@ -11135,7 +11403,7 @@
   },
   "108": {
    "mechanic": "choice",
-   "items": 167,
+   "items": 176,
    "sample": "f1.time"
   },
   "109": {
@@ -11165,7 +11433,7 @@
   },
   "114": {
    "mechanic": "dialog",
-   "items": 55,
+   "items": 59,
    "sample": "f7.form"
   },
   "115": {
@@ -11180,17 +11448,17 @@
   },
   "117": {
    "mechanic": "write, choice, typed",
-   "items": 82,
+   "items": 86,
    "sample": "f1.selfIntro"
   },
   "118": {
    "mechanic": "write",
-   "items": 117,
+   "items": 121,
    "sample": "f4.desc"
   },
   "119": {
    "mechanic": "write",
-   "items": 37,
+   "items": 38,
    "sample": "a103.sum"
   },
   "120": {

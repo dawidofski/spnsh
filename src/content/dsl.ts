@@ -10,13 +10,29 @@ type Draft = Exercise extends infer E ? (E extends Exercise ? Omit<E, 'id' | 'un
 type Extra = { stim?: Stim; why?: string; hint?: string; diff?: 1 | 2 | 3 | 4 | 5; tag?: ErrorTag; mod?: Modality; prompt?: string };
 /** "[Volveremos/Regresaremos] en [/el ]verano" → every combination, the first of each group first. An empty choice makes a word optional. */
 export const expand = (s: string): string[] => {
-  const m = /\[([^[\]]*)\]/.exec(s); if (!m) return [s.replace(/\s+/g, ' ').replace(/ ([.,;:?!])/g, '$1').trim()];
-  if (!m[1].includes('/')) throw new Error(`A group needs at least two choices: ${m[0]}`);
-  return m[1].split('/').flatMap((c) => expand(s.slice(0, m.index) + c + s.slice(m.index + m[0].length)));
+  if (!s.includes('[')) return [neat(s)];
+  const parts = s.split(/\[([^[\]]*)\]/); // text, group, text, group, … text
+  if (parts.some((p, i) => i % 2 === 0 && /[[\]]/.test(p))) return nested(s);
+  let out = [parts[0]];
+  for (let i = 1; i < parts.length; i += 2) {
+    if (!parts[i].includes('/')) throw new Error(`A group needs at least two choices: [${parts[i]}]`);
+    const next: string[] = [], tail = parts[i + 1], choices = parts[i].split('/'); for (const head of out) for (const c of choices) next.push(head + c + tail); out = next;
+  }
+  return out.map(neat);
 };
-const alts = (s: string) => {
+const neat = (s: string) => (/\s\s|[^\S ]|\s[.,;:?!]|^\s|\s$/.test(s) ? s.replace(/\s+/g, ' ').replace(/ ([.,;:?!])/g, '$1').trim() : s);
+/** A group inside a group: the inner one is written out first. */
+const nested = (s: string): string[] => {
+  const m = /\[([^[\]]*)\]/.exec(s); if (!m) return [neat(s)];
+  if (!m[1].includes('/')) throw new Error(`A group needs at least two choices: ${m[0]}`);
+  return m[1].split('/').flatMap((c) => nested(s.slice(0, m.index) + c + s.slice(m.index + m[0].length)));
+};
+/** One unit asks for the same answers and words many times while it is built. Emptied after each unit. */
+const seenAlts = new Map<string, string[]>(), seenWords = new Map<string, Set<string>>();
+const alts = (s: string): string[] => {
+  const before = seenAlts.get(s); if (before) return [...before];
   const out = [...new Set(s.split(' / ').flatMap(expand).filter(Boolean))]; if (out.length > 300) throw new Error(`${out.length} accepted answers, use fewer groups: ${s.slice(0, 80)}`);
-  return out;
+  seenAlts.set(s, out); return [...out];
 };
 export const es = (text: string): Stim => ({ text, lang: 'es', audio: text });
 export const en = (text: string): Stim => ({ text, lang: 'en' });
@@ -94,8 +110,8 @@ function sentenceOp(s: Sent, op: string, all: Sent[], uid: string): Draft {
   const E = s.es[0], N = s.en[0], pool = shuffle(all.filter((o) => o.key !== s.key), uid + s.key + op);
   const x = (stim: Stim, mod: Modality, diff: 1 | 2 | 3 | 4 | 5 = 2): Extra => ({ stim, mod, diff, why: s.why });
   const extraTiles = (lang: 'es' | 'en', n: number) => {
-    const have = new Set((lang === 'es' ? s.es : s.en).flatMap(tokens)); const out: string[] = lang === 'es' ? s.wrong.filter((w) => !w.includes(' ')).flatMap(tokens).filter((w) => !have.has(w)) : [];
-    for (const o of pool) for (const w of tokens(lang === 'es' ? o.es[0] : o.en[0])) if (!have.has(w) && !out.includes(w)) out.push(w);
+    const all = lang === 'es' ? s.es : s.en, id = lang + all.join('/'); let have = seenWords.get(id); if (!have) seenWords.set(id, (have = new Set(all.flatMap(tokens)))); const mine = have; const out: string[] = lang === 'es' ? s.wrong.filter((w) => !w.includes(' ')).flatMap(tokens).filter((w) => !mine.has(w)) : [];
+    for (const o of pool) { if (out.length >= n) break; for (const w of tokens(lang === 'es' ? o.es[0] : o.en[0])) if (!mine.has(w) && !out.includes(w)) out.push(w); }
     return out.slice(0, n).join(' ');
   };
   const gapText = (pick: boolean, heardOnly = false) => {
@@ -216,7 +232,7 @@ export function compile(src: UnitSrc): { unit: Unit; readonly exercises: Exercis
   // Extra variants per sentence give reviews and retries fresh material.
   for (const s of sents) for (const op of ['typeEs', 'tilesEs', 'hearTiles', 'typeEn', ...(s.gap && s.wrong.length ? ['gapPick', 'gapType'] : [])]) make(`${s.key}.${op}`);
   for (const w of words) for (const op of ['mean', 'one', ...(w.img ? ['picWord'] : [])]) make(`w:${w.es.replace(/ /g, '_')}.${op}`);
-  return [...out.values()];
+  seenAlts.clear(); seenWords.clear(); return [...out.values()];
   };
   const idOf = (tok: string) => `${u}.` + (tok.startsWith('+') ? `new-${tok.slice(1).split(',').join('-')}` : tok.startsWith('w:') ? `w-${tok.slice(2)}` : tok);
   const teaches = (tok: string) => tok.startsWith('+') || src.items[tok]?.kind === 'teach';

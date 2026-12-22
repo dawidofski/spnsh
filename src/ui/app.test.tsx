@@ -45,6 +45,12 @@ it('plays videos as a step inside the lesson, and lets the learner go on without
   click(button('Continue')); expect(store.state.seenMedia[v.id]).toBeTruthy(); expect($('iframe')).toBeFalsy(); expect(playThrough()).toEqual([]); expect(store.state.nodes[`f1.${v.at}`].done).toBe(1); expect(store.state.totals.attempts).toBeGreaterThan(0);
 });
 it('starts every practice mode', () => { act(() => { store.update((s) => ({ ...s, skipped: ['f1', 'f2', 'f3', 'f4'] })); }); for (const m of MODES.filter((x) => x.id !== 'mistakes')) { nav('practice'); click(all('.mode').find((b) => b.querySelector('b')?.textContent === m.name), m.name); expect(store.state.session?.mode, m.id).toBe(m.id); expect($('.item'), m.id).toBeTruthy(); if (m.seconds) expect($('[role=timer]')).toBeTruthy(); } });
+it('has an ending for someone who finished every unit', () => {
+  const before = store.state, done = { stars: 3, best: 1, at: Date.now(), plays: 1 };
+  act(() => { store.update((s) => ({ ...s, session: null, skipped: units.map((u) => u.id), nodes: Object.fromEntries(nodes.map((n) => [n.id, { ...s.nodes[n.id], ...done }])) as typeof s.nodes })); });
+  nav('learn'); expect($('.trailend')?.textContent).toContain('You have walked the whole trail'); nav('profile'); expect(document.body.textContent).not.toContain('working on A1'); nav('practice'); expect(errors).toEqual([]);
+  act(() => { store.update(() => before); });
+});
 describe('backup screen', () => {
   const pick = async (text: string) => { const f = new File([text], 'x.json'); if (!f.text) f.text = async () => text; const el = $<HTMLInputElement>('input[type=file]')!; Object.defineProperty(el, 'files', { value: [f], configurable: true }); await act(async () => { el.dispatchEvent(new Event('change', { bubbles: true })); await new Promise((r) => setTimeout(r, 20)); }); };
   it('previews, restores and undoes', async () => {
