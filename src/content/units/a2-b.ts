@@ -56,7 +56,7 @@ finish | ¿A qué hora {terminó} el concierto? / ¿A qué hora acabó el concie
     { h: 'Endings', table: [['Person', '-ar', '-er, -ir'], ['yo', '-é', '-í'], ['tú', '-aste', '-iste'], ['él, ella, usted', '-ó', '-ió'], ['nosotros', '-amos', '-imos'], ['ellos, ustedes', '-aron', '-ieron']] },
     { h: 'Same in present and past', p: ['*Trabajamos* and *vivimos* can be now or then. The time word decides: *ayer trabajamos*.', 'But *comemos* (now) and *comimos* (then) differ.'] },
     { h: 'Accents carry meaning', p: ['*Hablo, habló. Llego, llegó. Compro, compró.*'], warn: 'Say the last syllable loudly for yo and él.' },
-    { h: 'Which past?', p: ['In Latin America this past also covers this morning: *hoy desayuné tarde*. In most of Spain people say *hoy he desayunado tarde*. You will meet that form later in A2.'] },
+    { h: 'Which past?', p: ['In much of Latin America this past also covers this morning: *hoy desayuné tarde*. In most of Spain people say *hoy he desayunado tarde*. You will meet that form later in A2.'] },
   ],
   refs: [book('B', '333–345', 'The preterite of regular verbs'), book('N', '71–76', 'Regular preterite')],
   media: [
@@ -94,7 +94,7 @@ sacar fotos | to take photos | phrase | | Saqué fotos del mar. = I took photos 
   sents: `
 where | ¿Adónde {fuiste} el fin de semana? / ¿Dónde fuiste el fin de semana? / ¿A dónde fuiste el fin de semana? / ¿Adónde fue el fin de semana? / ¿Adónde fuiste el fin de semana pasado? / ¿Adónde fueron el fin de semana? / El fin de semana, ¿adónde fuiste? / ¿Dónde fuiste el fin de semana pasado? | Where did you go at the weekend? / Where did you go on the weekend? / Where did you go last weekend? / Where did you go this weekend? / Where did you go over the weekend? | wentwas | vas, fui | 
 went | {Fuimos} a la isla en barco. / Fuimos en barco a la isla. | We went to the island by boat. / We took a boat to the island. / We went by boat to the island. / We went to the island by ship. / We went to the island on a boat. | wentwas | Vamos, Fueron | Fuimos + a: we went.
-was | El viaje {fue} muy largo. / El viaje estuvo muy largo. / Fue un viaje muy largo. | The trip was very long. / The journey was very long. / It was a very long trip. | wentwas | fui, hizo | A judgement on the whole trip: fue. In much of Latin America you also hear estuvo.
+was | El viaje {fue} muy largo. / El viaje estuvo muy largo. / Fue un viaje muy largo. | The trip was very long. / The journey was very long. / It was a very long trip. | wentwas | fui, hizo | A judgement on the whole trip: fue. You also hear estuvo.
 did | ¿Qué {hiciste} ayer? / Ayer, ¿qué hiciste? / ¿Qué hizo ayer? / ¿Qué hicieron ayer? | What did you do yesterday? | didmade | haciste, haces | 
 nothing | No {hice} nada especial. / No hice nada en especial. / No he hecho nada especial. | I didn't do anything special. / I did nothing special. | didmade | hago, hací | 
 weather | {Hizo} mucho calor. / Hacía mucho calor. | The weather was very hot. / It was very hot. | didmade | Fue, Estuvo | Weather with hacer: hace calor, hizo calor.
@@ -127,7 +127,7 @@ fun | La fiesta {fue} muy divertida. / La fiesta estuvo muy divertida. | The par
     { h: 'Three verbs you need every day', table: [['Person', 'ir, ser', 'hacer', 'estar'], ['yo', 'fui', 'hice', 'estuve'], ['tú', 'fuiste', 'hiciste', 'estuviste'], ['él, ella, usted', 'fue', 'hizo', 'estuvo'], ['nosotros', 'fuimos', 'hicimos', 'estuvimos'], ['ellos, ustedes', 'fueron', 'hicieron', 'estuvieron']] },
     { h: 'Fui: went or was?', p: ['*Fui al médico* (I went to the doctor). *Fui médico* (I was a doctor).'], warn: 'None of these forms has an accent.' },
     { h: 'Weather then', p: ['*Hizo sol, hizo frío, llovió, nevó.*'] },
-    { h: 'How was it?', p: ['*¿Cómo fue el viaje?* or, in much of Latin America, *¿Cómo estuvo el viaje?* Also useful: *Me gustó mucho* (I liked it a lot).'] },
+    { h: 'How was it?', p: ['*¿Cómo fue el viaje?* You will also hear *¿Cómo estuvo el viaje?* Also useful: *Me gustó mucho* (I liked it a lot).'] },
   ],
   refs: [book('B', '333–360', 'Irregular preterite: ser, ir, hacer, estar'), book('N', '84–88', 'Irregular preterite stems')],
   media: [

@@ -89,7 +89,7 @@ algún | some / any | adj | | ¿Hay algún banco por aquí? = Is there a bank ar
 ningún | no / not a single | adj | | No hay ningún autobús. = There is no bus. | note: Before a masculine noun. Feminine: ninguna. | ningun | ninguna / ninguno
 cosa | thing | f | | Hay muchas cosas en la caja. = There are many things in the box. | | algun
 mochila | backpack / rucksack | f | | Mi mochila es verde. = My backpack is green. | | algun
-billetera | wallet | f | | Tengo la tarjeta en la billetera. = I have the card in my wallet. | note: Also “cartera”, the usual word in Spain and Mexico. | algun | cartera
+billetera | wallet | f | | Tengo la tarjeta en la billetera. = I have the card in my wallet. | note: Also “cartera”, the usual word in Spain. | algun | cartera
 anillo | ring | m | | Es el anillo de mi abuela. = It is my grandmother’s ring. | | ningun
 dueño | owner | m | | ¿Quién es el dueño del perro? = Who is the owner of the dog? | | unknownwho | dueña
 estante | shelf | m | | Los libros están en el estante. = The books are on the shelf. | | ningun | repisa / estantería
@@ -190,7 +190,7 @@ fault | Llegamos tarde {por} mi culpa. / Por mi culpa llegamos tarde. / Llegamos
     c1: ch(105, 'porcause', 'reading', 'A friend asks: “¿Para qué ahorras dinero?” Which answer fits the question?', 'Para comprar una bicicleta.* / Por la lluvia. / Por mi culpa.', { lang: 'es' }),
     c2: ch(99, 'porcause', 'reading', 'Luis is ill. Marta says: “Hoy trabajo por Luis.” What does she mean?', 'She is doing his work today.* / Luis is her boss. / She is working near his house.', { why: 'Por can mean “in place of”. For a boss or a company, say “trabajo para”.' }),
     c3: gp(60, 'porcause', 'Salgo temprano {por: para, de} el tráfico y necesito el carro {para: por, de} llevar los paquetes.', { prompt: 'First the cause, then the aim.', tag: 'preposition' }),
-    tT: te('A point or a length', ['*Para* points to a deadline: by five, by Friday. *Por* measures how long something lasts.', 'For the length you can also say *durante*, or use nothing: *trabajé tres horas*. In Spain, *durante* is more usual than *por*.'], 'Es para el viernes. = It’s for Friday.\nTrabajé por tres horas. = I worked for three hours.\nHablamos durante una hora. = We talked for an hour.'),
+    tT: te('A point or a length', ['*Para* points to a deadline: by five, by Friday. *Por* measures how long something lasts.', 'For the length you can also say *durante*, or use nothing: *trabajé tres horas*. All three are correct.'], 'Es para el viernes. = It’s for Friday.\nTrabajé por tres horas. = I worked for three hours.\nHablamos durante una hora. = We talked for an hour.'),
     t1: gp(66, 'portime', 'Cociné {por: para, de} tres horas. La cena tiene que estar en la mesa {para: por, de} las ocho.', { prompt: 'How long, and by when?', tag: 'preposition' }),
     t2: ch(78, 'portime', 'grammar', 'The repair shop says that your bike will be ready by Monday. “Va a estar lista ___ el lunes.”', 'para* / por / en', { lang: 'es', tag: 'preposition' }),
     eT: te('Swaps, sending and set phrases', ['You already say *diez pesos por el pan*. Any swap works the same way.', 'The way you send or say something also takes *por*: *por teléfono, por correo, por escrito*.', 'Some phrases must be learned whole.'], '¿Me cambias tu silla por la mía? = Will you swap your chair for mine?\nHablamos por teléfono. = We talked on the phone.\n¡Por fin! = At last!\nPor lo menos no llueve. = At least it isn’t raining.\n¡Por supuesto! = Of course!'),
@@ -214,7 +214,7 @@ fault | Llegamos tarde {por} mi culpa. / Por mi culpa llegamos tarde. / Llegamos
     { h: 'Side by side', table: [['Para looks ahead', 'Por looks back or measures'], ['aim: para ahorrar', 'cause: por la lluvia'], ['deadline: para las cinco', 'length: por tres horas'], ['receiver: para mi madre', 'swap: un libro por otro'], ['destination: el tren para Lima', 'way through: por el parque'], ['employer: trabajo para un banco', 'in place of: trabajo por Luis']] },
     { h: 'Two sentences, two meanings', table: [['Spanish', 'English'], ['Lo compré para Ana.', 'I bought it to give to Ana.'], ['Lo compré por Ana.', 'I bought it because of Ana.']], warn: 'Before a basic verb that is your aim, use “para”: “corro para llegar a las ocho”.' },
     { h: 'Set phrases', table: [['Spanish', 'English'], ['por fin', 'at last'], ['por lo menos', 'at least'], ['por supuesto', 'of course'], ['por ejemplo', 'for example'], ['por si acaso', 'just in case'], ['por casualidad', 'by chance']] },
-    { h: 'How long?', p: ['Latin America often says *por dos horas*, Spain *durante dos horas*. Both understand *dos horas* alone.', 'If it has not finished, use another pattern: *vivo aquí desde hace tres años*.'] },
+    { h: 'How long?', p: ['*Por dos horas*, *durante dos horas* and plain *dos horas* are all correct.', 'If it has not finished, use another pattern: *vivo aquí desde hace tres años*.'] },
   ],
   refs: [book('N', '468–475', 'Uses of para and por')],
   media: [

@@ -33,7 +33,7 @@ friend | Diego no es médico, es mi {amigo}. / Diego no es médico, él es mi am
 contrast | {Yo} soy de Londres y él es de Chile. | I am from London and he is from Chile. / I'm from London and he's from Chile. | subject | Tú, Usted | The pronouns are useful here because you are comparing two people.`,
   items: {
     serT: te('Ser says who and what', ['Use *ser* for identity, origin, jobs and what something is like.', 'Each person has its own form, so you can usually leave out “I” or “you”.'], 'Soy Ana. = I am Ana.\nEres mi amigo. = You are my friend.\nSon de Lima. = They are from Lima.', [['Person', 'ser'], ['yo (I)', 'soy'], ['tú (you)', 'eres'], ['él, ella, usted', 'es'], ['nosotros (we)', 'somos'], ['ellos, ustedes', 'son']]),
-    regT: te('Friendly or polite?', ['Use *tú* with friends, family and people your age. Use *usted* with strangers who are older, officials and customers.', 'For a group, Latin America always uses *ustedes*. In Spain, friends in a group are *vosotros* (sois).', 'After a small word like *para* (for), “me” is *mí*: *para mí*.'], '¿Eres de aquí? = Are you from here? (friendly)\n¿Usted es de aquí? = Are you from here? (polite)'),
+    regT: te('Friendly or polite?', ['Use *tú* with friends, family and people your age. Use *usted* with strangers who are older, officials and customers.', 'For a group, Latin America always uses *ustedes*. In most of Spain, friends in a group are *vosotros* (sois).', 'After a small word like *para* (for), “me” is *mí*: *para mí*.'], '¿Eres de aquí? = Are you from here? (friendly)\n¿Usted es de aquí? = Are you from here? (polite)'),
     conj: mt(22, 'ser', 'soy=I am; eres=you are; es=he or she is; somos=we are; son=they are'),
     c1: ty(71, 'ser', 'grammar', 'Give the form of “ser” for nosotros.', 'somos', { strict: true, tag: 'verb-person' }),
     c2: ty(71, 'ser', 'grammar', 'Give the form of “ser” for Ana y Luis.', 'son', { strict: true, tag: 'verb-person' }),
@@ -56,7 +56,7 @@ contrast | {Yo} soy de Londres y él es de Chile. | I am from London and he is f
     { h: 'What ser does', p: ['*Ser* answers “who or what is it?” Use it for identity, origin, jobs, material, time and character.'], examples: [{ es: 'Ana es médica.', en: 'Ana is a doctor.' }, { es: 'La mesa es de Perú.', en: 'The table is from Peru.' }] },
     { h: 'The forms', table: [['Person', 'ser'], ['yo', 'soy'], ['tú', 'eres'], ['él, ella, usted', 'es'], ['nosotros, nosotras', 'somos'], ['vosotros (Spain)', 'sois'], ['ellos, ellas, ustedes', 'son']] },
     { h: 'When to say yo, tú, él', p: ['Leave them out unless you are comparing people or the verb is ambiguous. *Es de Lima* could be he, she or a polite you.'], warn: 'Mind the accents: tú (you) / tu (your), él (he) / el (the).' },
-    { h: 'Tú, usted, vos, vosotros', p: ['*Usted* takes the he/she form. *Vosotros* is used in Spain. In Argentina, Uruguay and much of Central America, friends use *vos*: ¿De dónde sos?'] },
+    { h: 'Tú, usted, vos, vosotros', p: ['*Usted* takes the he/she form. *Vosotros* is used in most of Spain. In Argentina, Uruguay and much of Central America, friends use *vos*: ¿De dónde sos?'] },
   ],
   refs: [book('B', '45–61', 'Subject pronouns and uses of ser'), book('N', '60–63', 'When ser is used'), book('N', '371–377', 'Subject pronouns and pronouns after prepositions'), { src: 'Butterfly Spanish', loc: '01:07–02:22', url: 'https://www.youtube.com/watch?v=mLpAUqMfFCw&t=67', topic: 'Origin, profession and qualities with “soy” (auto-generated captions)' }],
   media: [

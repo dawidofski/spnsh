@@ -9,7 +9,7 @@ All lessons are original. The sources decided what to teach and in which order. 
 - Both books were read as text and their chapters are mapped to units.
 - All six supplied YouTube addresses open. Two of them are the same channel (Dreaming Spanish), so there are five channels.
 - 2135 different videos are listed by title and length.
-- Captions were extracted for **154** videos. **37** more were requested and refused because YouTube limited the requests. The limit was not bypassed.
+- Captions were extracted for **155** videos. **37** more were requested and refused because YouTube limited the requests. The limit was not bypassed.
 - Every video in the app was chosen after reading its captions, and may be played inside other sites. Videos whose owner blocks that are left out. This rules out most of Dreaming Spanish.
 - Where the five supplied channels had no short video on the exact subject, another channel was used. The table at the end names every one.
 
@@ -32,7 +32,7 @@ C1 and C2 are planned from the C1–C2 inventories of the Instituto Cervantes, *
 | Dreaming Spanish | 542 (newest 300 plus playlists) | 2 | Listening made understandable by pictures and gestures, sorted by level. Shaped the graded input. Embedding is switched off for most of its videos, so none are in the app. |
 | Language Transfer | 391 (newest 300 plus playlists) | 5 | The Complete Spanish course. Shaped the 'work it out' activities: notice, derive, then speak. |
 | SpanishPod101 | 429 (newest 300 plus playlists) | 15 | Short situations with one listening question. Shaped the short listening items. |
-| Español con Juan | 471 (newest 300 plus playlists) | 16 | Grammar told as stories, entirely in Spanish. Used for optional input. |
+| Español con Juan | 471 (newest 300 plus playlists) | 17 | Grammar told as stories, entirely in Spanish. Used for optional input. |
 
 ## Official Language Transfer pages
 
@@ -76,6 +76,7 @@ Captions are automatic and contain errors. Notes are our own.
 - [Hay, había y hubo |SPANISH for BEGINNERS 🇪🇸](https://www.youtube.com/watch?v=zqQIebY_VvU) (11:51). 
 - [Spanish verbs like "gustar"](https://www.youtube.com/watch?v=uGP3q_LjSyQ) (15:05). 
 - [Vocabulario de la casa en español |Spanish vocabulary: the house](https://www.youtube.com/watch?v=edlbqaQRMqo) (11:56). 
+- [Aunque: subjuntivo o indicativo](https://www.youtube.com/watch?v=hL1_gob7WUQ) (11:38). 
 - [Los pasados en español | Spanish past tenses](https://www.youtube.com/watch?v=KBQ3AWsKcFY) (16:27). 
 - [La ropa en español | Clothes in Spanish](https://www.youtube.com/watch?v=uFkP6A8kpMU) (16:13). 
 - [¿Dónde es o Dónde está?](https://www.youtube.com/watch?v=dQMAogyCytE) (12:28). Ser for where an event takes place, estar for where a thing or person is. Uses party, class and dinner as contrasts.

@@ -528,7 +528,7 @@ reserva | booking / reservation | f | | Tengo una reserva. = I have a booking. |
 habitación | (hotel) room | f | | La habitación es bonita. = The room is nice. | | arrive | cuarto
 tarjeta | card | f | | ¿Puedo pagar con tarjeta? = Can I pay by card? | | solve
 efectivo | cash | m | | Pago en efectivo. = I pay in cash. | | solve
-funciona | it works | verb | | El teléfono no funciona. = The phone doesn’t work. | note: From “funcionar”. “Trabajar” is only for people. | solve
+funciona | it works | verb | | El teléfono no funciona. = The phone doesn’t work. | note: From “funcionar”. “Trabajar” is mostly for people. | solve
 otro | another / other | adj |  | Quiero otro café. = I want another coffee. | note: Never “un otro”. | solve | otra
 mapa | map | m | | El mapa está en la mesa. = The map is on the table. | note: Masculine, although it ends in -a. | aday`,
   sents: `

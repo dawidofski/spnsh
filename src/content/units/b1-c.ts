@@ -137,7 +137,7 @@ lights | Apaga la luz antes de {salir}. / Antes de salir, apaga la luz. / [Apagu
     { h: 'One question', table: [['Is it real?', 'Form', 'Example'], ['Habit', 'normal present', 'Cuando llego, ceno.'], ['Past', 'normal past', 'Cuando llegué, cené.'], ['Still to come', 'subjunctive', 'Cuando llegue, cenaré.']], p: ['The same goes for *en cuanto, tan pronto como, hasta que, después de que*.'] },
     { h: 'In questions', p: ['*¿Cuándo?* with an accent asks for a time and takes the normal future: *¿Cuándo llegarás?* This is not the joining word *cuando*.'], warn: '“Cuando llegarás, llámame” is a common slip. Say “cuando llegues”.' },
     { h: 'With or without que', table: [['Same person', 'Two people'], ['Come antes de salir.', 'Come antes de que salgamos.'], ['Descansa después de comer.', 'Descansa después de que se vayan.'], ['No pararé hasta terminar.', 'No pararé hasta que termines.']] },
-    { h: 'What you will also hear', p: ['*Apenas llegue* is common in Latin America for “as soon as I arrive”. In Mexico you will also hear *ahorita que llegue*, and in Argentina *ni bien llegue*.', 'After *después de que*, some speakers use a subjunctive for the past too. The normal past is always safe there: *después de que se fue*.'] },
+    { h: 'What you will also hear', p: ['*Apenas llegue* is common in Latin America for “as soon as I arrive”. In Argentina and some other countries you will also hear *ni bien llegue*.', 'After *después de que*, some speakers use a subjunctive for the past too. The normal past is always safe there: *después de que se fue*.'] },
   ],
   refs: [book('N', '248–258', 'The subjunctive in adverb clauses of time'), book('B', '499–503', 'The subjunctive after certain conjunctions')],
   media: [

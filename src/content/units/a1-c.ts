@@ -40,7 +40,7 @@ stay | Si hace {buen} tiempo, vamos a la playa. / Vamos a la playa si hace buen 
     rT: te('Rain without “it”', ['Verbs like *llueve* stand alone. Do not look for a word for “it”.', 'The nouns are *la lluvia* (rain) and *la nieve* (snow).'], 'Llueve. = It is raining.\nNo llueve mucho. = It does not rain much.\nNieva en enero. = It snows in January.'),
     r0: ty(82, 'rain', 'grammar', 'Make it negative: “Llueve hoy.”', 'No llueve hoy. / Hoy no llueve.', { tag: 'word-order' }),
     m1: mt(22, 'weather', 'hace sol=it is sunny; hace frío=it is cold; está nublado=it is cloudy; hay viento=it is windy; llueve=it is raining', { prompt: 'Match the weather.' }),
-    l1: ch(39, 'rain', 'listening', 'Where does it rain today?', 'in Lima* / in Madrid / in Bogotá', { stim: hear('Hoy en Madrid hace mucho sol. En Bogotá está nublado, y en Lima llueve.') }),
+    l1: ch(39, 'rain', 'listening', 'Where does it rain today?', 'in Bogotá* / in Madrid / in Lima', { stim: hear('Hoy en Madrid hace mucho sol. En Lima está nublado, y en Bogotá llueve.') }),
     l2: ch(45, 'sky', 'listening', 'Listen to the forecast. When is a good day for the beach?', 'Saturday* / Friday / Sunday', { stim: hear('Buenos días. El viernes llueve en la playa y hace frío. El sábado hace sol y no hay viento. El domingo está nublado y hay mucho viento.'), why: '“El sábado hace sol y no hay viento.”' }),
     l3: ch(41, 'weather', 'listening', 'True or false: it is hot today.', 'False* / True', { fixed: true, stim: hear('Hoy hace sol, pero también hace mucho frío. Llevo un abrigo.') }),
     d1: ch(98, 'weather', 'reading', 'Which season is it?', 'winter* / summer / spring', { stim: read('Hace mucho frío. Nieva en la ciudad y los niños llevan abrigo y sombrero. A las cinco ya es de noche.') }),
