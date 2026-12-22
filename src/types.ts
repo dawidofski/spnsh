@@ -1,5 +1,5 @@
 /** Shared content and learner types. Course content and learner state never mix. */
-export type SectionId = 'foundation' | 'a1' | 'a2' | 'b1' | 'b2';
+export type SectionId = 'foundation' | 'a1' | 'a2' | 'b1' | 'b2' | 'c1' | 'c2';
 export type Modality = 'reading' | 'listening' | 'speaking' | 'writing' | 'vocab' | 'grammar';
 export type ErrorTag =
   | 'gender' | 'number' | 'verb-person' | 'tense' | 'preposition' | 'pronoun' | 'word-order'

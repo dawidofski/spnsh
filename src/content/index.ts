@@ -9,7 +9,9 @@ export const SECTIONS: { id: SectionId; name: string; level: string; blurb: stri
   { id: 'a1', name: 'Village', level: 'A1', blurb: 'Everyday life and simple plans', load: () => import('./pack-a1') },
   { id: 'a2', name: 'River road', level: 'A2', blurb: 'Past events, travel and problems', load: () => import('./pack-a2') },
   { id: 'b1', name: 'High pass', level: 'B1', blurb: 'Opinions, advice and stories' },
-  { id: 'b2', name: 'Summit', level: 'B2', blurb: 'Nuance, debate and long texts' },
+  { id: 'b2', name: 'Ridge', level: 'B2', blurb: 'Nuance, debate and long texts' },
+  { id: 'c1', name: 'Glacier', level: 'C1', blurb: 'Precision, style and formal writing' },
+  { id: 'c2', name: 'Summit', level: 'C2', blurb: 'Everything Spanish can do' },
 ];
 export const units: Unit[] = [];
 export const nodes: PathNode[] = [];

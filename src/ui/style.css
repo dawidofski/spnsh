@@ -4,7 +4,7 @@
   --good: #17694a; --good-bg: #dcf1e6; --bad: #a32f28; --bad-bg: #fbe4e1; --part: #7a4d00; --part-bg: #fdeecb; --trail: #0d7678; --trail-ink: #fff; --map: #d3e1ea;
   --head: 'Bricolage Grotesque Variable', system-ui, sans-serif; --body: 'Atkinson Hyperlegible', system-ui, sans-serif; color-scheme: light;
 }
-.s-a1 { --trail: #7a3b69; } .s-a2 { --trail: #23608f; } .s-b1 { --trail: #a04a1e; } .s-b2 { --trail: #46507e; }
+.s-a1 { --trail: #7a3b69; } .s-a2 { --trail: #23608f; } .s-b1 { --trail: #a04a1e; } .s-b2 { --trail: #46507e; } .s-c1 { --trail: #2f6b4a; } .s-c2 { --trail: #7c2f3f; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme='light']) { --ink: #e9eff7; --soft: #a9b8d0; --sky: #131c30; --paper: #1d2942; --line: #3a4a69; --go: #f2a51e; --go-ink: #1a2238; --good: #8fe0b8; --good-bg: #173a32; --bad: #ffb3ab; --bad-bg: #47232a; --part: #ffd98a; --part-bg: #40331a; --map: #223050; color-scheme: dark; } }
 :root[data-theme='dark'] { --ink: #e9eff7; --soft: #a9b8d0; --sky: #131c30; --paper: #1d2942; --line: #3a4a69; --go: #f2a51e; --go-ink: #1a2238; --good: #8fe0b8; --good-bg: #173a32; --bad: #ffb3ab; --bad-bg: #47232a; --part: #ffd98a; --part-bg: #40331a; --map: #223050; color-scheme: dark; }
 :root[data-contrast='more'] { --soft: var(--ink); --line: var(--ink); }

@@ -1,7 +1,8 @@
 /**
- * Course plan from Foundation to B2. Published units are written in units/*.ts.
+ * Course plan from Foundation to C2. Published units are written in units/*.ts.
  * Everything here with no matching pack is a PLAN: it is shown as "being written" and can never be played.
  * Row: id | title | can-do outcome | main language | source pages (B = Bregstein PDF, N = Nissenberg PDF)
+ * C1 and C2 follow the sections of the Plan curricular del Instituto Cervantes, C1–C2 inventories: G grammar, F functions, T pragmatics, GD genres, N specific notions, O objectives
  */
 import type { SectionId } from '../types';
 export interface Planned { id: string; section: SectionId; title: string; cando: string; language: string; refs: string }
@@ -138,4 +139,56 @@ b227 | Art and film | review a work | evaluation, relative clauses | N 403–417
 b228 | History and memory | explain past events | past perfect, passive | N 187–192
 b229 | Humour and idioms | understand jokes and idioms | idioms, double meanings | B 710–726
 b230 | B2 summit | use an authentic segment in talk and writing | review and integrated tasks | review`),
+  ...rows('c1', `
+c101 | Finding your feet again | explain precisely what you can and cannot do in Spanish | review of all past tenses, matices | G 9.1
+c102 | Had I known | use every kind of unreal condition | de haber…, si llego a…, por si, a no ser que | G 9.2
+c103 | Whoever, whatever, wherever | talk about anyone and anything | quienquiera, sea quien sea, pase lo que pase | G 9.2
+c104 | As much as I try | concede a point with style | por más que, aun cuando, si bien, así + subjunctive | G 9.2; T 1.2
+c105 | Not because… but because | correct and refine a reason | no porque + subjunctive, sino que, no es que | F 1.3; T 1.7
+c106 | On arriving, having said that | shorten sentences | al + infinitive, participle clauses, gerund clauses | G 9.4
+c107 | The gerund trap | avoid the mistakes English causes | gerund limits, relative instead of gerund | G 9.4
+c108 | It got broken on me | show who is affected | se me, se le, dative of interest | G 7.1
+c109 | Take it all | feel the difference a small se makes | comer / comerse, ir / irse, dormir / dormirse | G 7.1
+c110 | To end up, to keep on | describe how an action unfolds | llegar a, acabar por, venir + gerund, ir + gerund | G 9.4
+c111 | Order for effect | move words to stress them | fronting, lo que es…, eso sí | T 1.4
+c112 | Holding a text together | write paragraphs that flow | asimismo, por ende, en cambio, dicho lo cual | T 1.2
+c113 | Shades of certainty | show how sure you are | al parecer, sin duda, cabe la posibilidad | F 2.13–2.16
+c114 | Said politely | soften a request or a criticism | quería, si no es molestia, no acabo de | T 2.2; T 3.1
+c115 | Disagreeing well | object without closing the door | hasta cierto punto, no lo veo así, admito que | F 2.10–2.12
+c116 | What the press says | read news with a critical eye | conditional of rumour, se dice que, quotation | T 1.5
+c117 | The official letter | write to an institution | formal openings, ruego, adjunto, formulas | GD 2.3
+c118 | A formal presentation | present to an audience | signposting, handling questions | GD 2.2
+c119 | An academic essay | argue on paper with sources | thesis, evidence, hedging, nominal style | GD 2.4; GD 3.6
+c120 | Words that build words | guess and form new words | prefixes, suffixes, word families | N 1–4
+c121 | Little and large | read feeling in word endings | -ito, -ón, -azo, -ucho | N 2.1
+c122 | Words that go together | choose the natural verb | collocations: tomar, dar, poner, correr | N 7; N 9
+c123 | Almost the same word | choose between near synonyms | quedar / quedarse, pedir / preguntar, matices | N 2
+c124 | Money and rights | handle a contract, bank or complaint | legal and financial vocabulary | N 11.3; N 7.5
+c125 | Science for everyone | explain research clearly | cause, result, comparison of data | GD 3.5
+c126 | From Tijuana to Ushuaia | understand differences between countries | voseo, vocabulary, forms of address | T 1.3
+c127 | Reading between the lines | understand what is not said | irony, hints, implied meaning | T 1.8
+c128 | C1 summit | argue, present and write on an unfamiliar subject | review and integrated tasks | O 1.1–1.3`),
+  ...rows('c2', `
+c201 | The exact word | replace vague words with precise ones | cosa, hacer, decir and their precise alternatives | N 1–9
+c202 | Rare but alive | recognise literary and legal verb forms | hubo dicho, future subjunctive, dijérase | G 9.1; G 9.2
+c203 | Bending time | use a tense for something other than its time | historic present, imperfect of courtesy, future of surprise | T 2.5
+c204 | Se, all of it | explain any se you meet | every value of se compared | G 7.1
+c205 | Agreement in doubt | settle difficult agreement | la mayoría, collective nouns, uno de los que | G 10.4
+c206 | Where the adjective stands | write with a careful adjective | position, relational adjectives, metabasis | G 2.4; G 2.6
+c207 | Sentences with many rooms | read and build long sentences | nested clauses, punctuation | G 9.2; G 9.4
+c208 | Sayings and their use | use proverbs without sounding odd | refranes, half-said proverbs | T 1.8
+c209 | Images in speech | understand and create metaphor | dead and living metaphor | T 1.8
+c210 | Irony and understatement | say one thing and mean another | irony, litotes, exaggeration | T 1.8; T 2.1
+c211 | Up and down the register | say the same thing at four levels | colloquial to solemn | T 3.1
+c212 | Everyday speech at full speed | follow friends talking fast | fillers, ellipsis, colloquial syntax | T 1.2; T 1.4
+c213 | Persuading | build a speech that moves people | rhetorical questions, rhythm, repetition | GD 2.2; GD 3.6
+c214 | Diplomacy | say no, warn and criticise delicately | strategic politeness | O 1.1; T 3.1
+c215 | Chairing a discussion | open, steer and close a debate | turn-taking, summarising, mediating | O 1.2
+c216 | Condense and explain | turn a hard text into a simple one | synthesis, paraphrase, mediation | GD 3.5
+c217 | Reading a poem | talk about sound, rhythm and image | poetic language | GD 3.1–3.4
+c218 | A narrator’s voice | write in a voice that is not yours | free indirect style, point of view | GD 3.4; T 1.5
+c219 | The law and its language | read a legal or official text | legal formulas, enclitics, future subjunctive | N 11.7
+c220 | Between two languages | translate what does not translate | false equivalents, idiom for idiom | T 1.8
+c221 | Your own Spanish | choose and keep a consistent variety and style | variation, editing your own text | O 1.3
+c222 | C2 summit | interpret, mediate and write with full control | review and integrated tasks | O 1.1–1.3`),
 ];
