@@ -5,7 +5,9 @@ import { getExercise, nodes, units, words } from '../content';
 import { MODES } from '../engine/practice';
 import { startPractice } from '../engine/session';
 import { blank } from '../store/state';
-import { exportBackup } from '../store/storage';
+import { exportBackup, importBackup } from '../store/storage';
+import { backupDue } from './backup';
+import { asText } from './disputes';
 import { store } from '../store/store';
 import { $, all, box, button, click, errors, mount, nav, playThrough, submit, type } from './harness';
 import { openNode } from './player';
@@ -27,6 +29,7 @@ it('lets the learner overrule the marking, which clears the mistake and the extr
   act(() => { store.update((s) => startPractice(s, 'x', 'Test', ['f1.ask.typeEs', 'f1.ana.typeEs'], Date.now())); }); nav('play'); type($<HTMLInputElement>('.typed input')!, 'Dime tu nombre'); submit();
   expect(store.state.mistakes).toHaveLength(1); expect(store.state.session?.queue).toHaveLength(3); click(button('Mine was right too'));
   expect(store.state.mistakes).toEqual([]); expect(store.state.session?.queue).toHaveLength(2); expect(store.state.session?.results).toHaveLength(1); expect(store.state.totals).toMatchObject({ attempts: 1, good: 1 }); expect(button('Mine was right too')).toBeFalsy(); submit(); expect(store.state.session?.i).toBe(1);
+  expect(store.state.disputes).toHaveLength(1); expect(store.state.disputes[0].given).not.toBe(''); expect(importBackup(exportBackup(store.state).text).state.disputes).toEqual(store.state.disputes); expect(asText(store.state.disputes)).toContain(store.state.disputes[0].given);
   click(button('I don’t know')); expect(button('Mine was right too')).toBeFalsy();
 });
 it('locks later activities, explains why and offers a skip test', () => {
@@ -66,6 +69,11 @@ describe('backup screen', () => {
     act(() => openNode('f1.learn')); playThrough(); const text = exportBackup(store.state).text; act(() => { store.update(() => ({ ...blank(), onboarded: true, bookmarks: ['f1.talk'] })); }); nav('backup');
     await pick(text); expect($('dialog[open]')?.textContent).toContain('1 in 1 unit'); expect(store.state.nodes).toEqual({}); click(button('Restore progress')); expect(store.state.nodes['f1.learn'].done).toBe(1); click(button('Undo the last')); click(button('Restore progress')); expect(store.state.bookmarks).toEqual(['f1.talk']);
   });
+  it('reminds after a week with new work, and only then', () => {
+    const s = { ...blank(0), onboarded: true, nodesSinceExport: 3 }, D = 86_400_000; expect(backupDue(s, 6 * D)).toBe(false); expect(backupDue(s, 8 * D)).toBe(true); expect(backupDue({ ...s, lastExport: 5 * D }, 8 * D)).toBe(false); expect(backupDue({ ...s, nodesSinceExport: 0 }, 8 * D)).toBe(false); expect(backupDue({ ...s, settings: { ...s.settings, remindEvery: 0 } }, 8 * D)).toBe(false);
+    act(() => { store.update(() => ({ ...s, createdAt: Date.now() - 9 * D })); }); nav('learn'); expect($('.nudge')?.textContent).toContain('only in this browser'); click(button('Later')); expect($('.nudge')).toBeFalsy();
+  });
+  it('lists disputed answers and removes them', () => { act(() => { store.update(() => ({ ...blank(), onboarded: true, disputes: [{ ex: 'gone', given: 'la mesa roja', expected: 'la mesa', at: 1 }] })); }); nav('answers'); expect(document.body.textContent).toContain('la mesa roja'); click(button('Remove')); expect(store.state.disputes).toEqual([]); });
   it('rejects a damaged file and changes nothing', async () => { nav('backup'); const rev = store.state.rev; await pick(exportBackup(store.state).text.replace('"minutes":10', '"minutes":99')); expect($('[role=alert]')?.textContent).toContain('not changed'); expect(store.state.rev).toBe(rev); });
 });
 it('logged no interface errors', () => { expect(errors).toEqual([]); });

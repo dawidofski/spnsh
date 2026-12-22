@@ -4,7 +4,7 @@ A Spanish course for English speakers that runs in the browser, works offline an
 
 **Open it:** <https://dawidofski.github.io/spnsh/>
 
-**The course:** 176 units from first words to C2, all published. It is a course to study with, not a certificate, and no teacher or native speaker has checked the Spanish yet. See [docs/STATUS.md](docs/STATUS.md).
+**The course:** 192 units from first words to C2, all published. It is a course to study with, not a certificate, and no teacher or native speaker has checked the Spanish yet. See [docs/STATUS.md](docs/STATUS.md).
 
 **Practice exams:** one for each level from A1 to C2, with reading, listening, writing and speaking papers in the style of the DELE. The tasks are original, not official exam questions, and a good score is not a promise of a pass. What they are based on is in [docs/STATUS.md](docs/STATUS.md).
 
@@ -32,6 +32,16 @@ Progress belongs to the address, so keep the repository name. If the address cha
 
 Videos are steps inside the lessons, can be skipped, and play inside the app through YouTube's privacy-enhanced player. They need a connection, and YouTube receives a request only after "Play video" is pressed. Everything else works offline.
 
+## Voices
+
+The Spanish sentences are sound files in `public/voz`, made with the open voice model [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0): one woman and one man, with a Latin American accent. Each file was checked by letting a speech recogniser write down what it heard. Sentences without a file, long model texts, and learners who choose Spain and have a Spanish voice on their device use the device voice.
+
+After changing sentences, make the missing files:
+
+1. `npx vitest run --config scripts/voices/vitest.config.ts` writes `voices-list.json`.
+2. Run `scripts/voices/make.py` on that list. `scripts/voices/voices.yml` does it on GitHub's machines from a temporary branch.
+3. `python scripts/voices/collect.py <folder with the results>` puts the files in place and removes those no longer used.
+
 ## Install it on a phone
 
 - **Android, Chrome:** menu with three dots, Add to Home screen, Install.
@@ -42,6 +52,7 @@ Videos are steps inside the lessons, can be skipped, and play inside the app thr
 - Every answer is saved in the browser at once. Copies are also kept in the browser: the last 3 lessons, 7 days and 3 safety copies.
 - If the main save is damaged, the app goes back to the newest good copy and says so.
 - Those copies disappear if the browser data is cleared. **Only an exported file survives that.** Use Profile, Backup and restore.
+- Once a week the trail offers to save a backup, and Profile shows whether the browser has promised to keep the data.
 - Chrome and Edge on a computer can also keep one file up to date automatically.
 - New versions of the app wait until the learner presses "Update now", and never touch saved progress.
 

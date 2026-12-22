@@ -11,6 +11,7 @@ import { Bar, Icon, NODE_NAME, Sheet, when } from './kit';
 import { openNode, resume } from './player';
 import { go, useNow } from './router';
 import { TodayBar } from './today';
+import { BackupNudge } from './backup';
 
 const X = [-58, 26, 82, 34, -44, -86, -30, 54], ROW = 112, W = 340, C = W / 2;
 const SHAPE: Record<string, string> = {
@@ -64,7 +65,7 @@ export function Learn({ target }: { target?: string }) {
     </div>
     {away && here && <button type="button" className="btn tohere" onClick={() => jump('n-' + here, true)}>Back to your place</button>}
     {s.session && !s.session.nodeId && !['today', 'words'].includes(s.session.mode) && <button type="button" className="btn tohere" onClick={resume}>Resume {s.session.title}</button>}
-    <TodayBar />
+    <BackupNudge /><TodayBar />
     <Sheet open={!!n} onClose={() => setOpen(null)} title={n?.title ?? ''}>{n && <div className={'detail s-' + getUnit(n.unitId)!.section}>
       <p className="meta"><span className="tag"><Icon n={n.type} size={18} /> {NODE_NAME[n.type]}</span><span className="tag">About {n.minutes} min</span><span className="tag">{STATE[nst]}</span></p><p className="big">{n.goal}</p>
       {videosIn(n).map((v) => <p key={v.id} className="note"><Icon n="video" size={18} /> Includes a video: “{v.topic}”, {mins(v.seconds)}, in {v.lang === 'es' ? 'Spanish' : 'English'}.</p>)}

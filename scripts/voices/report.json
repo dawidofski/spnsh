@@ -1,0 +1,1359 @@
+{
+ "files": 17518,
+ "missing": 54,
+ "left to the device voice": 54,
+ "unclear": [
+  {
+   "name": "oy557ba5",
+   "voice": "m",
+   "text": "Sí.",
+   "heard": "¡Saiyo!",
+   "err": 1.5,
+   "sec": 0.57
+  },
+  {
+   "name": "ztkfyt58",
+   "voice": "f",
+   "text": "jugo",
+   "heard": "¡Sigo bien!",
+   "err": 1.5,
+   "sec": 0.58
+  },
+  {
+   "name": "vvc0lwoo",
+   "voice": "m",
+   "text": "¿Sí?",
+   "heard": "Sayu",
+   "err": 1.5,
+   "sec": 0.54
+  },
+  {
+   "name": "pf0swfhj",
+   "voice": "m",
+   "text": "¡Ja, ja, ja!",
+   "heard": "y se ha acabado",
+   "err": 1.333,
+   "sec": 0.94
+  },
+  {
+   "name": "eb8ncwmp",
+   "voice": "m",
+   "text": "jerga",
+   "heard": "y se te gana.",
+   "err": 1.0,
+   "sec": 0.66
+  },
+  {
+   "name": "cit6fu16",
+   "voice": "m",
+   "text": "Uf.",
+   "heard": "¡Nufa!",
+   "err": 1.0,
+   "sec": 0.55
+  },
+  {
+   "name": "ekzkrfqh",
+   "voice": "f",
+   "text": "Ay.",
+   "heard": "¡Lai!",
+   "err": 1.0,
+   "sec": 0.54
+  },
+  {
+   "name": "yh55btuw",
+   "voice": "f",
+   "text": "o",
+   "heard": "¡No!",
+   "err": 1.0,
+   "sec": 0.39
+  },
+  {
+   "name": "5ppmfaw9",
+   "voice": "m",
+   "text": "a e i o u",
+   "heard": "¡Ale disoud!",
+   "err": 0.8,
+   "sec": 0.92
+  },
+  {
+   "name": "3ncsp5dc",
+   "voice": "m",
+   "text": "jefe",
+   "heard": "¡Pas efe!",
+   "err": 0.75,
+   "sec": 0.7
+  },
+  {
+   "name": "k76gfthc",
+   "voice": "m",
+   "text": "hace",
+   "heard": "¡Ascen!",
+   "err": 0.75,
+   "sec": 0.62
+  },
+  {
+   "name": "2y0n1ilv",
+   "voice": "m",
+   "text": "pude",
+   "heard": "Polo de...",
+   "err": 0.75,
+   "sec": 0.49
+  },
+  {
+   "name": "j12170cj",
+   "voice": "f",
+   "text": "caja",
+   "heard": "¡Garga!",
+   "err": 0.75,
+   "sec": 0.55
+  },
+  {
+   "name": "7drdhffv",
+   "voice": "f",
+   "text": "olla",
+   "heard": "¡Toy ya!",
+   "err": 0.75,
+   "sec": 0.6
+  },
+  {
+   "name": "nqf1tx2e",
+   "voice": "f",
+   "text": "ojo",
+   "heard": "¡Y NO GO!",
+   "err": 0.667,
+   "sec": 0.68
+  },
+  {
+   "name": "ua9gucxn",
+   "voice": "f",
+   "text": "ese",
+   "heard": "¡Besle!",
+   "err": 0.667,
+   "sec": 0.66
+  },
+  {
+   "name": "506bgmdp",
+   "voice": "m",
+   "text": "voz",
+   "heard": "¡Bos!",
+   "err": 0.667,
+   "sec": 0.53
+  },
+  {
+   "name": "f4e16kn8",
+   "voice": "f",
+   "text": "Hay",
+   "heard": "¡Lai!",
+   "err": 0.667,
+   "sec": 0.45
+  },
+  {
+   "name": "hl60uss3",
+   "voice": "m",
+   "text": "ver",
+   "heard": "¡Bear!",
+   "err": 0.667,
+   "sec": 0.5
+  },
+  {
+   "name": "zvpmyq9x",
+   "voice": "f",
+   "text": "oso",
+   "heard": "Nos...",
+   "err": 0.667,
+   "sec": 0.58
+  },
+  {
+   "name": "ujifwsj1",
+   "voice": "f",
+   "text": "al azar",
+   "heard": "a la serie.",
+   "err": 0.667,
+   "sec": 0.77
+  },
+  {
+   "name": "1immn7u4",
+   "voice": "m",
+   "text": "hay",
+   "heard": "¡Dai!",
+   "err": 0.667,
+   "sec": 0.49
+  },
+  {
+   "name": "ym1jxl55",
+   "voice": "m",
+   "text": "por",
+   "heard": "¡Poric!",
+   "err": 0.667,
+   "sec": 0.42
+  },
+  {
+   "name": "84o39ceq",
+   "voice": "f",
+   "text": "sello",
+   "heard": "¡Sai yo!",
+   "err": 0.6,
+   "sec": 0.62
+  },
+  {
+   "name": "8i8zf1kq",
+   "voice": "m",
+   "text": "¿En qué?",
+   "heard": "¡En cave!",
+   "err": 0.6,
+   "sec": 0.7
+  },
+  {
+   "name": "y1dicbm1",
+   "voice": "f",
+   "text": "porfa",
+   "heard": "por de fe",
+   "err": 0.6,
+   "sec": 0.62
+  },
+  {
+   "name": "xm7efguq",
+   "voice": "f",
+   "text": "valla",
+   "heard": "¡Baya!",
+   "err": 0.6,
+   "sec": 0.64
+  },
+  {
+   "name": "ldyl2yzr",
+   "voice": "m",
+   "text": "cisne",
+   "heard": "Seis net.",
+   "err": 0.6,
+   "sec": 0.66
+  },
+  {
+   "name": "9fyacmsf",
+   "voice": "m",
+   "text": "hacerse",
+   "heard": "Hasta el sé.",
+   "err": 0.571,
+   "sec": 0.68
+  },
+  {
+   "name": "exwkephs",
+   "voice": "m",
+   "text": "visillo",
+   "heard": "¡Bise yo!",
+   "err": 0.571,
+   "sec": 0.79
+  },
+  {
+   "name": "ftpgj8jh",
+   "voice": "m",
+   "text": "Mmm… sí, sí…",
+   "heard": "MAMMSCC",
+   "err": 0.571,
+   "sec": 1.34
+  },
+  {
+   "name": "heorv69k",
+   "voice": "m",
+   "text": "si",
+   "heard": "Asi...",
+   "err": 0.5,
+   "sec": 0.49
+  },
+  {
+   "name": "sm0qgj9i",
+   "voice": "m",
+   "text": "té",
+   "heard": "¡Ten!",
+   "err": 0.5,
+   "sec": 0.52
+  },
+  {
+   "name": "lznqufrs",
+   "voice": "f",
+   "text": "ir",
+   "heard": "¡Dir!",
+   "err": 0.5,
+   "sec": 0.55
+  },
+  {
+   "name": "54h3xivh",
+   "voice": "m",
+   "text": "deje",
+   "heard": "¡Déjame!",
+   "err": 0.5,
+   "sec": 0.79
+  },
+  {
+   "name": "3h6mtpew",
+   "voice": "f",
+   "text": "cuervo",
+   "heard": "¡Cuerdo va!",
+   "err": 0.5,
+   "sec": 0.73
+  },
+  {
+   "name": "uidb4m1p",
+   "voice": "f",
+   "text": "hora",
+   "heard": "¡Gorda!",
+   "err": 0.5,
+   "sec": 0.53
+  },
+  {
+   "name": "s4lrqzxl",
+   "voice": "m",
+   "text": "de",
+   "heard": "Deh...",
+   "err": 0.5,
+   "sec": 0.47
+  },
+  {
+   "name": "mc930uy7",
+   "voice": "f",
+   "text": "ti",
+   "heard": "A ti.",
+   "err": 0.5,
+   "sec": 0.43
+  },
+  {
+   "name": "2mq4kh0j",
+   "voice": "f",
+   "text": "¿Ah, sí?",
+   "heard": "¡Aci!",
+   "err": 0.5,
+   "sec": 0.66
+  },
+  {
+   "name": "5dqlmoe0",
+   "voice": "m",
+   "text": "lluvia",
+   "heard": "¡Jubia!",
+   "err": 0.5,
+   "sec": 0.66
+  },
+  {
+   "name": "glkr6ogj",
+   "voice": "m",
+   "text": "vaya",
+   "heard": "Baja",
+   "err": 0.5,
+   "sec": 0.64
+  },
+  {
+   "name": "m4p4mai8",
+   "voice": "f",
+   "text": "hizo",
+   "heard": "¡Liso!",
+   "err": 0.5,
+   "sec": 0.6
+  },
+  {
+   "name": "lcpeb0w2",
+   "voice": "f",
+   "text": "vine",
+   "heard": "Bené!",
+   "err": 0.5,
+   "sec": 0.66
+  },
+  {
+   "name": "drshqte7",
+   "voice": "f",
+   "text": "exigir",
+   "heard": "¡Exí hero!",
+   "err": 0.5,
+   "sec": 0.79
+  },
+  {
+   "name": "ul3rg2fm",
+   "voice": "m",
+   "text": "obra",
+   "heard": "¡Sobre!",
+   "err": 0.5,
+   "sec": 0.62
+  },
+  {
+   "name": "ziye3lpn",
+   "voice": "f",
+   "text": "hubo",
+   "heard": "¡Nuvo!",
+   "err": 0.5,
+   "sec": 0.64
+  },
+  {
+   "name": "ofh1koff",
+   "voice": "f",
+   "text": "flor",
+   "heard": "¡Florre!",
+   "err": 0.5,
+   "sec": 0.53
+  },
+  {
+   "name": "i6l73l5j",
+   "voice": "m",
+   "text": "eres",
+   "heard": "Me des.",
+   "err": 0.5,
+   "sec": 0.6
+  },
+  {
+   "name": "uf1diia9",
+   "voice": "m",
+   "text": "humo",
+   "heard": "¡Tú, no!",
+   "err": 0.5,
+   "sec": 0.6
+  },
+  {
+   "name": "u5tryzo8",
+   "voice": "f",
+   "text": "mi",
+   "heard": "Mía.",
+   "err": 0.5,
+   "sec": 0.49
+  },
+  {
+   "name": "7mjbvdx1",
+   "voice": "f",
+   "text": "huésped",
+   "heard": "WESPEED",
+   "err": 0.429,
+   "sec": 0.75
+  },
+  {
+   "name": "db3eqtyp",
+   "voice": "f",
+   "text": "invitar",
+   "heard": "¡Timbitar!",
+   "err": 0.429,
+   "sec": 0.79
+  },
+  {
+   "name": "pvgowxd7",
+   "voice": "f",
+   "text": "tobillo",
+   "heard": "¡Tavilla!",
+   "err": 0.429,
+   "sec": 0.72
+  },
+  {
+   "name": "gjvkjp33",
+   "voice": "m",
+   "text": "leche",
+   "heard": "¡Lets che!",
+   "err": 0.4,
+   "sec": 0.68
+  },
+  {
+   "name": "raz4p4jb",
+   "voice": "f",
+   "text": "justo",
+   "heard": "¡Hu stop!",
+   "err": 0.4,
+   "sec": 0.7
+  },
+  {
+   "name": "tlvwa5jo",
+   "voice": "m",
+   "text": "plaza",
+   "heard": "¡Blasa!",
+   "err": 0.4,
+   "sec": 0.79
+  },
+  {
+   "name": "jrq3i3u6",
+   "voice": "f",
+   "text": "Lloré.",
+   "heard": "yo re",
+   "err": 0.4,
+   "sec": 0.66
+  },
+  {
+   "name": "oywo4ygr",
+   "voice": "m",
+   "text": "robar",
+   "heard": "¡Trobad!",
+   "err": 0.4,
+   "sec": 0.7
+  },
+  {
+   "name": "l63t1i5z",
+   "voice": "m",
+   "text": "pollo",
+   "heard": "¡Poyo!",
+   "err": 0.4,
+   "sec": 0.64
+  },
+  {
+   "name": "z1dozat6",
+   "voice": "f",
+   "text": "gallo",
+   "heard": "¡Gay yo!",
+   "err": 0.4,
+   "sec": 0.64
+  },
+  {
+   "name": "q76bg9hc",
+   "voice": "f",
+   "text": "regar",
+   "heard": "¡Rigad!",
+   "err": 0.4,
+   "sec": 0.7
+  },
+  {
+   "name": "3tt360ns",
+   "voice": "f",
+   "text": "viene",
+   "heard": "Bien, eh.",
+   "err": 0.4,
+   "sec": 0.6
+  },
+  {
+   "name": "kawn6s8s",
+   "voice": "m",
+   "text": "llave",
+   "heard": "¡Jave!",
+   "err": 0.4,
+   "sec": 0.58
+  },
+  {
+   "name": "o90uo87k",
+   "voice": "f",
+   "text": "cuota",
+   "heard": "¡Gotá!",
+   "err": 0.4,
+   "sec": 0.58
+  },
+  {
+   "name": "dry631oi",
+   "voice": "f",
+   "text": "piden",
+   "heard": "¡Bien!",
+   "err": 0.4,
+   "sec": 0.59
+  },
+  {
+   "name": "th9fms4t",
+   "voice": "f",
+   "text": "a, e, i, o, u",
+   "heard": "¡Adiós!",
+   "err": 0.4,
+   "sec": 1.05
+  },
+  {
+   "name": "tdcddsma",
+   "voice": "m",
+   "text": "joven",
+   "heard": "¡Sobén!",
+   "err": 0.4,
+   "sec": 0.64
+  },
+  {
+   "name": "aae9r55w",
+   "voice": "m",
+   "text": "queja",
+   "heard": "¡Qué jod...",
+   "err": 0.4,
+   "sec": 0.55
+  },
+  {
+   "name": "h0j0wva4",
+   "voice": "f",
+   "text": "favor",
+   "heard": "¡Sabor!",
+   "err": 0.4,
+   "sec": 0.64
+  },
+  {
+   "name": "2e5b8bib",
+   "voice": "m",
+   "text": "placa",
+   "heard": "Blacka",
+   "err": 0.4,
+   "sec": 0.65
+  },
+  {
+   "name": "223xpnmg",
+   "voice": "f",
+   "text": "quise",
+   "heard": "¡Que sep!",
+   "err": 0.4,
+   "sec": 0.6
+  },
+  {
+   "name": "qtly7wkc",
+   "voice": "f",
+   "text": "jurar",
+   "heard": "¡Judad!",
+   "err": 0.4,
+   "sec": 0.68
+  },
+  {
+   "name": "rn9znfhs",
+   "voice": "f",
+   "text": "vivir",
+   "heard": "¡Bivira!",
+   "err": 0.4,
+   "sec": 0.58
+  },
+  {
+   "name": "g6bx0a9n",
+   "voice": "m",
+   "text": "herir",
+   "heard": "Elir.",
+   "err": 0.4,
+   "sec": 0.64
+  },
+  {
+   "name": "z7wollly",
+   "voice": "f",
+   "text": "calle",
+   "heard": "¡Cállate!",
+   "err": 0.4,
+   "sec": 0.66
+  },
+  {
+   "name": "dx8hshh9",
+   "voice": "m",
+   "text": "rodar",
+   "heard": "Prodare",
+   "err": 0.4,
+   "sec": 0.79
+  },
+  {
+   "name": "b93ytzaq",
+   "voice": "f",
+   "text": "circo",
+   "heard": "¡Citaco!",
+   "err": 0.4,
+   "sec": 0.58
+  },
+  {
+   "name": "2i7ljbfn",
+   "voice": "m",
+   "text": "morbo",
+   "heard": "¡Mortvo!",
+   "err": 0.4,
+   "sec": 0.62
+  },
+  {
+   "name": "9wg6o6ba",
+   "voice": "f",
+   "text": "A diez.",
+   "heard": "Adiós.",
+   "err": 0.4,
+   "sec": 0.73
+  },
+  {
+   "name": "zy6wcy5r",
+   "voice": "m",
+   "text": "la nevera",
+   "heard": "La neve vida.",
+   "err": 0.375,
+   "sec": 0.83
+  },
+  {
+   "name": "wmz92kqv",
+   "voice": "m",
+   "text": "feo",
+   "heard": "¡Fero!",
+   "err": 0.333,
+   "sec": 0.68
+  },
+  {
+   "name": "jsjw8mei",
+   "voice": "f",
+   "text": "tímido",
+   "heard": "¡Tenido!",
+   "err": 0.333,
+   "sec": 0.81
+  },
+  {
+   "name": "waueyp45",
+   "voice": "m",
+   "text": "sirven",
+   "heard": "¡Si te ven!",
+   "err": 0.333,
+   "sec": 0.68
+  },
+  {
+   "name": "srqzi4zr",
+   "voice": "f",
+   "text": "dar",
+   "heard": "Dari.",
+   "err": 0.333,
+   "sec": 0.55
+  },
+  {
+   "name": "tygh1kke",
+   "voice": "f",
+   "text": "muelle",
+   "heard": "Mueye.",
+   "err": 0.333,
+   "sec": 0.83
+  },
+  {
+   "name": "5u8e9781",
+   "voice": "m",
+   "text": "taller",
+   "heard": "¡Taiér!",
+   "err": 0.333,
+   "sec": 0.73
+  },
+  {
+   "name": "afsm5omr",
+   "voice": "f",
+   "text": "toalla",
+   "heard": "¡Dó a ella!",
+   "err": 0.333,
+   "sec": 0.72
+  },
+  {
+   "name": "v6uavk84",
+   "voice": "m",
+   "text": "ley",
+   "heard": "Leí.",
+   "err": 0.333,
+   "sec": 0.49
+  },
+  {
+   "name": "kjdrtgym",
+   "voice": "f",
+   "text": "llovía",
+   "heard": "¡Jovia!",
+   "err": 0.333,
+   "sec": 0.66
+  },
+  {
+   "name": "9u5pv5dp",
+   "voice": "m",
+   "text": "¿Y tú?",
+   "heard": "¡Ey, tú!",
+   "err": 0.333,
+   "sec": 0.75
+  },
+  {
+   "name": "c1n42z0x",
+   "voice": "f",
+   "text": "llueve",
+   "heard": "¡Jueve!",
+   "err": 0.333,
+   "sec": 0.64
+  },
+  {
+   "name": "bjex0qlq",
+   "voice": "m",
+   "text": "desván",
+   "heard": "¡Disban!",
+   "err": 0.333,
+   "sec": 0.75
+  },
+  {
+   "name": "baynje29",
+   "voice": "m",
+   "text": "Llueve.",
+   "heard": "¡Dueve!",
+   "err": 0.333,
+   "sec": 0.7
+  },
+  {
+   "name": "joqtv2j7",
+   "voice": "m",
+   "text": "zarpar",
+   "heard": "Sarpari",
+   "err": 0.333,
+   "sec": 0.68
+  },
+  {
+   "name": "us2x0yub",
+   "voice": "f",
+   "text": "releer",
+   "heard": "Reléid.",
+   "err": 0.333,
+   "sec": 0.81
+  },
+  {
+   "name": "z70v3mya",
+   "voice": "m",
+   "text": "esa",
+   "heard": "es la",
+   "err": 0.333,
+   "sec": 0.55
+  },
+  {
+   "name": "i9ogeypg",
+   "voice": "m",
+   "text": "hablar",
+   "heard": "¡Sablarí!",
+   "err": 0.333,
+   "sec": 0.6
+  },
+  {
+   "name": "5a8mpk8o",
+   "voice": "m",
+   "text": "¿Y no es el cincuenta por ciento?",
+   "heard": "Y no es el 50%",
+   "err": 0.333,
+   "sec": 2.03
+  },
+  {
+   "name": "gt23119n",
+   "voice": "m",
+   "text": "llegué",
+   "heard": "Chegue!",
+   "err": 0.333,
+   "sec": 0.62
+  },
+  {
+   "name": "6a4wx5r3",
+   "voice": "m",
+   "text": "voy",
+   "heard": "Boy!",
+   "err": 0.333,
+   "sec": 0.55
+  },
+  {
+   "name": "we4kkihz",
+   "voice": "m",
+   "text": "veinte",
+   "heard": "Bain, te...",
+   "err": 0.333,
+   "sec": 0.77
+  },
+  {
+   "name": "106ciecj",
+   "voice": "f",
+   "text": "¿Aló?",
+   "heard": "¡Alos!",
+   "err": 0.333,
+   "sec": 0.61
+  },
+  {
+   "name": "hxzx5st0",
+   "voice": "f",
+   "text": "hoy",
+   "heard": "No y...",
+   "err": 0.333,
+   "sec": 0.43
+  },
+  {
+   "name": "qy6sfhdd",
+   "voice": "f",
+   "text": "tos",
+   "heard": "¡DOS!",
+   "err": 0.333,
+   "sec": 0.53
+  },
+  {
+   "name": "1t20e98a",
+   "voice": "f",
+   "text": "zanjar",
+   "heard": "Sancar.",
+   "err": 0.333,
+   "sec": 0.79
+  },
+  {
+   "name": "htydf74a",
+   "voice": "m",
+   "text": "mar",
+   "heard": "¡Mari!",
+   "err": 0.333,
+   "sec": 0.51
+  },
+  {
+   "name": "l31zgeph",
+   "voice": "f",
+   "text": "uno",
+   "heard": "¡Tú no!",
+   "err": 0.333,
+   "sec": 0.6
+  },
+  {
+   "name": "ycyib49s",
+   "voice": "m",
+   "text": "captar",
+   "heard": "¡Captarde!",
+   "err": 0.333,
+   "sec": 0.71
+  },
+  {
+   "name": "14ul2awb",
+   "voice": "f",
+   "text": "anillo",
+   "heard": "Anicio.",
+   "err": 0.333,
+   "sec": 0.7
+  },
+  {
+   "name": "mnx7bdta",
+   "voice": "f",
+   "text": "hervir",
+   "heard": "¡Servira!",
+   "err": 0.333,
+   "sec": 0.77
+  },
+  {
+   "name": "gisx8sep",
+   "voice": "m",
+   "text": "vos",
+   "heard": "¡Bos!",
+   "err": 0.333,
+   "sec": 0.53
+  },
+  {
+   "name": "w576nzlj",
+   "voice": "m",
+   "text": "hijo único",
+   "heard": "¡Srijodúnico!",
+   "err": 0.333,
+   "sec": 1.24
+  },
+  {
+   "name": "mmpcrpml",
+   "voice": "m",
+   "text": "hago, haces, hace",
+   "heard": "Hago ases ase",
+   "err": 0.308,
+   "sec": 1.37
+  },
+  {
+   "name": "dau5v9ko",
+   "voice": "m",
+   "text": "el cisne",
+   "heard": "El sísner.",
+   "err": 0.286,
+   "sec": 1.0
+  },
+  {
+   "name": "t1j887o0",
+   "voice": "f",
+   "text": "impedir",
+   "heard": "sin pedir",
+   "err": 0.286,
+   "sec": 0.81
+  },
+  {
+   "name": "1lwxkfva",
+   "voice": "m",
+   "text": "Mira, que…",
+   "heard": "Mira qué es.",
+   "err": 0.286,
+   "sec": 0.94
+  },
+  {
+   "name": "xxvb79xy",
+   "voice": "m",
+   "text": "ahorros",
+   "heard": "Agurros.",
+   "err": 0.286,
+   "sec": 0.7
+  },
+  {
+   "name": "6jdfctm2",
+   "voice": "m",
+   "text": "ahorrar",
+   "heard": "¡Ahora!",
+   "err": 0.286,
+   "sec": 0.66
+  },
+  {
+   "name": "nmjl7d4m",
+   "voice": "m",
+   "text": "aclarar",
+   "heard": "¡Acladad!",
+   "err": 0.286,
+   "sec": 0.77
+  },
+  {
+   "name": "ljsvmcmc",
+   "voice": "f",
+   "text": "El veinte por ciento va a pie.",
+   "heard": "El 20% va a pie.",
+   "err": 0.273,
+   "sec": 1.88
+  },
+  {
+   "name": "tzmw2u39",
+   "voice": "f",
+   "text": "Seis años viví ahí.",
+   "heard": "6 AÑOS BIBIARI",
+   "err": 0.273,
+   "sec": 1.49
+  },
+  {
+   "name": "divzr7gf",
+   "voice": "f",
+   "text": "daño",
+   "heard": "¡Danió!",
+   "err": 0.25,
+   "sec": 0.7
+  },
+  {
+   "name": "ua95noos",
+   "voice": "f",
+   "text": "hola",
+   "heard": "¡Gola!",
+   "err": 0.25,
+   "sec": 0.68
+  },
+  {
+   "name": "kqar12el",
+   "voice": "m",
+   "text": "cine",
+   "heard": "Sine.",
+   "err": 0.25,
+   "sec": 0.66
+  },
+  {
+   "name": "abqvqyt9",
+   "voice": "f",
+   "text": "taza",
+   "heard": "y traza",
+   "err": 0.25,
+   "sec": 0.77
+  },
+  {
+   "name": "8vytzmbg",
+   "voice": "f",
+   "text": "ceja",
+   "heard": "Seja.",
+   "err": 0.25,
+   "sec": 0.79
+  },
+  {
+   "name": "r3iwxxvi",
+   "voice": "m",
+   "text": "reír",
+   "heard": "Réid.",
+   "err": 0.25,
+   "sec": 0.83
+  },
+  {
+   "name": "48rvuhyv",
+   "voice": "f",
+   "text": "nube",
+   "heard": "No, be'",
+   "err": 0.25,
+   "sec": 0.64
+  },
+  {
+   "name": "7cljb0zj",
+   "voice": "f",
+   "text": "requerir",
+   "heard": "Requerida.",
+   "err": 0.25,
+   "sec": 0.85
+  },
+  {
+   "name": "yrgk0llg",
+   "voice": "m",
+   "text": "cosa",
+   "heard": "¡Cosé!",
+   "err": 0.25,
+   "sec": 0.75
+  },
+  {
+   "name": "c49lap59",
+   "voice": "m",
+   "text": "imprimir",
+   "heard": "¡Símprima ir!",
+   "err": 0.25,
+   "sec": 1.05
+  },
+  {
+   "name": "130sktqe",
+   "voice": "f",
+   "text": "sopa",
+   "heard": "¡Sopac!",
+   "err": 0.25,
+   "sec": 0.66
+  },
+  {
+   "name": "vr2lrlp5",
+   "voice": "m",
+   "text": "vaso",
+   "heard": "Báso",
+   "err": 0.25,
+   "sec": 0.66
+  },
+  {
+   "name": "3fhyylar",
+   "voice": "f",
+   "text": "vida",
+   "heard": "¡BIDA!",
+   "err": 0.25,
+   "sec": 0.62
+  },
+  {
+   "name": "yrf57p1p",
+   "voice": "f",
+   "text": "muro",
+   "heard": "Mudo!",
+   "err": 0.25,
+   "sec": 0.62
+  },
+  {
+   "name": "wwlq7syq",
+   "voice": "m",
+   "text": "la azotea",
+   "heard": "La Sotea.",
+   "err": 0.25,
+   "sec": 0.92
+  },
+  {
+   "name": "izygzuny",
+   "voice": "f",
+   "text": "raro",
+   "heard": "¡Rado!",
+   "err": 0.25,
+   "sec": 0.68
+  },
+  {
+   "name": "fdp34nw5",
+   "voice": "f",
+   "text": "lata",
+   "heard": "LATTA",
+   "err": 0.25,
+   "sec": 0.6
+  },
+  {
+   "name": "csqo2b95",
+   "voice": "m",
+   "text": "soso",
+   "heard": "¡Soslo!",
+   "err": 0.25,
+   "sec": 0.66
+  },
+  {
+   "name": "qg8idkjp",
+   "voice": "m",
+   "text": "gire",
+   "heard": "¡Tire!",
+   "err": 0.25,
+   "sec": 0.62
+  },
+  {
+   "name": "gqjovegz",
+   "voice": "f",
+   "text": "vaca",
+   "heard": "Baca.",
+   "err": 0.25,
+   "sec": 0.62
+  },
+  {
+   "name": "mujbdf4o",
+   "voice": "m",
+   "text": "hilo",
+   "heard": "¡Dilo!",
+   "err": 0.25,
+   "sec": 0.62
+  },
+  {
+   "name": "qemmznh6",
+   "voice": "f",
+   "text": "cena",
+   "heard": "¡Sena!",
+   "err": 0.25,
+   "sec": 0.58
+  },
+  {
+   "name": "9xbjjv9k",
+   "voice": "m",
+   "text": "casa",
+   "heard": "¡GASA!",
+   "err": 0.25,
+   "sec": 0.68
+  },
+  {
+   "name": "l2ywqdzg",
+   "voice": "m",
+   "text": "rojo",
+   "heard": "¡Drójo!",
+   "err": 0.25,
+   "sec": 0.66
+  },
+  {
+   "name": "ei3eqk3h",
+   "voice": "m",
+   "text": "isla",
+   "heard": "Y slá.",
+   "err": 0.25,
+   "sec": 0.66
+  },
+  {
+   "name": "wxb7xrdf",
+   "voice": "f",
+   "text": "foto",
+   "heard": "¡Fato!",
+   "err": 0.25,
+   "sec": 0.58
+  },
+  {
+   "name": "rhk8si7v",
+   "voice": "m",
+   "text": "vela",
+   "heard": "bela",
+   "err": 0.25,
+   "sec": 0.6
+  },
+  {
+   "name": "c1bctn31",
+   "voice": "m",
+   "text": "el envase",
+   "heard": "el embase.",
+   "err": 0.25,
+   "sec": 0.96
+  },
+  {
+   "name": "p5ctw5il",
+   "voice": "m",
+   "text": "país",
+   "heard": "París",
+   "err": 0.25,
+   "sec": 0.64
+  },
+  {
+   "name": "mzu1jkst",
+   "voice": "m",
+   "text": "hijo",
+   "heard": "Dijo...",
+   "err": 0.25,
+   "sec": 0.6
+  },
+  {
+   "name": "zo9zc5q5",
+   "voice": "f",
+   "text": "abra",
+   "heard": "¡Abre!",
+   "err": 0.25,
+   "sec": 0.53
+  },
+  {
+   "name": "yero80iz",
+   "voice": "f",
+   "text": "acta",
+   "heard": "Lacta",
+   "err": 0.25,
+   "sec": 0.64
+  },
+  {
+   "name": "eovxsdas",
+   "voice": "f",
+   "text": "¿Come?",
+   "heard": "Comet.",
+   "err": 0.25,
+   "sec": 0.61
+  },
+  {
+   "name": "nh14b4vw",
+   "voice": "f",
+   "text": "Ni yo.",
+   "heard": "¡Naiyo!",
+   "err": 0.25,
+   "sec": 0.7
+  },
+  {
+   "name": "80qut1d7",
+   "voice": "m",
+   "text": "¿Tú sí?",
+   "heard": "¡Tú se!",
+   "err": 0.25,
+   "sec": 0.7
+  },
+  {
+   "name": "p50l3s37",
+   "voice": "f",
+   "text": "La cifra roza el cincuenta por ciento.",
+   "heard": "La cifra rosa el 50%",
+   "err": 0.25,
+   "sec": 2.5
+  },
+  {
+   "name": "l7fwuv42",
+   "voice": "f",
+   "text": "ramo",
+   "heard": "Ramos.",
+   "err": 0.25,
+   "sec": 0.64
+  },
+  {
+   "name": "d8i61n5o",
+   "voice": "m",
+   "text": "No llueve mucho.",
+   "heard": "No, ¡dueve mucha!",
+   "err": 0.231,
+   "sec": 1.28
+  },
+  {
+   "name": "4cq5uvql",
+   "voice": "m",
+   "text": "¿Te echo una mano?",
+   "heard": "Te he hecho una mano.",
+   "err": 0.231,
+   "sec": 1.28
+  },
+  {
+   "name": "3giok8pj",
+   "voice": "m",
+   "text": "el visillo",
+   "heard": "El Bicillo",
+   "err": 0.222,
+   "sec": 0.94
+  },
+  {
+   "name": "3geincti",
+   "voice": "m",
+   "text": "el huésped",
+   "heard": "El WESped.",
+   "err": 0.222,
+   "sec": 1.0
+  },
+  {
+   "name": "dfpscthd",
+   "voice": "m",
+   "text": "¡Buena idea!",
+   "heard": "Buenas Ideas.",
+   "err": 0.222,
+   "sec": 1.07
+  },
+  {
+   "name": "hn05p5qj",
+   "voice": "f",
+   "text": "la envidia",
+   "heard": "La embidia.",
+   "err": 0.222,
+   "sec": 0.87
+  },
+  {
+   "name": "pyfaxfxt",
+   "voice": "f",
+   "text": "Hizo mucho calor.",
+   "heard": "¡Eso mucho calor!",
+   "err": 0.214,
+   "sec": 1.64
+  },
+  {
+   "name": "w3sri6cn",
+   "voice": "f",
+   "text": "Cuarenta y uno, barra, hache. ¿La hache es de higuera?",
+   "heard": "41 barra ace la aces de Iguera.",
+   "err": 0.214,
+   "sec": 3.03
+  },
+  {
+   "name": "zuleg6js",
+   "voice": "m",
+   "text": "Aun sin voz, cantó.",
+   "heard": "A un simbóscanto.",
+   "err": 0.214,
+   "sec": 1.47
+  },
+  {
+   "name": "p5ybm5va",
+   "voice": "f",
+   "text": "Al lado de la cama.",
+   "heard": "al lado de la quema.",
+   "err": 0.214,
+   "sec": 1.22
+  }
+ ]
+}

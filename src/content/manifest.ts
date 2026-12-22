@@ -1,7 +1,7 @@
 /**
  * Course plan from Foundation to C2. Published units are written in units/*.ts.
  * Everything here with no matching pack is a PLAN: it is shown as "being written" and can never be played.
- * Row: id | title | can-do outcome | main language | source pages (B = Bregstein PDF, N = Nissenberg PDF)
+ * Row: id | title | can-do outcome | main language | source pages (B = Bregstein PDF, N = Nissenberg PDF, DELE = topics found in the DELE preparation books)
  * C1 and C2 follow the sections of the Plan curricular del Instituto Cervantes, C1–C2 inventories: G grammar, F functions, T pragmatics, GD genres, N specific notions, O objectives
  */
 import type { SectionId } from '../types';
@@ -107,6 +107,11 @@ b128 | An interview | understand a long conversation | listening strategies | re
 b129 | Retelling a story | summarise what you heard | tense control, connectors | N 107–115
 b130 | Something went wrong | negotiate a solution | se me perdió, conditional | N 215–219
 b131 | Idioms at work | use common idioms | idioms with dar, tener, echar | B 710–726
+b133 | What are they like? | describe character, family and how people get on | character traits and opposites, family ties, llevarse, parecerse | DELE B1
+b134 | At the health centre | explain a problem and understand advice | symptoms, injuries, treatment, polite requests | DELE B1
+b135 | Finding a flat | ask about a flat and sort out the bank | housing, renting, opening an account | DELE B1
+b136 | Jobs and courses | understand an advert and ask about it | working conditions, enrolling, se busca, se ofrece | DELE B1
+b137 | Look at this photo | describe a picture and a survey | al fondo, parece que, debe de, la mayoría, uno de cada | DELE B1
 b132 | B1 summit | advise, compare, solve and justify | review and integrated tasks | review`),
   ...rows('b2', `
 b201 | It will have been | look back from the future | future perfect | N 195–200
@@ -138,6 +143,10 @@ b226 | Technology and society | discuss change | present perfect, subjunctive | 
 b227 | Art and film | review a work | evaluation, relative clauses | N 403–417
 b228 | History and memory | explain past events | past perfect, passive | N 187–192
 b229 | Humour and idioms | understand jokes and idioms | idioms, double meanings | B 710–726
+b231 | What the figures say | describe a chart and compare a survey with your own view | percentages, comparison, según, seguido de | DELE B2
+b232 | A planet with a fever | explain an environmental problem and its causes | environment, puesto que, dado que, cuanto más | DELE B2
+b233 | Body and mind | discuss health, stress and habits | wellbeing, por muy que, hacer que + subjunctive | DELE B2
+b234 | Weighing proposals | judge several proposals, tell the story of a photo and complain formally | advantages and drawbacks, speculation, formal letter | DELE B2
 b230 | B2 summit | use an authentic segment in talk and writing | review and integrated tasks | review`),
   ...rows('c1', `
 c101 | Finding your feet again | explain precisely what you can and cannot do in Spanish | review of all past tenses, matices | G 9.1
@@ -167,6 +176,10 @@ c124 | Money and rights | handle a contract, bank or complaint | legal and finan
 c125 | Science for everyone | explain research clearly | cause, result, comparison of data | GD 3.5
 c126 | From Tijuana to Ushuaia | understand differences between countries | voseo, vocabulary, forms of address | T 1.3
 c127 | Reading between the lines | understand what is not said | irony, hints, implied meaning | T 1.8
+c129 | Said between the lines | catch idioms in fast conversation | C1 idioms by situation, interrupting and checking | DELE C1
+c130 | Work and its conditions | negotiate conditions and read an employment contract | employment law, warnings, conditions | DELE C1
+c131 | Clinics and campuses | follow specialised talk on health and university life | health, higher education | DELE C1
+c132 | From a chart to a page | turn data and a talk into a formal text, and apply for a post | describing data, application and recommendation letters | DELE C1
 c128 | C1 summit | argue, present and write on an unfamiliar subject | review and integrated tasks | O 1.1–1.3`),
   ...rows('c2', `
 c201 | The exact word | replace vague words with precise ones | cosa, hacer, decir and their precise alternatives | N 1–9
@@ -190,5 +203,8 @@ c218 | A narrator’s voice | write in a voice that is not yours | free indirect
 c219 | The law and its language | read a legal or official text | legal formulas, enclitics, future subjunctive | N 11.7
 c220 | Between two languages | translate what does not translate | false equivalents, idiom for idiom | T 1.8
 c221 | Your own Spanish | choose and keep a consistent variety and style | variation, editing your own text | O 1.3
+c223 | Tone of voice | name what a speaker feels or wants, whatever they say | attitude, intention, intonation in words | DELE C2
+c224 | Connect and conclude | link and close an argument with elegance | al fin y al cabo, de por sí, no es sino, a la postre | DELE C2
+c225 | Society under the lens | write and debate at length about social problems | issue verbs, migration, mental health, media ethics | DELE C2
 c222 | C2 summit | interpret, mediate and write with full control | review and integrated tasks | O 1.1–1.3`),
 ];

@@ -1,5 +1,5 @@
 /** Practice modes 153–168 from the exercise catalog, under original names. */
-import { exercisesOf, getExercise, getUnit, matchId, units, words } from '../content';
+import { exercisesOf, getExercise, getUnit, matchId, units, words, canEcho, canSay, echoId, sayId } from '../content';
 import type { State } from '../store/state';
 import type { Exercise, Modality } from '../types';
 import { openedUnits } from './path';
@@ -41,6 +41,14 @@ function byConcept(s: State, ids: string[], n: number, seed: string): string[] {
   return out;
 }
 const learnedWords = (s: State, seed: string) => { const known = shuffle(Object.keys(s.words).filter((w) => words.has(w)), seed), more = shuffle(seenUnits(s).flatMap((u) => u.words.map((w) => w.id)), seed); return [...new Set([...known, ...more])]; };
+/** Mostly sentences from memory, some to repeat, and one longer task at the end. Topics that are due or weak come first. */
+export function aloudMix(s: State, f: Partial<Filter> & { size: number }, now: number): string[] {
+  const sd = seedOf(now), all = pool(s, { unit: f.unit, concept: f.concept }), old = recent(s), want = new Set([...dueConcepts(s, now), ...weakConcepts(s)]);
+  const pickFrom = (ok: (e: Exercise) => boolean, id: (x: string) => string, n: number, by = sd) => { const l = all.filter(ok), first = l.filter((e) => want.has(e.concept) && !old.has(id(e.id))), rest = l.filter((e) => !old.has(id(e.id))); return take(s, first.length >= n ? first : rest.length >= n ? rest : l, n, by).map(id); };
+  const long = pickFrom((e) => (e.kind === 'dialog') || (e.kind === 'speak' && !!e.open), (x) => x, f.size >= 5 ? 1 : 0), own = pickFrom((e) => e.kind === 'speak' && !e.open, (x) => x, Math.round(f.size * 0.2)), echo = pickFrom(canEcho, echoId, Math.round(f.size * 0.2), sd + 'e');
+  const say = pickFrom(canSay, sayId, f.size - long.length - own.length - echo.length, sd + 's');
+  return [...shuffle([...echo, ...own, ...say], sd), ...long];
+}
 const seedOf = (now: number) => String(Math.floor(now / 1000));
 
 export const MODES: Mode[] = [
@@ -50,7 +58,7 @@ export const MODES: Mode[] = [
   { id: 'refresh', num: 166, name: 'Daily refresh', group: 'today', rule: 'A short walk through units you finished earlier.', pick: (s, f, now) => { const u = seenUnits(s).map((x) => x.id), old = new Set(u.length > 2 ? u.slice(0, -1) : u); return take(s, pool(s).filter((e) => quick(e) && old.has(e.unitId) && e.diff >= 2), f.size, seedOf(now)); } },
   { id: 'listening', num: 162, name: 'Listening', group: 'skills', rule: 'Only listening exercises.', pick: (s, f, now) => take(s, pool(s, { ...f, mod: 'listening' }), f.size, seedOf(now)) },
   { id: 'focus', num: 163, name: 'Sharp ears', group: 'skills', rule: 'Similar sounds, dictation and missing words.', pick: (s, f, now) => take(s, pool(s, f).filter((e) => [23, 24, 26, 31, 33, 35, 36, 37, 38, 42, 44, 70, 115].includes(e.type)), f.size, seedOf(now)) },
-  { id: 'speaking', num: 161, name: 'Speaking', group: 'skills', rule: 'Say everything aloud. You can always check yourself.', pick: (s, f, now) => take(s, pool(s, { ...f, mod: 'speaking' }), f.size, seedOf(now)) },
+  { id: 'speaking', num: 161, name: 'Speaking', group: 'skills', rule: 'Say sentences you have learned to write, repeat what you hear, and end with a talk or a conversation.', pick: (s, f, now) => aloudMix(s, f, now) },
   { id: 'reading', num: 164, name: 'Reading', group: 'skills', rule: 'Short texts and meaning.', pick: (s, f, now) => take(s, pool(s, { ...f, mod: 'reading' }), f.size, seedOf(now)) },
   { id: 'writing', num: 164, name: 'Writing', group: 'skills', rule: 'Type and write in Spanish.', pick: (s, f, now) => take(s, pool(s, { ...f, mod: 'writing' }), f.size, seedOf(now)) },
   { id: 'grammar', num: 152, name: 'Grammar workshop', group: 'skills', rule: 'Forms, endings and word order.', pick: (s, f, now) => take(s, pool(s, { ...f, mod: 'grammar' }), f.size, seedOf(now)) },

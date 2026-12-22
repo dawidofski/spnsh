@@ -23,5 +23,7 @@ const get = async (url, mode = 'cors') => { let p; on.fetch({ request: { url: ne
 assert.equal(await get('./', 'navigate'), 'index.html'); for (const f of files.filter((x) => /^assets\/.*\.(js|css|woff2)$/.test(x))) assert.equal(await get(f), f, `not available offline: ${f}`);
 assert.equal(await get('https://www.youtube-nocookie.com/embed/x'), null, 'other sites are left alone');
 on.message({ data: 'activate-update' }); assert.ok(skipped);
-const total = files.filter((f) => !f.endsWith('.woff')).reduce((a, f) => a + statSync(`dist/${f}`).size, 0); assert.ok(total < 8_000_000, 'offline download is too large');
-console.log(`Build is sound: ${files.length} files, ${Math.round(total / 1024)} KB for offline use.`);
+const clips = files.filter((f) => /^voz\/[0-9a-z]{8}\.mp3$/.test(f)), list = existsSync('dist/voz/index.txt') ? readFileSync('dist/voz/index.txt', 'utf8').match(/.{8}/g) ?? [] : [];
+assert.deepEqual([...clips.map((f) => f.slice(4, 12))].sort(), [...list].sort(), 'the list of sound files does not match the files');
+const total = files.filter((f) => !f.endsWith('.woff') && !f.endsWith('.mp3')).reduce((a, f) => a + statSync(`dist/${f}`).size, 0); assert.ok(total < 8_000_000, 'offline download is too large');
+console.log(`Build is sound: ${files.length - clips.length} files and ${clips.length} sound files, ${Math.round(total / 1024)} KB for offline use.`);

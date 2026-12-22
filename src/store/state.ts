@@ -16,13 +16,14 @@ export interface Session {
 export interface Day { xp: number; ex: number; sec: number; listen: number; input: number; nodes: number }
 /** One paper of a practice exam. Kept after it is handed in, so the answers can be reviewed until it is started again. */
 export interface ExamRec { phase: 'run' | 'check' | 'done'; at: number; /** seconds */ left: number; task: number; ans: Record<string, string>; score: number | null; best: number; plays: number }
+export interface Dispute { ex: string; given: string; expected: string; at: number }
 export interface State {
   app: string; schema: number; curriculum: string; rev: number; savedAt: number; createdAt: number;
   onboarded: boolean;
   profile: { goals: string[]; experience: string; minutes: number; dialect: 'latam' | 'spain' };
   settings: {
     rate: number; sound: boolean; recognition: boolean; speaking: boolean; listening: boolean; textSize: number;
-    reducedMotion: boolean; contrast: boolean; theme: 'auto' | 'light' | 'dark'; spanishUi: boolean; remindEvery: number;
+    /** ready-made sound files, or the voice of the device */ voice: 'app' | 'device'; reducedMotion: boolean; contrast: boolean; theme: 'auto' | 'light' | 'dark'; spanishUi: boolean; remindEvery: number;
   };
   nodes: Record<string, NodeRec>; skipped: string[]; session: Session | null;
   concepts: Record<string, Card>; words: Record<string, Card>;
@@ -33,17 +34,18 @@ export interface State {
   lastExport: number; nodesSinceExport: number;
   /** practice steps of the daily plan that are finished on `day` */ today: { day: string; done: string[] };
   exams: Record<string, ExamRec>;
+  /** answers the learner counted as right against the marking */ disputes: Dispute[];
 }
 export const CURRICULUM = '2026.12.1';
-export const MAX_ATTEMPTS = 400, MAX_MISTAKES = 150;
+export const MAX_ATTEMPTS = 400, MAX_MISTAKES = 150, MAX_DISPUTES = 300;
 
 export const blank = (now = Date.now()): State => ({
   app: APP_ID, schema: SCHEMA, curriculum: CURRICULUM, rev: 0, savedAt: 0, createdAt: now, onboarded: false,
   profile: { goals: [], experience: 'new', minutes: 10, dialect: 'latam' },
-  settings: { rate: 0.95, sound: true, recognition: false, speaking: true, listening: true, textSize: 1, reducedMotion: false, contrast: false, theme: 'auto', spanishUi: false, remindEvery: 10 },
+  settings: { rate: 0.95, sound: true, recognition: false, speaking: true, listening: true, textSize: 1, reducedMotion: false, contrast: false, theme: 'auto', spanishUi: false, remindEvery: 10, voice: 'app' },
   nodes: {}, skipped: [], session: null, concepts: {}, words: {}, wordMeta: {}, attempts: [],
   totals: { attempts: 0, good: 0, assisted: 0 }, mistakes: [], days: {}, achievements: {}, bookmarks: [], seenMedia: {}, drafts: {},
-  lastExport: 0, nodesSinceExport: 0, today: { day: '', done: [] }, exams: {},
+  lastExport: 0, nodesSinceExport: 0, today: { day: '', done: [] }, exams: {}, disputes: [],
 });
 
 type Obj = Record<string, unknown>;
@@ -62,7 +64,7 @@ const VERDICTS = ['correct', 'minor', 'partial', 'wrong', 'self-good', 'self-aga
 const verdict = (v: unknown): Verdict => (VERDICTS.includes(v as string) ? (v as Verdict) : 'skipped');
 const MODS = ['reading', 'listening', 'speaking', 'writing', 'vocab', 'grammar'];
 const card = (x: Obj): Card => ({
-  s: Math.floor(num(x.s, 0, 0, 6)), due: num(x.due, 0), last: num(x.last, 0), n: num(x.n, 0), ok: num(x.ok, 0), ind: num(x.ind, 0), lap: num(x.lap, 0),
+  s: Math.floor(num(x.s, 0, 0, 7)), due: num(x.due, 0), last: num(x.last, 0), n: num(x.n, 0), ok: num(x.ok, 0), ind: num(x.ind, 0), lap: num(x.lap, 0),
   mods: isObj(x.mods) ? Object.fromEntries(Object.entries(x.mods).filter(([k, v]) => MODS.includes(k) && typeof v === 'number')) : {},
 });
 function session(v: unknown): Session | null {
@@ -109,7 +111,7 @@ export function parseState(input: unknown): State {
     settings: {
       rate: num(q.rate, 0.95, 0.4, 1.4), sound: bool(q.sound, true), recognition: bool(q.recognition, false), speaking: bool(q.speaking, true),
       listening: bool(q.listening, true), textSize: num(q.textSize, 1, 0.8, 1.6), reducedMotion: bool(q.reducedMotion, false), contrast: bool(q.contrast, false),
-      theme: q.theme === 'light' || q.theme === 'dark' ? q.theme : 'auto', spanishUi: bool(q.spanishUi, false), remindEvery: num(q.remindEvery, 10, 0, 100),
+      theme: q.theme === 'light' || q.theme === 'dark' ? q.theme : 'auto', spanishUi: bool(q.spanishUi, false), remindEvery: num(q.remindEvery, 10, 0, 100), voice: q.voice === 'device' ? 'device' : 'app',
     },
     nodes: rec(o.nodes, (x) => ({ done: num(x.done, 0), best: num(x.best, 0, 0, 1), at: num(x.at, 0), plays: num(x.plays, 0) })),
     skipped: strs(o.skipped), session: session(o.session), concepts: rec(o.concepts, card), words: rec(o.words, card),
@@ -127,6 +129,7 @@ export function parseState(input: unknown): State {
     today: isObj(o.today) ? { day: str(o.today.day, '', 10), done: strs(o.today.done, 5) } : d.today,
     exams: rec(o.exams, (x) => ({ phase: x.phase === 'done' || x.phase === 'check' ? x.phase : 'run', at: num(x.at, 0), left: num(x.left, 0, 0, 36_000), task: Math.floor(num(x.task, 0, 0, 20)), score: typeof x.score === 'number' ? num(x.score, 0, 0, 25) : null, best: num(x.best, 0, 0, 25), plays: num(x.plays, 0),
       ans: isObj(x.ans) ? Object.fromEntries(Object.entries(x.ans).filter(([k, v]) => !BAD.has(k) && typeof v === 'string').slice(0, 200).map(([k, v]) => [k, (v as string).slice(0, 8000)])) : {} }), 30),
+    disputes: (Array.isArray(o.disputes) ? o.disputes : []).filter(isObj).filter((x) => typeof x.ex === 'string').slice(-MAX_DISPUTES).map((x) => ({ ex: str(x.ex, '', 200), given: str(x.given, '', 500), expected: str(x.expected, '', 500), at: num(x.at, 0) })),
   };
 }
 

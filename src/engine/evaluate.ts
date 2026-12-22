@@ -23,6 +23,12 @@ export function initial(ex: Exercise): Value {
     default: return null;
   }
 }
+/** What the learner wrote, as one line of text. */
+export function written(ex: Exercise, v: Value): string {
+  if (ex.kind === 'tiles') return (v as number[]).map((i) => ex.tiles[i]).join(' ');
+  if (ex.kind === 'gaps') { let k = 0; return ex.parts.map((p) => (typeof p === 'string' ? p : (v as string[])[k++])).join(''); }
+  return typeof v === 'string' ? v : '';
+}
 /** A stored draft is only reused when it still fits the exercise. */
 export function restore(ex: Exercise, draft: string | undefined): Value {
   const base = initial(ex); if (!draft) return base;

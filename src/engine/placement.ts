@@ -8,7 +8,7 @@ import { usable } from './session';
 
 export const PER_UNIT = 3;
 /** After this many questions the search stops and picks the highest unit that is certain, which is on the easy side. */
-export const MOST = 20;
+export const MOST = 22;
 const produces = (e: Exercise) => e.kind === 'typed' || e.kind === 'tiles' || (e.kind === 'gaps' && e.mode === 'type');
 export function itemsFor(s: State, unitId: string, seed: string): string[] {
   const pool = exercisesOf(unitId).filter((e) => usable(s, e) && e.diff >= 2);

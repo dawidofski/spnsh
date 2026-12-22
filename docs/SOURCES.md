@@ -8,8 +8,8 @@ All lessons are original. The sources decided what to teach and in which order. 
 
 - Both books were read as text and their chapters are mapped to units.
 - All six supplied YouTube addresses open. Two of them are the same channel (Dreaming Spanish), so there are five channels.
-- 2258 different videos are listed by title and length.
-- Captions were extracted for **276** videos. **37** more were requested and refused because YouTube limited the requests. The limit was not bypassed.
+- 2282 different videos are listed by title and length.
+- Captions were extracted for **300** videos. **37** more were requested and refused because YouTube limited the requests. The limit was not bypassed.
 - Every video in the app was chosen after reading its captions, and may be played inside other sites. Videos whose owner blocks that are left out. This rules out most of Dreaming Spanish.
 - Where the five supplied channels had no short video on the exact subject, another channel was used. The table at the end names every one.
 
@@ -21,6 +21,15 @@ All lessons are original. The sources decided what to teach and in which order. 
 | Gilda Nissenberg, *Practice Makes Perfect: Complete Spanish Grammar, Premium* | 711 | 99 |
 
 Page numbers in the plan and in each unit are PDF pages, not printed page numbers.
+
+Four DELE preparation books were read completely and used for topics, exam format and strategy. Nothing is copied from them.
+
+| Book | Level | PDF pages | Exam version it describes |
+|---|---|---|---|
+| Mónica García-Viñó and Pilar Alzugaray, *Preparación al Diploma de Español, Nivel Inicial B1*, 2010 | B1 | 184 | The old exam with five papers |
+| Helder Vega Vásquez, *DELE B2 Preparación* | B2 | 179 | The current exam |
+| R. M. Pérez and L. Quintana, *Preparación al Diploma de Español, Nivel C1*, 2012 | C1 | 148 | Before the change of 2024 |
+| Helder Vega Vásquez, *Preparación para DELE C2*, first edition 2022 | C2 | 191 | Before the change of 2024 |
 
 C1 and C2 are planned from the C1–C2 inventories of the Instituto Cervantes, *Plan curricular* (<https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/>): grammar (G), functions (F), pragmatics (T), genres (GD), specific notions (N) and objectives (O).
 
@@ -177,6 +186,14 @@ Captions are automatic and contain errors. Notes are our own.
 - [9 Phrases with ECHAR you'll actually use 🚀](https://www.youtube.com/watch?v=HH5rFDr6Kfs) (5:26). 
 - [💪🏽 #9 Expresiones DIVERTIDAS con PARTES del CUERPO en español. ❤️✅](https://www.youtube.com/watch?v=sFWy45vVKlY) (5:47). 
 - [🟡 4. La vida rural vs la vida urbana en España | B1-B2 | Historia en español para aprender español](https://www.youtube.com/watch?v=_j3TS7iPsOY) (7:18). 
+- [Aprender español: Describir el carácter 😎😥😀 (nivel básico)](https://www.youtube.com/watch?v=b_t5a6T0xcI) (8:12). 
+- [Aprender español: La familia 👪 (nivel intermedio)](https://www.youtube.com/watch?v=hT0POdND7SM) (4:45). 
+- [Aprender español: Centros sanitarios y medicamentos (nivel intermedio)](https://www.youtube.com/watch?v=g10j5mqDz88) (5:56). 
+- [Buscar piso en España: Léxico de la VIVIENDA y Preguntas Clave para alquilar un PISO 🏡](https://www.youtube.com/watch?v=w6Hddpa6R2E) (11:40). 
+- [Español B1/B2 | Abrir una cuenta bancaria y pedir una tarjeta | Diálogo real](https://www.youtube.com/watch?v=eA6Na45zEYk) (1:56). 
+- [DELE B1: Cómo describir una foto y responder al entrevistador | Tarea 3 PRUEBA ORAL](https://www.youtube.com/watch?v=PCe8vaodeA8) (8:09). 
+- [Describir imágenes en español 📷😄 (Slow Spanish, describing images)](https://www.youtube.com/watch?v=CcbfwtjJzro) (8:47). 
+- [Vocabulario sobre el mundo laboral](https://www.youtube.com/watch?v=eFiE-L3fxZw) (6:31). 
 - [Futuro Perfecto: Todos los usos - Cómo usarlo correctamente en español | Ejemplos y Ejercicios 🇪🇸](https://www.youtube.com/watch?v=4T_H58xSzYA) (10:43). 
 - [Present Perfect Subjunctive in SPANISH 🤔](https://www.youtube.com/watch?v=H89rRUFkD0o) (4:19). 
 - [Learn Spanish Si Clauses | Past Subjunctive and Conditional | Stay Home](https://www.youtube.com/watch?v=mstevEGOaYQ) (4:54). 
@@ -213,6 +230,15 @@ Captions are automatic and contain errors. Notes are our own.
 - [6 Maneras Distintas de Expresar Opinión en Español - Ejemplo DELE B2 Tarea 1 Oral 2026](https://www.youtube.com/watch?v=8jsoJjK_yc0) (8:38). 
 - [How Will Technology Change Us? | Easy Spanish 278](https://www.youtube.com/watch?v=x21yJNitBBo) (11:02). 
 - [Mastering the Passive Voice in Spanish | The Language Tutor *Lesson 69*](https://www.youtube.com/watch?v=x1sh5raIbwo) (11:17). 
+- [Expresar datos en el DELE 2026: cómo convertir cifras en ideas claras](https://www.youtube.com/watch?v=n21_ALmSLwQ) (6:16). 
+- [Vocabulario para comentar gráficos en español](https://www.youtube.com/watch?v=aljEllShPvw) (10:53). 
+- [🗣 TAREA 3 - COMENTAR UNA ENCUESTA - 🗣 Expresión Oral 👥 [Examen DELE B2]](https://www.youtube.com/watch?v=JJDpgXJZieU) (10:56). 
+- [Porque vs Ya Que vs Dado Que: Spanish Causal Connectors Explained (Advanced Grammar)](https://www.youtube.com/watch?v=6zRRfliVagw) (6:59). 
+- [Dictado en español B2 — Aprende sobre el medio ambiente  | Listening practice nivel intermedio](https://www.youtube.com/watch?v=RMsxJCorcuQ) (9:04). 
+- [El estrés en la vida moderna/ Stress in modern life](https://www.youtube.com/watch?v=eCOxQQXt3bI) (6:36). 
+- [Spanish Listening B2 | La salud mental hoy en día | Podcast ELE](https://www.youtube.com/watch?v=IDYWrnMsFzs) (3:00). 
+- [DELE B2 Expresión oral tarea 1 | Cómo valorar propuestas · E08](https://www.youtube.com/watch?v=5-onDywUa18) (6:15). 
+- [DELE B2 expresión oral tarea 2: Estrategia para describir la foto](https://www.youtube.com/watch?v=KPeGn0ABb7A) (10:35). 
 - [Conectores concesivos en español: "aunque", "a pesar de", "pese a", "si bien"](https://www.youtube.com/watch?v=hmWReGOeTBs) (10:25). 
 - [SUBJUNTIVO - frases CAUSALES - subordinadas ADVERBIALES](https://www.youtube.com/watch?v=GOWI7L0_Vl4) (6:18). 
 - [Por qué deberías narrar usando el imperfecto](https://www.youtube.com/watch?v=wZRxObeIeLA) (3:55). 
@@ -240,11 +266,15 @@ Captions are automatic and contain errors. Notes are our own.
 - [Oír vs. Escuchar | Diferencia entre oír y escuchar](https://www.youtube.com/watch?v=I--LNHiC5yQ) (6:04). 
 - [Spanish Ask a Teacher with Rosa - What are Augmentatives?](https://www.youtube.com/watch?v=Uck3V-7Zqb4) (2:52). 
 - [Darío Pescador - Cómo leer las noticias de ciencia - Ignite Madrid #5](https://www.youtube.com/watch?v=DpFZw6lUiJM) (5:15). 
-- [Expresar datos en el DELE 2026: cómo convertir cifras en ideas claras](https://www.youtube.com/watch?v=n21_ALmSLwQ) (6:16). 
 - [5 palabras en español que NO significan lo mismo en cada país hispano | Voz y Palabra](https://www.youtube.com/watch?v=XdpeMWBwTdk) (4:36). 
 - [Expresiones AVANZADAS para negociar y debatir | Oral Tarea 3 DELE C1](https://www.youtube.com/watch?v=VWXEJvXc0MA) (6:24). 
 - [Las IMPLICATURAS ¿Qué son? Truco para entenderlo](https://www.youtube.com/watch?v=1cWzb0dLwuM) (4:37). 
 - [Estructura del Monólogo | Cómo sí hacer el monólogo en el examen de DELE](https://www.youtube.com/watch?v=7AQxo18r7DE) (6:52). 
+- [¿Conoces estas expresiones idiomáticas de nivel AVANZADO? | Español C1 C2](https://www.youtube.com/watch?v=o7oFnpeYShw) (6:14). 
+- [CONTRATO DE TRABAJO: Qué es y en qué te tienes que fijar | Insider Teach](https://www.youtube.com/watch?v=cQOK6_-MGdw) (1:50). 
+- [¿Qué son los ensayos clínicos? GEICAM lo explica](https://www.youtube.com/watch?v=Jh6100PwCgU) (4:39). 
+- [El gráfico - Examen DELE B2, DELE C1 y DELE C2](https://www.youtube.com/watch?v=Q8Pz-ihhxlc) (13:10). 
+- [Cómo hacer una CARTA DE PRESENTACIÓN en español: Guía definitiva con ejemplos y modelos 📝](https://www.youtube.com/watch?v=Je0WqvjenKE) (12:07). 
 - [Qué es el COSISMO y las PALABRAS BAÚL | Mejora tu vocabulario y redacción](https://www.youtube.com/watch?v=H9DRb2BQ86c) (6:23). 
 - [Aprender Español: IMPERFECTO DE CORTESÍA](https://www.youtube.com/watch?v=Ov5Sf1dlu6s) (5:42). 
 - [VALORES DEL SE: Esquema definitivo para distinguirlos todos | Sintaxis PAU](https://www.youtube.com/watch?v=_q3O_Xu4Wac) (6:37). 
@@ -269,6 +299,9 @@ Captions are automatic and contain errors. Notes are our own.
 - [Los 5 errores que puedes corregir al editar tus textos](https://www.youtube.com/watch?v=hKoZ6_2u_-c) (9:11). 
 - [How I PASSED The Spanish C2 Exam (tips & regrets)](https://www.youtube.com/watch?v=6b03WjcrV7Q) (7:04). 
 - [La toma de notas para la interpretación consecutiva](https://www.youtube.com/watch?v=R3mZOyPw6yc) (4:00). 
+- [4  Paralingüística lo que comunica la voz](https://www.youtube.com/watch?v=uZZswrv5DX8) (6:14). 
+- [Deja de usar “pero” y “primero”: 15 conectores para el DELE B2 y C1](https://www.youtube.com/watch?v=dWyZEy2Et74) (7:33). 
+- [Síndrome de Ulises: ¿qué es y cómo afecta a los migrantes? • FRANCE 24 Español](https://www.youtube.com/watch?v=8kYtFgbygjY) (5:32). 
 - [Basic Spanish Conversation: Greetings and Introductions](https://www.youtube.com/watch?v=ZI5fW7kj5es) (3:38). 
 - [Definite and Indefinite Articles in Spanish | The Language Tutor *Lesson 11*](https://www.youtube.com/watch?v=YeTIwDcKwZ4) (5:37). 
 - [How to Use the Verb Ser in Spanish](https://www.youtube.com/watch?v=XxUzg_olyGA) (4:10). 
@@ -504,6 +537,14 @@ Run `python scripts/research/fetch_captions.py` later to retry these, then rebui
 | [9 Phrases with ECHAR you'll actually use 🚀](https://www.youtube.com/watch?v=HH5rFDr6Kfs) | Sol Cabrera - Learn Spanish | 5:26 | b131 |
 | [💪🏽 #9 Expresiones DIVERTIDAS con PARTES del CUERPO en español. ❤️✅](https://www.youtube.com/watch?v=sFWy45vVKlY) | LUISA BOLÍVAR | 5:47 | b131 |
 | [🟡 4. La vida rural vs la vida urbana en España / B1-B2 / Historia en español para aprender español](https://www.youtube.com/watch?v=_j3TS7iPsOY) | Historias Español | 7:18 | b132 |
+| [Aprender español: Describir el carácter 😎😥😀 (nivel básico)](https://www.youtube.com/watch?v=b_t5a6T0xcI) | Tu escuela de español | 8:12 | b133 |
+| [Aprender español: La familia 👪 (nivel intermedio)](https://www.youtube.com/watch?v=hT0POdND7SM) | Tu escuela de español | 4:45 | b133 |
+| [Aprender español: Centros sanitarios y medicamentos (nivel intermedio)](https://www.youtube.com/watch?v=g10j5mqDz88) | Tu escuela de español | 5:56 | b134 |
+| [Buscar piso en España: Léxico de la VIVIENDA y Preguntas Clave para alquilar un PISO 🏡](https://www.youtube.com/watch?v=w6Hddpa6R2E) | Burbuja del Español | 11:40 | b135 |
+| [Español B1/B2 / Abrir una cuenta bancaria y pedir una tarjeta / Diálogo real](https://www.youtube.com/watch?v=eA6Na45zEYk) | Enrique Lamas | 1:56 | b135 |
+| [Vocabulario sobre el mundo laboral](https://www.youtube.com/watch?v=eFiE-L3fxZw) | María Pérez García | 6:31 | b136 |
+| [DELE B1: Cómo describir una foto y responder al entrevistador / Tarea 3 PRUEBA ORAL](https://www.youtube.com/watch?v=PCe8vaodeA8) | El espacio del español * | 8:09 | b137 |
+| [Describir imágenes en español 📷😄 (Slow Spanish, describing images)](https://www.youtube.com/watch?v=CcbfwtjJzro) | Couch Polyglot | 8:47 | b137 |
 | [Futuro Perfecto: Todos los usos - Cómo usarlo correctamente en español / Ejemplos y Ejercicios 🇪🇸](https://www.youtube.com/watch?v=4T_H58xSzYA) | Burbuja del Español | 10:43 | b201 |
 | [¿IRÍA o HABRÍA IDO? -el CONDICIONAL en español](https://www.youtube.com/watch?v=2z297vtGCHo) | Español con Guada | 10:42 | b202 |
 | [Present Perfect Subjunctive in SPANISH 🤔](https://www.youtube.com/watch?v=H89rRUFkD0o) | Linguarte | 4:19 | b203 |
@@ -541,6 +582,14 @@ Run `python scripts/research/fetch_captions.py` later to retry these, then rebui
 | [🔥 Los MODISMOS más comunes del español 🇪🇸 / Qué significan y cuándo Usarlos como un Nativo 🎯](https://www.youtube.com/watch?v=83joQoi-op4) | Burbuja del Español | 12:36 | b229 |
 | [TEST your SPANISH with these SILLY JOKES! 😂 Can you get them? (before the explanation)](https://www.youtube.com/watch?v=megSgLv0iT0) | Spanish by Fede | 6:23 | b229 |
 | [6 Maneras Distintas de Expresar Opinión en Español - Ejemplo DELE B2 Tarea 1 Oral 2026](https://www.youtube.com/watch?v=8jsoJjK_yc0) | a por el DELE | 8:38 | b230 |
+| [Vocabulario para comentar gráficos en español](https://www.youtube.com/watch?v=aljEllShPvw) | a por el DELE | 10:53 | b231 |
+| [🗣 TAREA 3 - COMENTAR UNA ENCUESTA - 🗣 Expresión Oral 👥 [Examen DELE B2]](https://www.youtube.com/watch?v=JJDpgXJZieU) | Objetivo DELE B2 | 10:56 | b231 |
+| [Porque vs Ya Que vs Dado Que: Spanish Causal Connectors Explained (Advanced Grammar)](https://www.youtube.com/watch?v=6zRRfliVagw) | yo hablo tú hablas | 6:59 | b232 |
+| [Dictado en español B2 — Aprende sobre el medio ambiente  / Listening practice nivel intermedio](https://www.youtube.com/watch?v=RMsxJCorcuQ) | Dictados en Español | 9:04 | b232 |
+| [El estrés en la vida moderna/ Stress in modern life](https://www.youtube.com/watch?v=eCOxQQXt3bI) | SaysitoSpanish | 6:36 | b233 |
+| [Spanish Listening B2 / La salud mental hoy en día / Podcast ELE](https://www.youtube.com/watch?v=IDYWrnMsFzs) | MediLearn Spanish | 3:00 | b233 |
+| [DELE B2 Expresión oral tarea 1 / Cómo valorar propuestas · E08](https://www.youtube.com/watch?v=5-onDywUa18) | Deletutor | 6:15 | b234 |
+| [DELE B2 expresión oral tarea 2: Estrategia para describir la foto](https://www.youtube.com/watch?v=KPeGn0ABb7A) | DELE B2 Exam | 10:35 | b234 |
 | [Por qué deberías narrar usando el imperfecto](https://www.youtube.com/watch?v=wZRxObeIeLA) | Blog de Lengua | 3:55 | c101 |
 | [Para qué sirve de verdad el pretérito imperfecto](https://www.youtube.com/watch?v=JsW1BY6pBXQ) | Blog de Lengua | 4:47 | c101 |
 | [Expresar condición sin usar el conector "SI" (niveles B2-C2)// Aprender español](https://www.youtube.com/watch?v=g_xxCnT3jNQ) | Espacio ELEX | 12:38 | c102 |
@@ -569,12 +618,17 @@ Run `python scripts/research/fetch_captions.py` later to retry these, then rebui
 | [Mejora tu español aprendiendo COLOCACIONES](https://www.youtube.com/watch?v=cZ-D3EJMv94) | Why Not Spanish? | 6:21 | c122 |
 | [Oír vs. Escuchar / Diferencia entre oír y escuchar](https://www.youtube.com/watch?v=I--LNHiC5yQ) | Español Real | 6:04 | c123 |
 | [CARTA DE RECLAMACIÓN en español: ¿Cómo se escribe? ¿Qué estructura tiene? 📝](https://www.youtube.com/watch?v=PVWtHI8y9p0) | Burbuja del Español | 8:03 | c124 |
-| [Darío Pescador - Cómo leer las noticias de ciencia - Ignite Madrid #5](https://www.youtube.com/watch?v=DpFZw6lUiJM) | Ignite Madrid | 5:15 | c125 |
 | [Expresar datos en el DELE 2026: cómo convertir cifras en ideas claras](https://www.youtube.com/watch?v=n21_ALmSLwQ) | a por el DELE | 6:16 | c125 |
+| [Darío Pescador - Cómo leer las noticias de ciencia - Ignite Madrid #5](https://www.youtube.com/watch?v=DpFZw6lUiJM) | Ignite Madrid | 5:15 | c125 |
 | [5 palabras en español que NO significan lo mismo en cada país hispano / Voz y Palabra](https://www.youtube.com/watch?v=XdpeMWBwTdk) | Voz y Palabra | 4:36 | c126 |
 | [Las IMPLICATURAS ¿Qué son? Truco para entenderlo](https://www.youtube.com/watch?v=1cWzb0dLwuM) | Spanish with Javier | 4:37 | c127 |
 | [Expresiones AVANZADAS para negociar y debatir / Oral Tarea 3 DELE C1](https://www.youtube.com/watch?v=VWXEJvXc0MA) | Deleyendo | 6:24 | c128 |
 | [Estructura del Monólogo / Cómo sí hacer el monólogo en el examen de DELE](https://www.youtube.com/watch?v=7AQxo18r7DE) | a por el DELE | 6:52 | c128 |
+| [¿Conoces estas expresiones idiomáticas de nivel AVANZADO? / Español C1 C2](https://www.youtube.com/watch?v=o7oFnpeYShw) | Deleyendo | 6:14 | c129 |
+| [CONTRATO DE TRABAJO: Qué es y en qué te tienes que fijar / Insider Teach](https://www.youtube.com/watch?v=cQOK6_-MGdw) | Business Insider España | 1:50 | c130 |
+| [¿Qué son los ensayos clínicos? GEICAM lo explica](https://www.youtube.com/watch?v=Jh6100PwCgU) | GEICAM - Investigación en cáncer de mama | 4:39 | c131 |
+| [El gráfico - Examen DELE B2, DELE C1 y DELE C2](https://www.youtube.com/watch?v=Q8Pz-ihhxlc) | a por el DELE | 13:10 | c132 |
+| [Cómo hacer una CARTA DE PRESENTACIÓN en español: Guía definitiva con ejemplos y modelos 📝](https://www.youtube.com/watch?v=Je0WqvjenKE) | Burbuja del Español | 12:07 | c132 |
 | [Qué es el COSISMO y las PALABRAS BAÚL / Mejora tu vocabulario y redacción](https://www.youtube.com/watch?v=H9DRb2BQ86c) | Jorge Genaro Rodríguez | 6:23 | c201 |
 | [¿Qué es el FUTURO del SUBJUNTIVO? 🎂 (Torta Argentina y Postre Balcarce)](https://www.youtube.com/watch?v=H9HORnbjHRw) | Liaturizate | 2:21 | c202 |
 | [Aprender Español: IMPERFECTO DE CORTESÍA](https://www.youtube.com/watch?v=Ov5Sf1dlu6s) | Se Habla Español TV | 5:42 | c203 |
@@ -599,6 +653,9 @@ Run `python scripts/research/fetch_captions.py` later to retry these, then rebui
 | [Los 5 errores que puedes corregir al editar tus textos](https://www.youtube.com/watch?v=hKoZ6_2u_-c) | Maïder Tomasena | 9:11 | c221 |
 | [How I PASSED The Spanish C2 Exam (tips & regrets)](https://www.youtube.com/watch?v=6b03WjcrV7Q) | Jerry Registre | 7:04 | c222 |
 | [La toma de notas para la interpretación consecutiva](https://www.youtube.com/watch?v=R3mZOyPw6yc) | Verena Laouari | 4:00 | c222 |
+| [4  Paralingüística lo que comunica la voz](https://www.youtube.com/watch?v=uZZswrv5DX8) | Academia Vels | 6:14 | c223 |
+| [Deja de usar “pero” y “primero”: 15 conectores para el DELE B2 y C1](https://www.youtube.com/watch?v=dWyZEy2Et74) | a por el DELE | 7:33 | c224 |
+| [Síndrome de Ulises: ¿qué es y cómo afecta a los migrantes? • FRANCE 24 Español](https://www.youtube.com/watch?v=8kYtFgbygjY) | FRANCE 24 Español | 5:32 | c225 |
 | [Basic Spanish Conversation: Greetings and Introductions](https://www.youtube.com/watch?v=ZI5fW7kj5es) | FluencyProf | 3:38 | f1 |
 | [Learn how to say the vowels in Spanish - A E I O U](https://www.youtube.com/watch?v=orOW9eRQfpE) | Butterfly Spanish | 6:16 | f2 |
 | [Learn how to say the letters and sounds in Spanish](https://www.youtube.com/watch?v=hsLYD1Jyf3A) | Butterfly Spanish | 11:56 | f2 |

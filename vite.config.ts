@@ -1,6 +1,6 @@
 /// <reference types="vitest/config" />
 import { createHash } from 'node:crypto';
-import { readFileSync, readdirSync } from 'node:fs';
+import { readFileSync, readdirSync, statSync } from 'node:fs';
 import react from '@vitejs/plugin-react';
 import { defineConfig, type Plugin } from 'vite';
 
@@ -11,7 +11,7 @@ function offline(): Plugin {
     name: 'offline', apply: 'build',
     transformIndexHtml: () => [{ tag: 'meta', attrs: { 'http-equiv': 'Content-Security-Policy', content: CSP }, injectTo: 'head-prepend' }],
     generateBundle: { order: 'post', handler(_o, bundle) {
-      const pub = readdirSync('public').filter((f) => !f.startsWith('.'));
+      const pub = readdirSync('public', { recursive: true }).map((f) => String(f).replaceAll('\\', '/')).filter((f) => !f.startsWith('.') && !f.endsWith('.mp3') && statSync(`public/${f}`).isFile());
       const files = [...new Set([...Object.keys(bundle), ...pub])].filter((f) => f !== 'sw.js' && !f.endsWith('.map') && !f.endsWith('.woff')).sort();
       const h = createHash('sha256');
       for (const f of files) { const b = bundle[f]; h.update(f); h.update(b ? (b.type === 'chunk' ? b.code : b.source) : readFileSync(`public/${f}`)); }

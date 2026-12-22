@@ -18,7 +18,9 @@ export function spend(s: State, id: string, sec: number, now: number, listening:
   const n = Math.min(60, Math.round(sec)), k = dayKey(now), d = s.days[k] ?? emptyDay();
   return { ...put(s, id, r.phase === 'run' ? { ...r, left: Math.max(0, r.left - n) } : r), days: { ...s.days, [k]: { ...d, sec: d.sec + n, listen: d.listen + (listening ? n : 0) } } };
 }
-export const rightOf = (tasks: TestTask[], r: ExamRec) => tasks.flatMap((t) => t.items).filter((i) => r.ans[i.id] === String(i.right)).length;
+/** In a "choose five" task any order counts, but the same letter twice counts once. */
+export const isRight = (t: TestTask, i: TestTask['items'][number], r: ExamRec) => { const a = r.ans[i.id]; if (!t.anyOrder) return a === String(i.right); const n = t.items.indexOf(i); return t.items.some((x) => String(x.right) === a) && !t.items.slice(0, n).some((x) => r.ans[x.id] === a); };
+export const rightOf = (tasks: TestTask[], r: ExamRec) => tasks.reduce((a, t) => a + t.items.filter((i) => isRight(t, i, r)).length, 0);
 export const ticksOf = (r: ExamRec, key: string) => (r.ans[key + ':t'] ?? '').split(',').filter(Boolean).map(Number);
 /** A text of less than two thirds of the asked length cannot earn full marks, whatever is ticked. */
 export const tooShort = (t: MakeTask, r: ExamRec) => !!t.words && wordCount(r.ans[t.key]) < Math.round(t.words[0] * 0.67);

@@ -2,15 +2,16 @@ import { useEffect, useRef, useState } from 'react';
 import { concepts, getExercise, getNode, getUnit, nodes } from '../content';
 import { AWARDS, newAwards } from '../engine/awards';
 import { planFor } from '../engine/daily';
-import { evaluate, ready, restore, solve, spoken, type Value } from '../engine/evaluate';
+import { evaluate, ready, restore, solve, spoken, written, type Value } from '../engine/evaluate';
 import { isGood } from '../engine/grade';
 import { currentNode } from '../engine/path';
 import { extendPlacement } from '../engine/placement';
 import { advance, finish, record, setDraft, startNode, watched, type Summary } from '../engine/session';
 import { mastery } from '../engine/srs';
+import { prefetch, soundsOf } from '../media/clips';
 import { say, stop, tone, useSpeech } from '../media/speech';
 import { store, useSaveError, useStore } from '../store/store';
-import type { State } from '../store/state';
+import { MAX_DISPUTES, type State } from '../store/state';
 import type { Exercise, Result } from '../types';
 import { Body, Lines, StimView } from './bodies';
 import { Bar, Icon, Rich, Say } from './kit';
@@ -58,7 +59,7 @@ function Item({ ex, index, onTime }: { ex: Exercise; index: number; onTime: (run
   const submit = (val: Value) => { setV(val); if (ready(ex, val)) settle(evaluate(ex, val)); };
   const next = () => { const s = store.state.session; if (!s) return; if (s.results.length >= s.queue.length) { if (s.mode === 'placement') go('placed', true); else complete(); } else { store.update(advance); } };
   /** No list of answers is complete, so the learner can overrule the marking. The answer is recorded again from the state before it was marked. */
-  const overrule = () => { const b = before.current; if (!b) return; const r: Result = { verdict: 'self-good', note: 'Counted as right. Compare it with the standard form once more.', expected: res?.expected }; let ok = false; store.update((s) => { if (s.rev !== b.rev + 1) return s; ok = true; return { ...record(b, ex, r, shown, Date.now(), (Date.now() - t0) / 1000), rev: s.rev, savedAt: s.savedAt }; }); /* another tab saved in between: keep its work */ if (ok) setRes(r); box.current?.focus({ preventScroll: true }); };
+  const overrule = () => { const b = before.current; if (!b) return; const r: Result = { verdict: 'self-good', note: 'Counted as right, and kept in your list of answers to check. Compare it with the standard form once more.', expected: res?.expected }; let ok = false; store.update((s) => { if (s.rev !== b.rev + 1) return s; ok = true; const mine = { ex: ex.id, given: written(ex, v), expected: res?.expected ?? '', at: Date.now() }; return { ...record(b, ex, r, shown, Date.now(), (Date.now() - t0) / 1000), disputes: [...b.disputes.filter((d) => d.ex !== mine.ex || d.given !== mine.given), mine].slice(-MAX_DISPUTES), rev: s.rev, savedAt: s.savedAt }; }); /* another tab saved in between: keep its work */ if (ok) setRes(r); box.current?.focus({ preventScroll: true }); };
   const canOverrule = !!res && !gave.current && ses.mode !== 'placement' && !timed && !isGood(res.verdict) && (ex.kind === 'typed' || ex.kind === 'tiles' || (ex.kind === 'gaps' && ex.mode === 'type'));
   const giveUp = () => { gave.current = true; settle(['speak', 'match', 'dialog', 'write', 'flash'].includes(ex.kind) ? { verdict: 'skipped' } : { ...evaluate(ex, solve(ex)), verdict: 'wrong', note: undefined, expected: evaluate(ex, solve(ex)).expected }); };
   useEffect(() => { if (hearing && !done && ex.stim && (ex.stim.audio || ex.stim.hidden)) say(ex.stim.dialogue ? ex.stim.dialogue.map((l) => ({ text: l.es, who: l.who })) : ex.stim.audio!, ex.id + ':s'); onTime(!done); window.scrollTo?.(0, 0); return () => clearTimeout(timer.current);
@@ -88,6 +89,7 @@ function Story({ nodeId, onDone }: { nodeId: string; onDone: () => void }) {
 }
 export function Player() {
   const ses = useStore((s) => s.session), err = useSaveError(), savedAt = useStore((s) => s.savedAt), [run, setRun] = useState(false), [read, setRead] = useState(false);
+  useEffect(() => { const q = store.state.session; if (!q) return; const n = q.nodeId ? getNode(q.nodeId) : undefined; void prefetch([...(n?.story ?? []).map((l) => ({ text: l.es, who: l.who })), ...q.queue.flatMap((x) => { const e = getExercise(x.ex); return e ? soundsOf(e) : []; })]); }, [ses?.id]);
   if (!ses) return <div className="page"><h1>Nothing in progress</h1><p>Your last activity is finished and saved.</p><a className="btn" href="#/learn">Go to the trail</a></div>;
   const item = ses.queue[Math.min(ses.i, ses.queue.length - 1)], ex = getExercise(item.ex), node = ses.nodeId ? getNode(ses.nodeId) : undefined, total = ses.mode === 'placement' ? Math.max(12, ses.queue.length) : ses.queue.length;
   const leave = () => { stop(); go(ses.nodeId ? 'learn' : ses.mode === 'placement' ? 'welcome' : 'practice'); };
@@ -102,7 +104,7 @@ export function Done() {
   if (!r) return <div className="page"><h1>All saved</h1><a className="btn" href="#/learn">Go to the trail</a></div>;
   const next = currentNode(s), test = r.mode === 'checkpoint' || r.mode === 'skip', unit = r.unitId ? getUnit(r.unitId) : undefined, name = (c: string) => concepts.get(c)?.name ?? c;
   const later = [...r.weak, ...r.strong].map((c) => s.concepts[c]?.due).filter((d): d is number => !!d && d > now).sort((a, b) => a - b)[0], ask = s.settings.remindEvery > 0 && (s.nodesSinceExport >= s.settings.remindEvery || (r.mode === 'checkpoint' && r.passed && r.first));
-  const plan = planFor(s, now), inPlan = r.passed && (r.nodeId ? r.mode === 'node' || r.mode === 'checkpoint' : r.mode === 'today' || r.mode === 'words'), step = inPlan && plan.next && !(plan.next.id === 'trail' && r.nodeId) ? plan.next : undefined;
+  const plan = planFor(s, now), inPlan = r.passed && (r.nodeId ? r.mode === 'node' || r.mode === 'checkpoint' : r.mode === 'today' || r.mode === 'words' || r.mode === 'speaking'), step = inPlan && plan.next && !(plan.next.id === 'trail' && r.nodeId) ? plan.next : undefined;
   return <main className="page done"><div className={'summit ' + (r.passed ? 'yes' : 'no')} aria-hidden="true"><Icon n={r.passed ? (test ? 'checkpoint' : 'check') : 'review'} size={52} /></div>
     <h1>{!r.passed ? 'Not there yet, and that is useful' : test ? `Passed: ${unit?.title ?? r.title}` : r.nodeId ? `${r.title}: done` : `${r.title}: finished`}</h1>
     {r.passed && r.mode === 'checkpoint' && unit && <><p>You can now:</p><ul className="ticks">{unit.goals.map((g) => <li key={g}><Icon n="check" size={18} /> {g}</li>)}</ul></>}

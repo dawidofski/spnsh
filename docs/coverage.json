@@ -1,26 +1,26 @@
 {
  "bySkill": {
-  "vocab": 4634,
-  "reading": 3043,
-  "writing": 3872,
-  "grammar": 4461,
-  "listening": 2511,
-  "speaking": 308
+  "vocab": 5152,
+  "reading": 3370,
+  "writing": 4247,
+  "grammar": 4896,
+  "listening": 2746,
+  "speaking": 414
  },
  "byDifficulty": {
-  "1": 2498,
-  "2": 9588,
-  "3": 4583,
-  "4": 2160
+  "1": 2763,
+  "2": 10557,
+  "3": 5101,
+  "4": 2404
  },
  "bySection": {
   "foundation": 794,
   "a1": 2753,
   "a2": 2795,
-  "b1": 3434,
-  "b2": 3395,
-  "c1": 3206,
-  "c2": 2452
+  "b1": 4017,
+  "b2": 3862,
+  "c1": 3779,
+  "c2": 2825
  },
  "units": [
   {
@@ -1139,6 +1139,66 @@
    ]
   },
   {
+   "id": "b133",
+   "title": "What are they like?",
+   "activities": 7,
+   "exercises": 116,
+   "words": 16,
+   "videos": 2,
+   "sources": [
+    "García-Viñó, DELE Inicial, Nivel B1, PDF p. 9, 18",
+    "García-Viñó, DELE Inicial, Nivel B1, PDF p. 26–27, 180"
+   ]
+  },
+  {
+   "id": "b134",
+   "title": "At the health centre",
+   "activities": 7,
+   "exercises": 116,
+   "words": 16,
+   "videos": 1,
+   "sources": [
+    "García-Viñó, DELE Inicial, Nivel B1, PDF p. 89, 98",
+    "García-Viñó, DELE Inicial, Nivel B1, PDF p. 106"
+   ]
+  },
+  {
+   "id": "b135",
+   "title": "Finding a flat",
+   "activities": 7,
+   "exercises": 116,
+   "words": 16,
+   "videos": 2,
+   "sources": [
+    "García-Viñó, DELE Inicial, Nivel B1, PDF p. 29, 38",
+    "García-Viñó, DELE Inicial, Nivel B1, PDF p. 46, 69, 86"
+   ]
+  },
+  {
+   "id": "b136",
+   "title": "Jobs and courses",
+   "activities": 7,
+   "exercises": 116,
+   "words": 16,
+   "videos": 1,
+   "sources": [
+    "García-Viñó, DELE Inicial, Nivel B1, PDF p. 49, 58",
+    "García-Viñó, DELE Inicial, Nivel B1, PDF p. 52, 66"
+   ]
+  },
+  {
+   "id": "b137",
+   "title": "Look at this photo",
+   "activities": 7,
+   "exercises": 119,
+   "words": 15,
+   "videos": 2,
+   "sources": [
+    "García-Viñó, DELE Inicial, Nivel B1, PDF p. 26–27, 180",
+    "García-Viñó, DELE Inicial, Nivel B1, PDF p. 168–169"
+   ]
+  },
+  {
    "id": "b132",
    "title": "B1 summit",
    "activities": 7,
@@ -1481,6 +1541,55 @@
    ]
   },
   {
+   "id": "b231",
+   "title": "What the figures say",
+   "activities": 9,
+   "exercises": 114,
+   "words": 14,
+   "videos": 2,
+   "sources": [
+    "Vega, DELE B2 Preparación, PDF p. 21, 49, 77, 178",
+    "Vega, DELE B2 Preparación, PDF p. 25–26, 109–110, 165–166"
+   ]
+  },
+  {
+   "id": "b232",
+   "title": "A planet with a fever",
+   "activities": 8,
+   "exercises": 116,
+   "words": 15,
+   "videos": 2,
+   "sources": [
+    "Vega, DELE B2 Preparación, PDF p. 91–110",
+    "Vega, DELE B2 Preparación, PDF p. 98, 126, 140, 145, 154, 159"
+   ]
+  },
+  {
+   "id": "b233",
+   "title": "Body and mind",
+   "activities": 9,
+   "exercises": 119,
+   "words": 16,
+   "videos": 2,
+   "sources": [
+    "Vega, DELE B2 Preparación, PDF p. 146–173",
+    "Vega, DELE B2 Preparación, PDF p. 41–42, 56, 169–170"
+   ]
+  },
+  {
+   "id": "b234",
+   "title": "Weighing proposals",
+   "activities": 9,
+   "exercises": 118,
+   "words": 15,
+   "videos": 2,
+   "sources": [
+    "Vega, DELE B2 Preparación, PDF p. 23, 51, 79, 107, 135, 163",
+    "Vega, DELE B2 Preparación, PDF p. 24, 52, 80, 108, 136, 164",
+    "Vega, DELE B2 Preparación, PDF p. 20, 48, 76, 104, 132, 160, 176"
+   ]
+  },
+  {
    "id": "b230",
    "title": "B2 summit",
    "activities": 9,
@@ -1815,6 +1924,58 @@
    ]
   },
   {
+   "id": "c129",
+   "title": "Said between the lines",
+   "activities": 9,
+   "exercises": 156,
+   "words": 15,
+   "videos": 1,
+   "sources": [
+    "Quintana and Pérez, Preparación al DELE C1, PDF p. 139",
+    "Quintana and Pérez, Preparación al DELE C1, PDF p. 127",
+    "Instituto Cervantes, Plan curricular (C1–C2), Funciones 1.2; 1.4; 6.21"
+   ]
+  },
+  {
+   "id": "c130",
+   "title": "Work and its conditions",
+   "activities": 9,
+   "exercises": 144,
+   "words": 15,
+   "videos": 1,
+   "sources": [
+    "Quintana and Pérez, Preparación al DELE C1, PDF p. 49; 128",
+    "Quintana and Pérez, Preparación al DELE C1, PDF p. 87",
+    "Instituto Cervantes, Plan curricular (C1–C2), Nociones específicas 7.3–7.5"
+   ]
+  },
+  {
+   "id": "c131",
+   "title": "Clinics and campuses",
+   "activities": 8,
+   "exercises": 134,
+   "words": 16,
+   "videos": 1,
+   "sources": [
+    "Quintana and Pérez, Preparación al DELE C1, PDF p. 9; 29",
+    "Quintana and Pérez, Preparación al DELE C1, PDF p. 38–39",
+    "Instituto Cervantes, Plan curricular (C1–C2), Nociones específicas 6.3–6.6; 13.1–13.5"
+   ]
+  },
+  {
+   "id": "c132",
+   "title": "From a chart to a page",
+   "activities": 10,
+   "exercises": 139,
+   "words": 14,
+   "videos": 2,
+   "sources": [
+    "Quintana and Pérez, Preparación al DELE C1, PDF p. 67; 27; 107",
+    "Quintana and Pérez, Preparación al DELE C1, PDF p. 140–142",
+    "Instituto Cervantes, Plan curricular (C1–C2), Géneros discursivos y productos textuales 2.3; 3.5"
+   ]
+  },
+  {
    "id": "c128",
    "title": "C1 summit",
    "activities": 9,
@@ -2080,6 +2241,50 @@
    ]
   },
   {
+   "id": "c223",
+   "title": "Tone of voice",
+   "activities": 10,
+   "exercises": 128,
+   "words": 16,
+   "videos": 1,
+   "sources": [
+    "Vega, Preparación para DELE C2, PDF p. 5; 11",
+    "Vega, Preparación para DELE C2, PDF p. 103–131",
+    "Instituto Cervantes, Plan curricular (C1–C2), Tácticas y estrategias pragmáticas 2.4",
+    "Instituto Cervantes, Plan curricular (C1–C2), Funciones 3.16–3.24"
+   ]
+  },
+  {
+   "id": "c224",
+   "title": "Connect and conclude",
+   "activities": 10,
+   "exercises": 117,
+   "words": 15,
+   "videos": 1,
+   "sources": [
+    "Vega, Preparación para DELE C2, PDF p. 7–8; 22–25",
+    "Vega, Preparación para DELE C2, PDF p. 55; 85; 115",
+    "Instituto Cervantes, Plan curricular (C1–C2), Tácticas y estrategias pragmáticas 1.2",
+    "Instituto Cervantes, Plan curricular (C1–C2), Géneros discursivos 3.6"
+   ]
+  },
+  {
+   "id": "c225",
+   "title": "Society under the lens",
+   "activities": 11,
+   "exercises": 128,
+   "words": 16,
+   "videos": 1,
+   "sources": [
+    "Vega, Preparación para DELE C2, PDF p. 9–10; 26; 56; 176",
+    "Vega, Preparación para DELE C2, PDF p. 7–8; 43–71; 103–131",
+    "Vega, Preparación para DELE C2, PDF p. 13–41; 157–161",
+    "Instituto Cervantes, Plan curricular (C1–C2), Funciones 2.10; 2.12",
+    "Instituto Cervantes, Plan curricular (C1–C2), Géneros discursivos 3.6",
+    "Ministerio de Sanidad (España), Guía de estilo sobre salud mental, Web page"
+   ]
+  },
+  {
    "id": "c222",
    "title": "C2 summit",
    "activities": 8,
@@ -2278,6 +2483,8 @@
     "a225 whichother",
     "b117 serpassive",
     "b120 waymade",
+    "b133 traitpairs",
+    "b137 posture",
     "b211 cuyoagree",
     "b212 loadjque",
     "b213 serpaper",
@@ -2299,7 +2506,8 @@
     "f6 estar",
     "f6 serestar",
     "a103 describe",
-    "a110 party"
+    "a110 party",
+    "b136 jobtitle"
    ]
   },
   {
@@ -2575,7 +2783,9 @@
     "gender",
     "tener"
    ],
-   "usedBy": []
+   "usedBy": [
+    "b133 bymarriage"
+   ]
   },
   {
    "id": "possess",
@@ -2598,6 +2808,8 @@
    "usedBy": [
     "a211 setscene",
     "a215 morethan",
+    "b133 traitpairs",
+    "b137 photoorder",
     "b215 granadj"
    ]
   },
@@ -2707,7 +2919,8 @@
    "usedBy": [
     "a106 del",
     "a115 town",
-    "a115 turn"
+    "a115 turn",
+    "b137 photoplace"
    ]
   },
   {
@@ -2799,7 +3012,8 @@
     "numbers"
    ],
    "usedBy": [
-    "a109 hundreds"
+    "a109 hundreds",
+    "b231 sharewords"
    ]
   },
   {
@@ -3004,6 +3218,7 @@
     "b114 norefl",
     "b118 turnponer",
     "b124 withse",
+    "b136 enrolplan",
     "b213 unoself"
    ]
   },
@@ -3328,6 +3543,7 @@
     "a128 solve",
     "a217 ningun",
     "b113 nonerel",
+    "b135 contractcare",
     "c210 litotes"
    ]
   },
@@ -3531,6 +3747,8 @@
     "a226 separts",
     "b122 whosays",
     "b126 customs",
+    "b135 flatadvert",
+    "b136 advertse",
     "b213 whichvoice",
     "b213 theyunknown",
     "b213 unoself",
@@ -3609,7 +3827,9 @@
    "usedBy": [
     "a201 ingform",
     "a201 nowusual",
-    "a212 wasdoing"
+    "a212 wasdoing",
+    "b137 photoorder",
+    "b137 posture"
    ]
   },
   {
@@ -3800,6 +4020,8 @@
    "usedBy": [
     "b120 waylike",
     "b122 newsreact",
+    "b133 likeness",
+    "b137 pictureguess",
     "b132 arguewhy",
     "b227 judgework",
     "b229 gotit"
@@ -4117,7 +4339,8 @@
    ],
    "usedBy": [
     "b102 pastprog",
-    "b129 tensejob"
+    "b129 tensejob",
+    "b134 howhurt"
    ]
   },
   {
@@ -4282,6 +4505,7 @@
    "usedBy": [
     "a216 bestworst",
     "b126 mostof",
+    "b231 chartorder",
     "c210 hyperb"
    ]
   },
@@ -4373,6 +4597,7 @@
    ],
    "usedBy": [
     "a220 booktalk",
+    "b136 enrolplan",
     "b201 bythen"
    ]
   },
@@ -4423,6 +4648,7 @@
    ],
    "usedBy": [
     "a219 nocmd",
+    "b134 doctororders",
     "b217 treatkeep"
    ]
   },
@@ -4439,7 +4665,8 @@
     "b112 whenfuture",
     "b113 unknownrel",
     "b114 trickyno",
-    "b123 paraque"
+    "b123 paraque",
+    "b135 contractcare"
    ]
   },
   {
@@ -4465,7 +4692,9 @@
     "arrive",
     "portime"
    ],
-   "usedBy": []
+   "usedBy": [
+    "b135 bankdesk"
+   ]
   },
   {
    "id": "hayque",
@@ -4502,7 +4731,8 @@
     "likegustar"
    ],
    "usedBy": [
-    "a221 sincehow"
+    "a221 sincehow",
+    "b134 howhurt"
    ]
   },
   {
@@ -4515,7 +4745,8 @@
     "presentuse"
    ],
    "usedBy": [
-    "b121 llevardoing"
+    "b121 llevardoing",
+    "b134 medhistory"
    ]
   },
   {
@@ -4527,7 +4758,10 @@
     "reflexive",
     "estar"
    ],
-   "usedBy": []
+   "usedBy": [
+    "b134 medhistory",
+    "b233 mindbody"
+   ]
   },
   {
    "id": "lostrobbed",
@@ -4569,6 +4803,7 @@
    "usedBy": [
     "b105 wouldpolite",
     "b130 fairdeal",
+    "b134 patientask",
     "b132 solvedeal"
    ]
   },
@@ -4699,6 +4934,7 @@
     "a226 amounts",
     "a226 recipesteps",
     "b117 sebuilt",
+    "b136 advertse",
     "c124 bankwords"
    ]
   },
@@ -4983,7 +5219,9 @@
     "guessnow"
    ],
    "usedBy": [
-    "b201 knowguess"
+    "b137 pictureguess",
+    "b201 knowguess",
+    "b234 photoguess"
    ]
   },
   {
@@ -4994,6 +5232,7 @@
     "guessnow"
    ],
    "usedBy": [
+    "b137 pictureguess",
     "c113 igualmaybe"
    ]
   },
@@ -5013,6 +5252,7 @@
     "b207 asif",
     "b208 backstep",
     "b222 dealoffer",
+    "b234 propcond",
     "c102 dehaber",
     "c119 hedgeclaim"
    ]
@@ -5027,6 +5267,9 @@
     "askfix"
    ],
    "usedBy": [
+    "b134 patientask",
+    "b135 flatcall",
+    "b135 bankdesk",
     "b202 regretperf",
     "b216 pueses",
     "b217 regdress",
@@ -5195,6 +5438,7 @@
     "b208 reportcmd",
     "b210 purpose",
     "b226 hopedoubt",
+    "b233 makehappen",
     "c103 likeornot",
     "c117 formalask"
    ]
@@ -5235,7 +5479,10 @@
     "gladque",
     "likegustar"
    ],
-   "usedBy": []
+   "usedBy": [
+    "b133 cantstand",
+    "b231 surveyme"
+   ]
   },
   {
    "id": "feelinf",
@@ -5244,7 +5491,9 @@
    "needs": [
     "gladque"
    ],
-   "usedBy": []
+   "usedBy": [
+    "b133 cantstand"
+   ]
   },
   {
    "id": "nocreo",
@@ -5319,6 +5568,7 @@
    "usedBy": [
     "b110 impinf",
     "b110 impfact",
+    "b134 doctororders",
     "b203 hayadoubt",
     "b204 pastview",
     "c213 callact"
@@ -5357,7 +5607,8 @@
    ],
    "usedBy": [
     "b204 pastwish",
-    "b227 tunedrec"
+    "b227 tunedrec",
+    "b233 softadvice"
    ]
   },
   {
@@ -5369,7 +5620,8 @@
     "can"
    ],
    "usedBy": [
-    "b111 placeadvice"
+    "b111 placeadvice",
+    "b233 softadvice"
    ]
   },
   {
@@ -5410,6 +5662,7 @@
     "b201 bythen",
     "b203 hayaorpres",
     "b226 pacewith",
+    "b232 themore",
     "c124 clauseread",
     "c202 rarefut",
     "c219 lawtense"
@@ -5435,7 +5688,9 @@
    "needs": [
     "whenfuture"
    ],
-   "usedBy": []
+   "usedBy": [
+    "b134 doctororders"
+   ]
   },
   {
    "id": "beforeque",
@@ -5457,7 +5712,9 @@
    "usedBy": [
     "b113 nonerel",
     "b113 knownrel",
+    "b135 flatadvert",
     "b227 tunedrec",
+    "b234 propcond",
     "c103 whoever",
     "c107 gerrel"
    ]
@@ -5635,6 +5892,7 @@
    ],
    "usedBy": [
     "b116 indqword",
+    "b136 askjob",
     "c123 nearask"
    ]
   },
@@ -5649,7 +5907,8 @@
    ],
    "usedBy": [
     "b116 indqsoft",
-    "b116 indqinf"
+    "b116 indqinf",
+    "b136 askjob"
    ]
   },
   {
@@ -5661,7 +5920,10 @@
     "can",
     "order"
    ],
-   "usedBy": []
+   "usedBy": [
+    "b135 flatcall",
+    "b136 askjob"
+   ]
   },
   {
    "id": "indqinf",
@@ -5752,6 +6014,7 @@
     "b118 turnvolver",
     "b118 turnhacer",
     "b118 turnquedar",
+    "b233 mindbody",
     "c122 pairponer"
    ]
   },
@@ -5865,6 +6128,7 @@
    "usedBy": [
     "b225 worktrend",
     "b226 notthat",
+    "b231 chartorder",
     "c104 sibien",
     "c112 turnback",
     "c207 semiuse"
@@ -5901,6 +6165,7 @@
     "morethan"
    ],
    "usedBy": [
+    "b133 likeness",
     "c209 metform"
    ]
   },
@@ -6053,7 +6318,9 @@
     "turnsense",
     "llevardoing"
    ],
-   "usedBy": []
+   "usedBy": [
+    "b136 jobtitle"
+   ]
   },
   {
    "id": "mygoals",
@@ -6106,6 +6373,7 @@
    ],
    "usedBy": [
     "b124 verbsmall",
+    "b133 bymarriage",
     "c109 sewhole",
     "c109 seleave",
     "c109 sestart",
@@ -6134,6 +6402,8 @@
     "b125 thankblame",
     "b125 comofirst",
     "b228 timechain",
+    "b232 warmcause",
+    "b232 sincepuesto",
     "c105 noporque",
     "c119 packnoun",
     "c120 nounending",
@@ -6147,7 +6417,9 @@
    "needs": [
     "causenoun"
    ],
-   "usedBy": []
+   "usedBy": [
+    "b232 ifnotfor"
+   ]
   },
   {
    "id": "comofirst",
@@ -6158,6 +6430,7 @@
     "reason"
    ],
    "usedBy": [
+    "b232 sincepuesto",
     "c102 comowarn",
     "c106 alinf"
    ]
@@ -6217,6 +6490,7 @@
     "bestworst"
    ],
    "usedBy": [
+    "b137 surveyshare",
     "c205 agreepart"
    ]
   },
@@ -6230,6 +6504,7 @@
    "usedBy": [
     "b127 mailask",
     "b127 mailclose",
+    "b234 letterclaim",
     "c117 letterframe"
    ]
   },
@@ -6256,6 +6531,7 @@
     "mailask"
    ],
    "usedBy": [
+    "b234 letterclaim",
     "c117 letterclose"
    ]
   },
@@ -6483,6 +6759,231 @@
    ]
   },
   {
+   "id": "traitpairs",
+   "name": "Traits and their opposites",
+   "introduced": "b133",
+   "needs": [
+    "describe",
+    "agree"
+   ],
+   "usedBy": [
+    "b133 softfault"
+   ]
+  },
+  {
+   "id": "bymarriage",
+   "name": "Family by marriage, and after",
+   "introduced": "b133",
+   "needs": [
+    "family",
+    "withse"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "likeness",
+   "name": "Like someone, or seems",
+   "introduced": "b133",
+   "needs": [
+    "waylike",
+    "seemto"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "softfault",
+   "name": "Faults, said kindly",
+   "introduced": "b133",
+   "needs": [
+    "traitpairs"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "cantstand",
+   "name": "What you can’t stand",
+   "introduced": "b133",
+   "needs": [
+    "reactque",
+    "feelinf"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "howhurt",
+   "name": "How it happened",
+   "introduced": "b134",
+   "needs": [
+    "bodyhurts",
+    "wasdoing"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "medhistory",
+   "name": "Questions about your health",
+   "introduced": "b134",
+   "needs": [
+    "symptoms",
+    "sincehow"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "doctororders",
+   "name": "What the doctor tells you",
+   "introduced": "b134",
+   "needs": [
+    "ustedcmd",
+    "impque",
+    "untilafter"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "patientask",
+   "name": "Asking politely at the desk",
+   "introduced": "b134",
+   "needs": [
+    "wouldpolite",
+    "askfix"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "flatadvert",
+   "name": "Reading an advert",
+   "introduced": "b135",
+   "needs": [
+    "sesign",
+    "unknownrel"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "flatcall",
+   "name": "Asking about a flat",
+   "introduced": "b135",
+   "needs": [
+    "indqsoft",
+    "wouldpolite"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "bankdesk",
+   "name": "At the bank",
+   "introduced": "b135",
+   "needs": [
+    "wouldpolite",
+    "booktalk"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "contractcare",
+   "name": "Before you sign",
+   "introduced": "b135",
+   "needs": [
+    "nocmd",
+    "doubleneg"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "advertse",
+   "name": "Se busca, se ofrece, se valora",
+   "introduced": "b136",
+   "needs": [
+    "sesign",
+    "separts"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "jobtitle",
+   "name": "Saying what you do",
+   "introduced": "b136",
+   "needs": [
+    "ser",
+    "mypath"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "askjob",
+   "name": "Asking about conditions",
+   "introduced": "b136",
+   "needs": [
+    "indqsi",
+    "indqword",
+    "indqsoft"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "enrolplan",
+   "name": "Signing up in time",
+   "introduced": "b136",
+   "needs": [
+    "portime",
+    "reflexive"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "photoorder",
+   "name": "First the whole, then the people",
+   "introduced": "b137",
+   "needs": [
+    "describe",
+    "nowing"
+   ],
+   "usedBy": [
+    "b137 photoplace"
+   ]
+  },
+  {
+   "id": "photoplace",
+   "name": "Where in the picture",
+   "introduced": "b137",
+   "needs": [
+    "place",
+    "photoorder"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "posture",
+   "name": "Sitting, standing",
+   "introduced": "b137",
+   "needs": [
+    "nowing",
+    "agree"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "pictureguess",
+   "name": "Guessing from a picture",
+   "introduced": "b137",
+   "needs": [
+    "seemto",
+    "deberde",
+    "maybe"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "surveyshare",
+   "name": "How many people?",
+   "introduced": "b137",
+   "needs": [
+    "mostof"
+   ],
+   "usedBy": []
+  },
+  {
    "id": "weighup",
    "name": "Compare, then advise",
    "introduced": "b132",
@@ -6492,6 +6993,7 @@
     "should"
    ],
    "usedBy": [
+    "b234 weighprop",
     "c119 claimthesis"
    ]
   },
@@ -6518,6 +7020,7 @@
    "usedBy": [
     "b221 debategive",
     "b223 opthesis",
+    "b231 surveyme",
     "b230 finestance",
     "c119 claimthesis",
     "c128 holdground"
@@ -6535,6 +7038,7 @@
    "usedBy": [
     "b201 bythen",
     "b201 pastguess",
+    "b234 photoguess",
     "c203 timesurp"
    ]
   },
@@ -6559,7 +7063,8 @@
     "wonder"
    ],
    "usedBy": [
-    "b201 knowguess"
+    "b201 knowguess",
+    "b234 photoguess"
    ]
   },
   {
@@ -6657,7 +7162,9 @@
     "denyque",
     "impque"
    ],
-   "usedBy": []
+   "usedBy": [
+    "b234 photoguess"
+   ]
   },
   {
    "id": "hayaorpres",
@@ -6683,6 +7190,8 @@
     "b204 pastwish",
     "b204 raorse",
     "b205 ifunreal",
+    "b233 makehappen",
+    "b234 propcond",
     "c202 rarefut"
    ]
   },
@@ -6752,7 +7261,9 @@
    "usedBy": [
     "b205 ifyou",
     "b205 realunreal",
-    "b205 ifask"
+    "b205 ifask",
+    "b232 ifnotfor",
+    "b234 propcond"
    ]
   },
   {
@@ -6938,7 +7449,9 @@
    "needs": [
     "evenif"
    ],
-   "usedBy": []
+   "usedBy": [
+    "b233 nomatterhow"
+   ]
   },
   {
    "id": "evenunreal",
@@ -6948,7 +7461,9 @@
     "evenif",
     "ifhad"
    ],
-   "usedBy": []
+   "usedBy": [
+    "b233 nomatterhow"
+   ]
   },
   {
    "id": "despite",
@@ -7344,6 +7859,7 @@
     "b217 askweight",
     "b217 sorryweight",
     "b217 twinwords",
+    "b234 letterclaim",
     "c201 plainbest",
     "c211 fourrungs",
     "c212 clipword",
@@ -7524,7 +8040,9 @@
     "viewpoint",
     "maybetwo"
    ],
-   "usedBy": []
+   "usedBy": [
+    "b231 surveyme"
+   ]
   },
   {
    "id": "maybeque",
@@ -7556,7 +8074,8 @@
     "porcause"
    ],
    "usedBy": [
-    "b220 studycheck"
+    "b220 studycheck",
+    "b232 warmcause"
    ]
   },
   {
@@ -7581,6 +8100,7 @@
    ],
    "usedBy": [
     "b221 debatenot",
+    "b234 weighprop",
     "c215 chairsum"
    ]
   },
@@ -7809,7 +8329,9 @@
     "workpay",
     "contrastlink"
    ],
-   "usedBy": []
+   "usedBy": [
+    "b231 sharewords"
+   ]
   },
   {
    "id": "worklife",
@@ -7819,7 +8341,9 @@
     "worknouns",
     "wouldpolite"
    ],
-   "usedBy": []
+   "usedBy": [
+    "c130 contractread"
+   ]
   },
   {
    "id": "techchange",
@@ -7843,7 +8367,9 @@
     "whenfuture",
     "whenreal"
    ],
-   "usedBy": []
+   "usedBy": [
+    "b232 themore"
+   ]
   },
   {
    "id": "hopedoubt",
@@ -8007,10 +8533,180 @@
     "idiomplace"
    ],
    "usedBy": [
+    "c129 idiomsit",
     "c208 reffit",
     "c210 ironrisk",
     "c220 xfalse"
    ]
+  },
+  {
+   "id": "sharewords",
+   "name": "Parts of a group",
+   "introduced": "b231",
+   "needs": [
+    "worktrend",
+    "tens"
+   ],
+   "usedBy": [
+    "b231 shareverb",
+    "b231 chartorder"
+   ]
+  },
+  {
+   "id": "shareverb",
+   "name": "One group, or many people?",
+   "introduced": "b231",
+   "needs": [
+    "sharewords"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "chartorder",
+   "name": "First, next, compared with",
+   "introduced": "b231",
+   "needs": [
+    "sharewords",
+    "superl",
+    "contrastlink"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "surveyme",
+   "name": "The survey and you",
+   "introduced": "b231",
+   "needs": [
+    "sourceword",
+    "reactque",
+    "arguewhy"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "warmcause",
+   "name": "From cause to result",
+   "introduced": "b232",
+   "needs": [
+    "causenoun",
+    "linkcause"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "sincepuesto",
+   "name": "Puesto que, dado que",
+   "introduced": "b232",
+   "needs": [
+    "causenoun",
+    "comofirst"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "themore",
+   "name": "Cuanto más…, más…",
+   "introduced": "b232",
+   "needs": [
+    "pacewith",
+    "whenfuture"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "ifnotfor",
+   "name": "De no ser por…",
+   "introduced": "b232",
+   "needs": [
+    "ifunreal",
+    "thankblame"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "mindbody",
+   "name": "How you are, body and mind",
+   "introduced": "b233",
+   "needs": [
+    "symptoms",
+    "turnponer"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "nomatterhow",
+   "name": "Por muy cansado que esté",
+   "introduced": "b233",
+   "needs": [
+    "sowhat",
+    "evenunreal"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "makehappen",
+   "name": "Hacer que + subjunctive",
+   "introduced": "b233",
+   "needs": [
+    "wishque",
+    "impsubjform"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "softadvice",
+   "name": "Advice without orders",
+   "introduced": "b233",
+   "needs": [
+    "adviceque",
+    "advicesoft"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "weighprop",
+   "name": "Good side, weak side, verdict",
+   "introduced": "b234",
+   "needs": [
+    "weighup",
+    "debategive"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "propcond",
+   "name": "What I would put in its place",
+   "introduced": "b234",
+   "needs": [
+    "wouldform",
+    "impsubjform",
+    "unknownrel",
+    "ifunreal"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "photoguess",
+   "name": "The story behind a photo",
+   "introduced": "b234",
+   "needs": [
+    "futperf",
+    "pastguess",
+    "deberde",
+    "hayadoubt"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "letterclaim",
+   "name": "A complaint that gets an answer",
+   "introduced": "b234",
+   "needs": [
+    "mailopen",
+    "mailclose",
+    "regdress"
+   ],
+   "usedBy": []
   },
   {
    "id": "carrypoint",
@@ -8738,7 +9434,8 @@
     "politeno"
    ],
    "usedBy": [
-    "c114 notquite"
+    "c114 notquite",
+    "c130 worktalks"
    ]
   },
   {
@@ -8896,7 +9593,8 @@
    ],
    "usedBy": [
     "c117 formalask",
-    "c117 officialself"
+    "c117 officialself",
+    "c132 applyletter"
    ]
   },
   {
@@ -8995,7 +9693,9 @@
    "needs": [
     "rescuetalk"
    ],
-   "usedBy": []
+   "usedBy": [
+    "c131 paneltalk"
+   ]
   },
   {
    "id": "claimthesis",
@@ -9019,7 +9719,8 @@
     "whosays"
    ],
    "usedBy": [
-    "c119 hedgeclaim"
+    "c119 hedgeclaim",
+    "c132 talkmediate"
    ]
   },
   {
@@ -9031,7 +9732,9 @@
     "wouldform"
    ],
    "usedBy": [
-    "c119 coolvoice"
+    "c119 coolvoice",
+    "c131 paneltalk",
+    "c132 chartreport"
    ]
   },
   {
@@ -9345,7 +10048,8 @@
    ],
    "usedBy": [
     "c124 clauseduty",
-    "c124 dealends"
+    "c124 dealends",
+    "c130 contractread"
    ]
   },
   {
@@ -9401,7 +10105,9 @@
     "claimfirm",
     "dealends"
    ],
-   "usedBy": []
+   "usedBy": [
+    "c130 firmwarn"
+   ]
   },
   {
    "id": "moneymap",
@@ -9420,7 +10126,8 @@
     "gistfirst"
    ],
    "usedBy": [
-    "c125 figcompare"
+    "c125 figcompare",
+    "c131 tworeaders"
    ]
   },
   {
@@ -9432,7 +10139,8 @@
     "plainsci"
    ],
    "usedBy": [
-    "c125 figtrend"
+    "c125 figtrend",
+    "c132 chartread"
    ]
   },
   {
@@ -9442,7 +10150,9 @@
    "needs": [
     "figcompare"
    ],
-   "usedBy": []
+   "usedBy": [
+    "c132 chartread"
+   ]
   },
   {
    "id": "causeflow",
@@ -9505,7 +10215,8 @@
     "wordtravel"
    ],
    "usedBy": [
-    "c126 mendmeaning"
+    "c126 mendmeaning",
+    "c131 healthtalk"
    ]
   },
   {
@@ -9516,7 +10227,9 @@
     "fixtalk",
     "wordtwice"
    ],
-   "usedBy": []
+   "usedBy": [
+    "c129 askback"
+   ]
   },
   {
    "id": "softscale",
@@ -9548,7 +10261,8 @@
    ],
    "usedBy": [
     "c127 lessthan",
-    "c127 openend"
+    "c127 openend",
+    "c129 idiomtone"
    ]
   },
   {
@@ -9576,6 +10290,213 @@
    "needs": [
     "asif",
     "ironyclash"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "idiomsit",
+   "name": "The idiom and its moment",
+   "introduced": "c129",
+   "needs": [
+    "idiomfit"
+   ],
+   "usedBy": [
+    "c129 idiomtone"
+   ]
+  },
+  {
+   "id": "idiomtone",
+   "name": "Praise, reproach or irony?",
+   "introduced": "c129",
+   "needs": [
+    "ironyclash",
+    "idiomsit"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "askback",
+   "name": "Did I get that right?",
+   "introduced": "c129",
+   "needs": [
+    "mendmeaning"
+   ],
+   "usedBy": [
+    "c129 askcause",
+    "c129 cutin",
+    "c131 askplain"
+   ]
+  },
+  {
+   "id": "askcause",
+   "name": "Asking why, calmly",
+   "introduced": "c129",
+   "needs": [
+    "askback"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "cutin",
+   "name": "Coming in politely",
+   "introduced": "c129",
+   "needs": [
+    "askback"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "contractread",
+   "name": "What am I signing?",
+   "introduced": "c130",
+   "needs": [
+    "clauseread",
+    "worklife"
+   ],
+   "usedBy": [
+    "c130 workrights",
+    "c130 worktalks"
+   ]
+  },
+  {
+   "id": "workrights",
+   "name": "When it stops",
+   "introduced": "c130",
+   "needs": [
+    "contractread"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "worktalks",
+   "name": "Give and take",
+   "introduced": "c130",
+   "needs": [
+    "contractread",
+    "askdistance"
+   ],
+   "usedBy": [
+    "c130 firmwarn",
+    "c131 campuspath"
+   ]
+  },
+  {
+   "id": "firmwarn",
+   "name": "A warning with a way out",
+   "introduced": "c130",
+   "needs": [
+    "claimletter",
+    "worktalks"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "healthtalk",
+   "name": "What the doctor’s words mean",
+   "introduced": "c131",
+   "needs": [
+    "wordtwice"
+   ],
+   "usedBy": [
+    "c131 askplain",
+    "c131 tworeaders"
+   ]
+  },
+  {
+   "id": "askplain",
+   "name": "Could you say that more simply?",
+   "introduced": "c131",
+   "needs": [
+    "askback",
+    "healthtalk"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "campuspath",
+   "name": "From the first course to the thesis",
+   "introduced": "c131",
+   "needs": [
+    "worktalks"
+   ],
+   "usedBy": [
+    "c131 paneltalk"
+   ]
+  },
+  {
+   "id": "paneltalk",
+   "name": "In front of the panel",
+   "introduced": "c131",
+   "needs": [
+    "hedgeclaim",
+    "askhandle",
+    "campuspath"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "tworeaders",
+   "name": "One result, two readers",
+   "introduced": "c131",
+   "needs": [
+    "plainsci",
+    "healthtalk"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "chartread",
+   "name": "Finding what the chart says",
+   "introduced": "c132",
+   "needs": [
+    "figtrend",
+    "figcompare"
+   ],
+   "usedBy": [
+    "c132 chartreport"
+   ]
+  },
+  {
+   "id": "chartreport",
+   "name": "A report is not a list",
+   "introduced": "c132",
+   "needs": [
+    "chartread",
+    "hedgeclaim"
+   ],
+   "usedBy": [
+    "c132 talkmediate",
+    "c132 applyletter"
+   ]
+  },
+  {
+   "id": "talkmediate",
+   "name": "Somebody else’s talk in your text",
+   "introduced": "c132",
+   "needs": [
+    "citesource",
+    "chartreport"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "applyletter",
+   "name": "One post, one page",
+   "introduced": "c132",
+   "needs": [
+    "letterframe",
+    "chartreport"
+   ],
+   "usedBy": [
+    "c132 recommendletter"
+   ]
+  },
+  {
+   "id": "recommendletter",
+   "name": "Standing behind somebody",
+   "introduced": "c132",
+   "needs": [
+    "applyletter"
    ],
    "usedBy": []
   },
@@ -9611,7 +10532,9 @@
     "evenif",
     "weavesource"
    ],
-   "usedBy": []
+   "usedBy": [
+    "c225 issuegive"
+   ]
   },
   {
    "id": "exactthing",
@@ -9645,7 +10568,8 @@
     "worknouns"
    ],
    "usedBy": [
-    "c201 plainbest"
+    "c201 plainbest",
+    "c225 issueverb"
    ]
   },
   {
@@ -9960,7 +10884,8 @@
     "longspine"
    ],
    "usedBy": [
-    "c207 semiuse"
+    "c207 semiuse",
+    "c224 linkaside"
    ]
   },
   {
@@ -10144,7 +11069,8 @@
     "litotes"
    ],
    "usedBy": [
-    "c210 ironwrite"
+    "c210 ironwrite",
+    "c223 tonelabel"
    ]
   },
   {
@@ -10189,7 +11115,9 @@
     "fourrungs"
    ],
    "usedBy": [
-    "c211 shiftreg"
+    "c211 shiftreg",
+    "c224 linkdose",
+    "c225 issuename"
    ]
   },
   {
@@ -10257,7 +11185,9 @@
    "needs": [
     "restart"
    ],
-   "usedBy": []
+   "usedBy": [
+    "c223 tonecut"
+   ]
   },
   {
    "id": "clipword",
@@ -10401,7 +11331,9 @@
     "partsorry",
     "passivereg"
    ],
-   "usedBy": []
+   "usedBy": [
+    "c223 tonelabel"
+   ]
   },
   {
    "id": "chairopen",
@@ -10469,7 +11401,9 @@
    "needs": [
     "chairsum"
    ],
-   "usedBy": []
+   "usedBy": [
+    "c225 issuepick"
+   ]
   },
   {
    "id": "sumclean",
@@ -10479,7 +11413,9 @@
     "keepmatter"
    ],
    "usedBy": [
-    "c216 paratrue"
+    "c216 paratrue",
+    "c224 linkweigh",
+    "c225 issuedata"
    ]
   },
   {
@@ -10822,6 +11758,203 @@
    ]
   },
   {
+   "id": "tonelabel",
+   "name": "What is inside the message",
+   "introduced": "c223",
+   "needs": [
+    "diplread",
+    "ironsign"
+   ],
+   "usedBy": [
+    "c223 tonenear",
+    "c223 toneidiom",
+    "c223 tonecut"
+   ]
+  },
+  {
+   "id": "tonenear",
+   "name": "Attitudes that sound alike",
+   "introduced": "c223",
+   "needs": [
+    "tonelabel"
+   ],
+   "usedBy": [
+    "c223 tonereport",
+    "c223 tonepick"
+   ]
+  },
+  {
+   "id": "toneidiom",
+   "name": "Phrases that carry a mood",
+   "introduced": "c223",
+   "needs": [
+    "tonelabel"
+   ],
+   "usedBy": [
+    "c223 tonepick"
+   ]
+  },
+  {
+   "id": "tonecut",
+   "name": "What is left hanging",
+   "introduced": "c223",
+   "needs": [
+    "tonelabel",
+    "dropped"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "tonereport",
+   "name": "Putting a tone on paper",
+   "introduced": "c223",
+   "needs": [
+    "tonenear"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "tonepick",
+   "name": "Choosing your own tone",
+   "introduced": "c223",
+   "needs": [
+    "tonenear",
+    "toneidiom"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "linkweigh",
+   "name": "What it comes down to",
+   "introduced": "c224",
+   "needs": [
+    "sumclean"
+   ],
+   "usedBy": [
+    "c224 linkaside"
+   ]
+  },
+  {
+   "id": "linkaside",
+   "name": "Step aside, and come back",
+   "introduced": "c224",
+   "needs": [
+    "asidemark",
+    "linkweigh"
+   ],
+   "usedBy": [
+    "c224 linkfocus",
+    "c224 linkdose"
+   ]
+  },
+  {
+   "id": "linkfocus",
+   "name": "Putting the weight",
+   "introduced": "c224",
+   "needs": [
+    "linkaside"
+   ],
+   "usedBy": [
+    "c224 linkwonder"
+   ]
+  },
+  {
+   "id": "linkwonder",
+   "name": "No es de extrañar que",
+   "introduced": "c224",
+   "needs": [
+    "linkfocus"
+   ],
+   "usedBy": [
+    "c224 linkde"
+   ]
+  },
+  {
+   "id": "linkde",
+   "name": "Que, or de que?",
+   "introduced": "c224",
+   "needs": [
+    "linkwonder"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "linkdose",
+   "name": "How many, and how old",
+   "introduced": "c224",
+   "needs": [
+    "linkaside",
+    "regclue"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "issueverb",
+   "name": "Verbs that work on problems",
+   "introduced": "c225",
+   "needs": [
+    "exactdo"
+   ],
+   "usedBy": [
+    "c225 issuename",
+    "c225 issuegive"
+   ]
+  },
+  {
+   "id": "issuename",
+   "name": "The person first",
+   "introduced": "c225",
+   "needs": [
+    "issueverb",
+    "regclue"
+   ],
+   "usedBy": [
+    "c225 issuepress"
+   ]
+  },
+  {
+   "id": "issuepress",
+   "name": "Interest, or morbo?",
+   "introduced": "c225",
+   "needs": [
+    "issuename"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "issuegive",
+   "name": "Giving ground in order to advance",
+   "introduced": "c225",
+   "needs": [
+    "issueverb",
+    "holdground"
+   ],
+   "usedBy": [
+    "c225 issuedata",
+    "c225 issuepick"
+   ]
+  },
+  {
+   "id": "issuedata",
+   "name": "From figures to a text",
+   "introduced": "c225",
+   "needs": [
+    "issuegive",
+    "sumclean"
+   ],
+   "usedBy": []
+  },
+  {
+   "id": "issuepick",
+   "name": "Agreeing on one of two",
+   "introduced": "c225",
+   "needs": [
+    "issuegive",
+    "chairclose"
+   ],
+   "usedBy": []
+  },
+  {
    "id": "fullread",
    "name": "Everything at once",
    "introduced": "c222",
@@ -10858,12 +11991,12 @@
   }
  ],
  "totals": {
-  "units": 176,
-  "nodes": 1352,
-  "exercises": 18829,
-  "onPath": 9811,
-  "words": 2091,
-  "concepts": 710
+  "units": 192,
+  "nodes": 1489,
+  "exercises": 20825,
+  "onPath": 10780,
+  "words": 2337,
+  "concepts": 785
  },
  "catalog": {
   "1": {
@@ -10873,17 +12006,17 @@
   },
   "2": {
    "mechanic": "tiles",
-   "items": 1698,
+   "items": 1872,
    "sample": "f1.bye.tilesEs"
   },
   "3": {
    "mechanic": "typed",
-   "items": 1700,
+   "items": 1874,
    "sample": "f1.diego.typeEn"
   },
   "4": {
    "mechanic": "typed",
-   "items": 1698,
+   "items": 1872,
    "sample": "f1.thanks.typeEs"
   },
   "5": {
@@ -10893,7 +12026,7 @@
   },
   "6": {
    "mechanic": "typed",
-   "items": 2091,
+   "items": 2338,
    "sample": "f1.w-por_favor.one"
   },
   "7": {
@@ -10903,7 +12036,7 @@
   },
   "8": {
    "mechanic": "speak",
-   "items": 1,
+   "items": 2,
    "sample": "f3.spk"
   },
   "9": {
@@ -10938,12 +12071,12 @@
   },
   "15": {
    "mechanic": "choice",
-   "items": 2092,
+   "items": 2338,
    "sample": "f1.w-hola.mean"
   },
   "16": {
    "mechanic": "choice",
-   "items": 4,
+   "items": 5,
    "sample": "f3.ff2"
   },
   "17": {
@@ -10953,7 +12086,7 @@
   },
   "18": {
    "mechanic": "choice, match",
-   "items": 76,
+   "items": 84,
    "sample": "f4.w-manzana.def"
   },
   "19": {
@@ -10973,7 +12106,7 @@
   },
   "22": {
    "mechanic": "match",
-   "items": 141,
+   "items": 147,
    "sample": "f1.pairs"
   },
   "23": {
@@ -11003,7 +12136,7 @@
   },
   "28": {
    "mechanic": "match",
-   "items": 97,
+   "items": 107,
    "sample": "f3.grp"
   },
   "29": {
@@ -11018,12 +12151,12 @@
   },
   "31": {
    "mechanic": "typed",
-   "items": 192,
+   "items": 204,
    "sample": "f1.bye.dict"
   },
   "32": {
    "mechanic": "tiles",
-   "items": 1698,
+   "items": 1872,
    "sample": "f1.diego.hearTiles"
   },
   "33": {
@@ -11043,7 +12176,7 @@
   },
   "36": {
    "mechanic": "gaps",
-   "items": 108,
+   "items": 111,
    "sample": "f6.tired.hearPick"
   },
   "37": {
@@ -11058,7 +12191,7 @@
   },
   "39": {
    "mechanic": "choice",
-   "items": 106,
+   "items": 109,
    "sample": "f7.phone"
   },
   "40": {
@@ -11088,7 +12221,7 @@
   },
   "45": {
    "mechanic": "choice",
-   "items": 167,
+   "items": 187,
    "sample": "f8.long"
   },
   "46": {
@@ -11113,7 +12246,7 @@
   },
   "50": {
    "mechanic": "speak",
-   "items": 208,
+   "items": 255,
    "sample": "f3.visit.sayEs"
   },
   "51": {
@@ -11123,22 +12256,22 @@
   },
   "52": {
    "mechanic": "speak",
-   "items": 2,
+   "items": 4,
    "sample": "f8.mc"
   },
   "53": {
    "mechanic": "speak",
-   "items": 1,
+   "items": 9,
    "sample": "a101.spd"
   },
   "54": {
    "mechanic": "speak",
-   "items": 2,
+   "items": 13,
    "sample": "f1.sayName"
   },
   "55": {
    "mechanic": "speak",
-   "items": 13,
+   "items": 30,
    "sample": "f7.sayAge"
   },
   "56": {
@@ -11148,7 +12281,7 @@
   },
   "57": {
    "mechanic": "speak",
-   "items": 1,
+   "items": 5,
    "sample": "f2.alpha"
   },
   "58": {
@@ -11163,22 +12296,22 @@
   },
   "60": {
    "mechanic": "gaps",
-   "items": 163,
+   "items": 172,
    "sample": "f4.g4"
   },
   "61": {
    "mechanic": "gaps",
-   "items": 1699,
+   "items": 1873,
    "sample": "f1.ana.gapPick"
   },
   "62": {
    "mechanic": "gaps, typed",
-   "items": 1720,
+   "items": 1899,
    "sample": "f1.dias.gapType"
   },
   "63": {
    "mechanic": "gaps",
-   "items": 14,
+   "items": 17,
    "sample": "f1.dias.gapBank"
   },
   "64": {
@@ -11208,17 +12341,17 @@
   },
   "69": {
    "mechanic": "gaps",
-   "items": 171,
+   "items": 204,
    "sample": "a102.para"
   },
   "70": {
    "mechanic": "gaps",
-   "items": 2,
+   "items": 4,
    "sample": "f5.polite.audioGap"
   },
   "71": {
    "mechanic": "typed",
-   "items": 90,
+   "items": 91,
    "sample": "f5.c1"
   },
   "72": {
@@ -11232,23 +12365,23 @@
    "sample": "f4.g1"
   },
   "74": {
-   "mechanic": "gaps",
-   "items": 3,
+   "mechanic": "gaps, choice",
+   "items": 4,
    "sample": "f4.new1"
   },
   "75": {
    "mechanic": "typed, choice",
-   "items": 11,
+   "items": 12,
    "sample": "f4.p1"
   },
   "76": {
    "mechanic": "gaps, choice",
-   "items": 47,
+   "items": 51,
    "sample": "f4.ad1"
   },
   "77": {
    "mechanic": "choice, typed, gaps",
-   "items": 17,
+   "items": 18,
    "sample": "f5.acc"
   },
   "78": {
@@ -11263,7 +12396,7 @@
   },
   "80": {
    "mechanic": "choice, gaps, tap",
-   "items": 8,
+   "items": 11,
    "sample": "f6.part"
   },
   "81": {
@@ -11273,7 +12406,7 @@
   },
   "82": {
    "mechanic": "typed, choice, tap",
-   "items": 229,
+   "items": 251,
    "sample": "f3.neg"
   },
   "83": {
@@ -11283,22 +12416,22 @@
   },
   "84": {
    "mechanic": "choice, multi",
-   "items": 185,
+   "items": 197,
    "sample": "f2.hw"
   },
   "85": {
-   "mechanic": "choice, multi",
-   "items": 56,
+   "mechanic": "choice, multi, gaps",
+   "items": 57,
    "sample": "f3.form"
   },
   "86": {
    "mechanic": "tiles",
-   "items": 8,
+   "items": 9,
    "sample": "f3.notn.order"
   },
   "87": {
    "mechanic": "tiles",
-   "items": 19,
+   "items": 21,
    "sample": "f1.ana.build"
   },
   "88": {
@@ -11343,37 +12476,37 @@
   },
   "96": {
    "mechanic": "choice",
-   "items": 26,
+   "items": 28,
    "sample": "f8.main"
   },
   "97": {
    "mechanic": "choice, multi",
-   "items": 171,
+   "items": 191,
    "sample": "f5.blog"
   },
   "98": {
    "mechanic": "choice, multi",
-   "items": 446,
+   "items": 531,
    "sample": "f5.who"
   },
   "99": {
    "mechanic": "choice",
-   "items": 302,
+   "items": 323,
    "sample": "f8.ctx"
   },
   "100": {
    "mechanic": "tap, choice, multi",
-   "items": 26,
+   "items": 28,
    "sample": "f4.tapR"
   },
   "101": {
    "mechanic": "choice",
-   "items": 43,
+   "items": 44,
    "sample": "a102.next"
   },
   "102": {
    "mechanic": "gaps, typed, choice",
-   "items": 16,
+   "items": 20,
    "sample": "f6.comp"
   },
   "103": {
@@ -11383,12 +12516,12 @@
   },
   "104": {
    "mechanic": "choice",
-   "items": 76,
+   "items": 88,
    "sample": "f1.ck2"
   },
   "105": {
    "mechanic": "choice",
-   "items": 29,
+   "items": 31,
    "sample": "f1.reply"
   },
   "106": {
@@ -11403,7 +12536,7 @@
   },
   "108": {
    "mechanic": "choice",
-   "items": 176,
+   "items": 191,
    "sample": "f1.time"
   },
   "109": {
@@ -11418,7 +12551,7 @@
   },
   "111": {
    "mechanic": "dialog",
-   "items": 29,
+   "items": 40,
    "sample": "f6.vr"
   },
   "112": {
@@ -11433,7 +12566,7 @@
   },
   "114": {
    "mechanic": "dialog",
-   "items": 59,
+   "items": 64,
    "sample": "f7.form"
   },
   "115": {
@@ -11448,17 +12581,17 @@
   },
   "117": {
    "mechanic": "write, choice, typed",
-   "items": 86,
+   "items": 87,
    "sample": "f1.selfIntro"
   },
   "118": {
    "mechanic": "write",
-   "items": 121,
+   "items": 139,
    "sample": "f4.desc"
   },
   "119": {
    "mechanic": "write",
-   "items": 38,
+   "items": 44,
    "sample": "a103.sum"
   },
   "120": {

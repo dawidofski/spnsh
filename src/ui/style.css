@@ -83,3 +83,6 @@ p { margin: .5rem 0; } a { color: inherit; text-decoration-thickness: 1px; text-
 @media (min-width: 900px) { .exam .phead, .exam .work, .exam .foot > * { max-width: 1040px; } .exam .split { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: start; } .exam .split .source { position: sticky; top: 64px; max-height: calc(100dvh - 170px); overflow: auto; } }
 .make .passage { margin: .8rem 0; } .exam .work > :not(.split):not(.make) .opts, .exam .make { max-width: 680px; }
 .make .model { display: block; } .make .model [lang=es] { display: block; margin-top: .4rem; }
+.nudge { position: fixed; z-index: 5; bottom: calc(134px + env(safe-area-inset-bottom)); left: 50%; transform: translateX(-50%); width: min(456px, calc(100% - 1.2rem)); margin: 0; box-shadow: 0 6px 24px #0005; } .nudge p { margin: 0 0 .5rem; }
+@media (min-width: 900px) { .nudge { bottom: 84px; left: calc(50% + 66px); } }
+.follow li { margin: .4rem 0; } .make .seg { margin-bottom: .4rem; }

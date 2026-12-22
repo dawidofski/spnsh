@@ -251,6 +251,9 @@ export function compile(src: UnitSrc): { unit: Unit; readonly exercises: Exercis
 export const book = (who: 'B' | 'N', pages: string, topic: string): SourceRef => ({ src: who === 'B' ? 'Bregstein, Complete Spanish Step-by-Step' : 'Nissenberg, Complete Spanish Grammar (Premium)', loc: `PDF p. ${pages}`, topic });
 /** Plan curricular del Instituto Cervantes, C1–C2 inventories. Used to decide what to teach, not copied. */
 export const pcic = (part: string, section: string, topic: string): SourceRef => ({ src: 'Instituto Cervantes, Plan curricular (C1–C2)', loc: `${part} ${section}`, topic });
+const DELE = { B1: 'García-Viñó, DELE Inicial, Nivel B1', B2: 'Vega, DELE B2 Preparación', C1: 'Quintana and Pérez, Preparación al DELE C1', C2: 'Vega, Preparación para DELE C2' };
+/** Only the topics and the kinds of task come from these books, never their texts or exercises. */
+export const dele = (level: keyof typeof DELE, pages: string, topic: string): SourceRef => ({ src: DELE[level], loc: `PDF p. ${pages}`, topic });
 export const LT = (track: number, vid: string, topic: string): SourceRef => ({ src: 'Language Transfer, Complete Spanish', loc: `Track ${track}`, url: `https://www.youtube.com/watch?v=${vid}`, topic });
 /** Every video was chosen from its captions, not its title, and may be played inside other sites. It is a step inside the lesson `at`. */
 export const vid = (at: string, topic: string, id: string, title: string, channel: string, seconds: number, level: SectionId, lang: 'es' | 'en', why: string, before: string, after: string[]): MediaRef => ({ id, at, topic, title, channel, seconds, level, lang, why, before, after });

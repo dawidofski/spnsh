@@ -4,7 +4,7 @@ import { words } from '../content';
 import { meetsNeed, clean } from '../engine/grade';
 import { orderOf, tapWords, type DialogValue, type MatchValue, type SelfValue, type Value } from '../engine/evaluate';
 import { canRecognize, canRecord, listen, record, say, stop, useSpeech } from '../media/speech';
-import { useStore } from '../store/store';
+import { store, useStore } from '../store/store';
 import type { Choice, Dialog, Exercise, Flash, Gaps, Line, Match, Multi, Result, Side, Speak, Stim, Tap, Teach, Tiles, Typed, Write } from '../types';
 import { Art, Icon, Rich, Say, Table } from './kit';
 import { useOnline } from './router';
@@ -125,7 +125,7 @@ export function Recorder() {
 function SpeakBody({ ex, v, set, submit, locked }: BodyProps<Speak>) {
   const s = v as SelfValue, rec = useStore((x) => x.settings.recognition) && canRecognize && !ex.open, shown = s.stage === 'compare';
   if (locked) return <div className="model"><Say text={ex.sample} id={ex.id + 'm'} /> <span lang="es">{ex.sample}</span></div>;
-  return <div className="speak">{ex.cues && <ul className="cues">{ex.cues.map((c) => <li key={c} lang="es">{c}</li>)}</ul>}{rec && <Mic onHeard={(h) => submit({ heard: h })} />}<Recorder />
+  return <div className="speak">{ex.cues && <ul className="cues">{ex.cues.map((c) => <li key={c} lang="es">{c}</li>)}</ul>}{rec && <Mic onHeard={(h) => submit({ heard: h })} />}<Recorder />{!rec && canRecognize && !ex.open && <p className="note"><button type="button" className="link" onClick={() => store.update((q) => ({ ...q, settings: { ...q.settings, recognition: true } }))}>Let the app listen and check my words</button>. Your browser may send the sound to its own speech service.</p>}
     {!shown ? <button type="button" className={'btn' + (rec ? ' ghosty' : '')} onClick={() => set({ ...s, stage: 'compare' })}>I said it. Show me a model</button> : <><div className="model"><Say text={ex.sample} id={ex.id + 'm'} /> <span lang="es">{ex.sample}</span></div>{ex.open && <p className="note">Yours can be different. Did you say all the parts?</p>}<Rate submit={submit} v={s} good="Mine was close" again="I need more practice" /></>}</div>;
 }
 function FlashBody({ ex, v, set, submit, locked }: BodyProps<Flash>) {

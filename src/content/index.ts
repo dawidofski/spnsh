@@ -49,10 +49,21 @@ export const getNode = (id: string) => nodeById.get(id);
 export const exercisesOf = (unitId: string): Exercise[] => { fill(unitId); return byUnit.get(unitId) ?? []; };
 export const allExercises = () => units.flatMap((u) => exercisesOf(u.id));
 
+/** Any sentence that is written elsewhere in the course can also be said: from its English meaning, or after hearing it. */
+export const canSay = (e: Exercise) => e.kind === 'typed' && e.lang === 'es' && !!e.stim?.text && e.stim.lang === 'en' && !e.stim.audio;
+export const canEcho = (e: Exercise) => !!e.stim?.audio && !e.stim.dialogue && ['typed', 'tiles', 'gaps'].includes(e.kind) && e.stim.audio.split(' ').length > 2 && e.stim.audio.length < 90;
+export const sayId = (id: string) => `gen|say|${id}`, echoId = (id: string) => `gen|echo|${id}`;
+function aloud(id: string): Exercise | undefined {
+  const [, how, ...rest] = id.split('|'), e = getExercise(rest.join('|')); if (!e) return undefined;
+  const base = { id, unitId: e.unitId, concept: e.concept, mod: 'speaking' as const, kind: 'speak' as const, why: e.why, ...(e.word ? { word: e.word } : {}) };
+  if (how === 'say') return e.kind === 'typed' && canSay(e) ? { ...base, type: 50, diff: Math.min(5, e.diff + 1) as Exercise['diff'], prompt: 'Say this in Spanish.', stim: { text: e.stim!.text, lang: 'en' }, accept: e.answers, sample: e.answers[0] } : undefined;
+  return canEcho(e) ? { ...base, type: 47, diff: e.diff, prompt: 'Listen, then say it with the same rhythm.', stim: { audio: e.stim!.audio }, accept: [e.stim!.audio!], sample: e.stim!.audio! } : undefined;
+}
 /** Practice builds some items from the learner's own words. The ID holds everything needed to rebuild them. */
 export const matchId = (ids: string[], seconds: number, audio = false) => `gen|match|${seconds}|${audio ? 'a' : 't'}|${ids.join('~')}`;
 export function getExercise(id: string): Exercise | undefined {
   const e = exercises.get(id) ?? (fill(id.slice(0, Math.max(0, id.indexOf('.')))), exercises.get(id)); if (e) return e;
+  if (id.startsWith('gen|say|') || id.startsWith('gen|echo|')) return aloud(id);
   if (!id.startsWith('gen|match|')) return undefined;
   const [, , sec, how, list] = id.split('|'); const ws = list.split('~').map((w) => words.get(w)).filter((w): w is Word => !!w);
   const seen = new Set<string>(); const uniq = ws.filter((w) => { const k = w.en.split(' / ')[0]; if (seen.has(k)) return false; seen.add(k); return true; });

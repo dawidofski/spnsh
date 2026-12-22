@@ -5,7 +5,7 @@ export interface Card {
   /** successful recalls without help after a delay */ ind: number; lap: number; mods: Partial<Record<Modality, number>>;
 }
 const MIN = 60_000, DAY = 86_400_000;
-export const STEPS = [10 * MIN, DAY, 3 * DAY, 7 * DAY, 14 * DAY, 30 * DAY, 60 * DAY];
+export const STEPS = [10 * MIN, DAY, 3 * DAY, 7 * DAY, 14 * DAY, 30 * DAY, 60 * DAY, 120 * DAY];
 export const newCard = (now: number): Card => ({ s: 0, due: now + STEPS[0], last: now, n: 0, ok: 0, ind: 0, lap: 0, mods: {} });
 
 export function review(card: Card | undefined, v: Verdict, assisted: boolean, mod: Modality, nowIn: number): Card {

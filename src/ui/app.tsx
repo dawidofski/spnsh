@@ -7,6 +7,7 @@ import { ExamPage } from './exam';
 import { Icon, when } from './kit';
 import { Learn } from './learn';
 import { Grammar, Guide, Input, Words } from './library';
+import { Disputes } from './disputes';
 import { Done, Player } from './player';
 import { Practice } from './practice';
 import { Install, Profile, Settings } from './profile';
@@ -15,7 +16,7 @@ import { applyUpdate, updateReady, updateSub } from './update';
 import { Placed, Welcome } from './welcome';
 
 const TABS = [['learn', 'trail', 'Learn'], ['practice', 'practice', 'Practice'], ['input', 'input', 'Input'], ['words', 'words', 'Words'], ['profile', 'profile', 'Profile']] as const;
-const HOME: Record<string, string> = { guide: 'learn', grammar: 'practice', exam: 'practice', settings: 'profile', backup: 'profile', install: 'profile' };
+const HOME: Record<string, string> = { guide: 'learn', grammar: 'practice', exam: 'practice', settings: 'profile', backup: 'profile', install: 'profile', answers: 'profile' };
 const FULL = new Set(['play', 'done', 'welcome', 'placed']);
 
 export function rescue() { const b = exportBackup(store.state), a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([b.text], { type: 'application/json' })); a.download = b.name; a.click(); }
@@ -42,7 +43,7 @@ export function App() {
   if (st === 'load') return <main className="boot"><p role="status">Opening the trail…</p></main>;
   if (st === 'fail') return <main className="page" role="alert"><h1>The lessons did not load</h1><p>Check your connection and try again. Your progress is safe.</p><button className="btn" onClick={() => location.reload()}>Try again</button></main>;
   const tab = HOME[page] ?? page, full = FULL.has(page) || (page === 'exam' && !!c);
-  const view = { learn: <Learn target={b} />, practice: <Practice />, input: <Input tab={b || 'stories'} />, words: <Words id={b} />, profile: <Profile />, settings: <Settings />, backup: <Backup />, install: <Install />, guide: <Guide id={b ?? ''} />, grammar: <Grammar />, exam: <ExamPage level={b ?? ''} paper={c} />, play: <Player />, done: <Done />, welcome: <Welcome />, placed: <Placed /> }[page];
+  const view = { learn: <Learn target={b} />, practice: <Practice />, input: <Input tab={b || 'stories'} />, words: <Words id={b} />, profile: <Profile />, settings: <Settings />, backup: <Backup />, install: <Install />, answers: <Disputes />, guide: <Guide id={b ?? ''} />, grammar: <Grammar />, exam: <ExamPage level={b ?? ''} paper={c} />, play: <Player />, done: <Done />, welcome: <Welcome />, placed: <Placed /> }[page];
   return <div className={'app' + (full ? ' full' : '')}><Notices quiet={page === 'play' || (page === 'exam' && !!c)} /><Guard at={page + (b ?? '') + (c ?? '')}>{view ?? <main className="page"><h1>Page not found</h1><a className="btn" href="#/learn">Go to the trail</a></main>}</Guard>
     {!full && on && <nav className="tabbar" aria-label="Main">{TABS.map(([id, ic, t]) => <a key={id} href={'#/' + id} aria-current={tab === id ? 'page' : undefined}><Icon n={ic} /><span>{t}</span></a>)}</nav>}</div>;
 }

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { make, test, voices, type Exam } from '../content/exams/dsl';
 import { blank, parseState } from '../store/state';
-import { answer, change, handIn, paperId, scoreOf, spend, startPaper, verdictOf } from './exam';
+import { answer, change, handIn, paperId, scoreOf, rightOf, spend, startPaper, verdictOf } from './exam';
 
 const rows = 'q1 | yes | no | maybe | why\nq2 | yes | no | maybe | why\nq3 | yes | no | maybe | why\nq4 | yes | no | maybe | why', t0 = 1_800_000_000_000;
 const e: Exam = { level: 'b1', reading: { minutes: 10, tasks: [test('r1', { title: 'T', intro: 'I', text: 'x', items: rows })] }, listening: { minutes: 10, tasks: [test('l1', { title: 'T', intro: 'I', audio: 'Ana > Hola.\nAdiós.', items: rows })] },
@@ -37,4 +37,8 @@ describe('exam papers', () => {
     const s = change(answer(run('reading'), 'b1.reading', 'r1.1', '2'), 'b1.reading', () => ({ task: 0 })), back = parseState(JSON.parse(JSON.stringify(s)))!; expect(back.exams).toEqual(s.exams);
     const old = { ...s, exams: undefined }; expect(parseState(JSON.parse(JSON.stringify(old)))!.exams).toEqual({}); expect(parseState({ ...JSON.parse(JSON.stringify(s)), exams: { 'b1.reading': { phase: 'odd', left: 'x', ans: { a: 5, b: 'ok' } }, x: 3 } })!.exams).toMatchObject({ 'b1.reading': { phase: 'run', left: 0, ans: { b: 'ok' } } });
   });
+});
+it('counts chosen notes in any order, but the same note only once', async () => {
+  const { test } = await import('../content/exams/dsl'), t = test('x1', { title: 'T', intro: 'I', anyOrder: true, list: 'a\nb\nc\nd', items: 'Nota 1 | A | w\nNota 2 | C | w' }), r = (a: string, b: string) => ({ ans: { 'x1.1': a, 'x1.2': b } }) as never;
+  expect([r('0', '2'), r('2', '0'), r('2', '2'), r('1', '0'), r('', '')].map((x) => rightOf([t], x))).toEqual([2, 2, 1, 1, 0]);
 });
