@@ -58,7 +58,7 @@ describe('practice', () => {
 describe('placement', () => {
   const run = (exp: string, knows: number) => { let s: State = { ...blank(T), profile: { ...blank().profile, experience: exp } }; s = startPlacement(s, T); let n = 0;
     while (s.session!.i < s.session!.queue.length && n++ < 60) { const e = getExercise(s.session!.queue[s.session!.i].ex)!; const ok = units.findIndex((u) => u.id === e.unitId) < knows; s = advance(extendPlacement(record(s, e, { verdict: ok ? 'correct' : 'wrong' }, false, T, 5))); } return { s, n }; };
-  it('finds the right unit in at most 15 questions', () => { for (const exp of ['new', 'some', 'basic', 'good']) for (const k of [0, 1, 4, 7, 13, units.length]) { const { s, n } = run(exp, k); expect(placementResult(s).start, `${exp} ${k}`).toBe(k); expect(n).toBeLessThanOrEqual(15); expect(s.mistakes).toEqual([]); } });
+  it('finds the right unit in at most 18 questions', () => { for (const exp of ['new', 'some', 'basic', 'good']) for (const k of [0, 1, 4, 7, 13, units.length]) { const { s, n } = run(exp, k); expect(placementResult(s).start, `${exp} ${k}`).toBe(k); expect(n).toBeLessThanOrEqual(18); expect(s.mistakes).toEqual([]); } });
   it('skips earlier units without inventing mastery', () => { const { s } = run('some', 4); const t = applyPlacement(s, placementResult(s).start); expect(currentNode(t)!.unitId).toBe('f5'); expect(Object.keys(t.nodes)).toEqual([]); expect(t.session).toBeNull(); });
   it('needs production, not only recognition', () => { const { s } = run('new', 13); const r = s.session!.results.slice(0, 3).map((x) => ({ ex: x.ex, good: getExercise(x.ex)!.kind === 'choice' })); expect(place(r, 0).start).toBe(0); });
 });

@@ -8,8 +8,8 @@ All lessons are original. The sources decided what to teach and in which order. 
 
 - Both books were read as text and their chapters are mapped to units.
 - All six supplied YouTube addresses open. Two of them are the same channel (Dreaming Spanish), so there are five channels.
-- 2211 different videos are listed by title and length.
-- Captions were extracted for **229** videos. **37** more were requested and refused because YouTube limited the requests. The limit was not bypassed.
+- 2223 different videos are listed by title and length.
+- Captions were extracted for **241** videos. **37** more were requested and refused because YouTube limited the requests. The limit was not bypassed.
 - Every video in the app was chosen after reading its captions, and may be played inside other sites. Videos whose owner blocks that are left out. This rules out most of Dreaming Spanish.
 - Where the five supplied channels had no short video on the exact subject, another channel was used. The table at the end names every one.
 
@@ -198,6 +198,7 @@ Captions are automatic and contain errors. Notes are our own.
 - [Spain vs. Colombia vs. Mexico vs. Argentina | Spanish Word Differences](https://www.youtube.com/watch?v=EZE4LrT-JD8) (3:29). 
 - [Cómo hacer una presentación en español: Guía y Conectores](https://www.youtube.com/watch?v=J2FvLQEM9Wc) (5:22). 
 - [Usted preguntará por qué dormimos | Diego Golombek | TEDxRiodelaPlata](https://www.youtube.com/watch?v=HVKpuKmCIbg) (9:46). 
+- [🔴 Desbloquea tu español con CONECTORES DEL DISCURSO efectivos](https://www.youtube.com/watch?v=jVCFX17FX-w) (10:20). 
 - [🟠 12 CONECTORES de probabilidad y duda. ¿Subjuntivo o indicativo?](https://www.youtube.com/watch?v=WRatpoFSF10) (7:43). 
 - [¿TÚ o USTED en ESPAÑA? ¿Cuándo se usa "tú" y cuándo se usa "usted"?](https://www.youtube.com/watch?v=-N5dGyvuv2o) (6:14). 
 - [5 Native Spanish Speakers Describe & Compare Their Accents | Easy Spanish 311](https://www.youtube.com/watch?v=lPlLuM32R2Y) (10:11). 
@@ -222,6 +223,17 @@ Captions are automatic and contain errors. Notes are our own.
 - [Una herencia del latín: construcciones absolutas de participio](https://www.youtube.com/watch?v=yv4h6vS5Zlc) (4:55). 
 - [Diferencias entre Comer y Comerse | Clase de español](https://www.youtube.com/watch?v=hf9q6qAiaaU) (3:26). 
 - [Se me hace: ¿cómo se usa? || Aprender español](https://www.youtube.com/watch?v=1EA25Dtdfc0) (5:27). 
+- [Learn Spanish: Hyperbaton and sentence structure | Intermediate and Advanced Spanish](https://www.youtube.com/watch?v=fLsRv_arloM) (3:27). 
+- [6. Duda y probabilidad.](https://www.youtube.com/watch?v=ZTwM-yxaNL0) (6:12). 
+- [QuerÍa, QuerrÍa, or Quisiera? 🤔 Master Spanish Verbs for Polite Communication](https://www.youtube.com/watch?v=hOKw2GkISKY) (4:13). 
+- [¿Por qué 'momentito' suena mejor que 'momento'? La respuesta te sorprenderá](https://www.youtube.com/watch?v=q_fDaMuyQZ8) (7:01). 
+- [✅CÓMO EXPRESAR ACUERDO Y DESACUERDO PARA EL DELE C1. DELE EXAM. SPANISH C1. ESPAÑOL C1. DELE EXAM](https://www.youtube.com/watch?v=GytqqUaEuv0) (4:43). 
+- [El truco verbal que usan los periodistas para no comprometerse](https://www.youtube.com/watch?v=WIt1c7cq3vw) (2:25). 
+- [Cómo Iniciar una Presentación en Público y Captar la Atención de la Gente: 3 formas de empezar](https://www.youtube.com/watch?v=KNuf4ZRPYms) (4:52). 
+- [Cómo identificar la tesis de un texto](https://www.youtube.com/watch?v=qr5MwIKgLsA) (7:05). 
+- [Qué son los prefijos](https://www.youtube.com/watch?v=N_xfa2FzNRI) (6:15). 
+- [Morfología: derivación](https://www.youtube.com/watch?v=EwzWOHNgIEk) (4:05). 
+- [Carta de SOLICITUD en español 🤓 DELE B2, C1 y C2 📝 un consejo y estructuras útiles](https://www.youtube.com/watch?v=Y8voEE9ZY1E) (9:54). 
 - [Basic Spanish Conversation: Greetings and Introductions](https://www.youtube.com/watch?v=ZI5fW7kj5es) (3:38). 
 - [Definite and Indefinite Articles in Spanish | The Language Tutor *Lesson 11*](https://www.youtube.com/watch?v=YeTIwDcKwZ4) (5:37). 
 - [How to Use the Verb Ser in Spanish](https://www.youtube.com/watch?v=XxUzg_olyGA) (4:10). 
@@ -505,6 +517,18 @@ Run `python scripts/research/fetch_captions.py` later to retry these, then rebui
 | [Se me hace: ¿cómo se usa? // Aprender español](https://www.youtube.com/watch?v=1EA25Dtdfc0) | Espacio ELEX | 5:27 | c108 |
 | [Diferencias entre Comer y Comerse / Clase de español](https://www.youtube.com/watch?v=hf9q6qAiaaU) | Spanish with Vicente | 3:26 | c109 |
 | [🟠 11 perífrasis verbales AVANZADAS -DELE C1-](https://www.youtube.com/watch?v=7PwpCIfU-xM) | Español con Carmen | 10:54 | c110 |
+| [Learn Spanish: Hyperbaton and sentence structure / Intermediate and Advanced Spanish](https://www.youtube.com/watch?v=fLsRv_arloM) | Jiveworld Languages | 3:27 | c111 |
+| [🔴 Desbloquea tu español con CONECTORES DEL DISCURSO efectivos](https://www.youtube.com/watch?v=jVCFX17FX-w) | Español con Carmen | 10:20 | c112 |
+| [6. Duda y probabilidad.](https://www.youtube.com/watch?v=ZTwM-yxaNL0) | Aprende español con N.R.G. | 6:12 | c113 |
+| [QuerÍa, QuerrÍa, or Quisiera? 🤔 Master Spanish Verbs for Polite Communication](https://www.youtube.com/watch?v=hOKw2GkISKY) | yo hablo tú hablas | 4:13 | c114 |
+| [¿Por qué 'momentito' suena mejor que 'momento'? La respuesta te sorprenderá](https://www.youtube.com/watch?v=q_fDaMuyQZ8) | Tu español en uso | 7:01 | c114 |
+| [✅CÓMO EXPRESAR ACUERDO Y DESACUERDO PARA EL DELE C1. DELE EXAM. SPANISH C1. ESPAÑOL C1. DELE EXAM](https://www.youtube.com/watch?v=GytqqUaEuv0) | Profe de FLELE | 4:43 | c115 |
+| [El truco verbal que usan los periodistas para no comprometerse](https://www.youtube.com/watch?v=WIt1c7cq3vw) | Blog de Lengua | 2:25 | c116 |
+| [Carta de SOLICITUD en español 🤓 DELE B2, C1 y C2 📝 un consejo y estructuras útiles](https://www.youtube.com/watch?v=Y8voEE9ZY1E) | a por el DELE | 9:54 | c117 |
+| [Cómo Iniciar una Presentación en Público y Captar la Atención de la Gente: 3 formas de empezar](https://www.youtube.com/watch?v=KNuf4ZRPYms) | Sebastián Lora | 4:52 | c118 |
+| [Cómo identificar la tesis de un texto](https://www.youtube.com/watch?v=qr5MwIKgLsA) | Profe Marcos Vélez | 7:05 | c119 |
+| [Qué son los prefijos](https://www.youtube.com/watch?v=N_xfa2FzNRI) | Blog de Lengua | 6:15 | c120 |
+| [Morfología: derivación](https://www.youtube.com/watch?v=EwzWOHNgIEk) | Alfonso Ruiz de Aguirre | 4:05 | c120 |
 | [Basic Spanish Conversation: Greetings and Introductions](https://www.youtube.com/watch?v=ZI5fW7kj5es) | FluencyProf | 3:38 | f1 |
 | [Learn how to say the vowels in Spanish - A E I O U](https://www.youtube.com/watch?v=orOW9eRQfpE) | Butterfly Spanish | 6:16 | f2 |
 | [Learn how to say the letters and sounds in Spanish](https://www.youtube.com/watch?v=hsLYD1Jyf3A) | Butterfly Spanish | 11:56 | f2 |
