@@ -13,13 +13,13 @@ export interface BodyProps<E extends Exercise = Exercise> { ex: E; v: Value; set
 
 const ACCENTS = ['á', 'é', 'í', 'ó', 'ú', 'ü', 'ñ', '¿', '¡'];
 /** Inserts at the cursor and keeps the keyboard open. */
-function Accents({ target, value, onChange }: { target: React.RefObject<HTMLInputElement | HTMLTextAreaElement | null>; value: string; onChange: (s: string) => void }) {
+export function Accents({ target, value, onChange }: { target: React.RefObject<HTMLInputElement | HTMLTextAreaElement | null>; value: string; onChange: (s: string) => void }) {
   return <div className="accents" role="group" aria-label="Spanish characters">{ACCENTS.map((c) => <button key={c} type="button" onPointerDown={(e) => e.preventDefault()} onClick={() => {
     const el = target.current, a = el?.selectionStart ?? value.length, b = el?.selectionEnd ?? a; onChange(value.slice(0, a) + c + value.slice(b));
     requestAnimationFrame(() => { el?.focus(); el?.setSelectionRange(a + 1, a + 1); });
   }}>{c}</button>)}</div>;
 }
-const noFix = { autoCapitalize: 'off', autoCorrect: 'off', autoComplete: 'off', spellCheck: false } as const;
+export const noFix = { autoCapitalize: 'off', autoCorrect: 'off', autoComplete: 'off', spellCheck: false } as const;
 
 let gloss: Map<string, string> | null = null; let glossSize = 0;
 function meaning(w: string) { if (!gloss || glossSize !== words.size) { gloss = new Map(); glossSize = words.size; for (const x of words.values()) if (!x.es.includes(' ')) { gloss.set(clean(x.es), x.en); if (x.plural) gloss.set(clean(x.plural), x.en); } } return gloss.get(clean(w)); }
@@ -114,7 +114,7 @@ function Mic({ onHeard, label = 'Speak' }: { onHeard: (h: string[]) => void; lab
   return <div className="mic"><button type="button" className={'btn round' + (on ? ' rec' : '')} aria-pressed={on} onClick={() => (on ? stopRef.current?.() : start())}><Icon n={on ? 'stop' : 'mic'} /> {on ? 'Listening… tap to stop' : label}</button>{err && <p className="note" role="alert">{err}</p>}</div>;
 }
 /** Records in memory only, so the learner can compare their voice with the model. */
-function Recorder() {
+export function Recorder() {
   const [st, setSt] = useState<'idle' | 'on' | 'done'>('idle'), [url, setUrl] = useState(''), [err, setErr] = useState(''), ctl = useRef<{ stop: () => Promise<string> } | null>(null);
   useEffect(() => () => { void ctl.current?.stop().then(URL.revokeObjectURL); }, []); useEffect(() => () => { if (url) URL.revokeObjectURL(url); }, [url]);
   if (!canRecord) return null;

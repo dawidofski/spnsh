@@ -14,6 +14,8 @@ export interface Session {
   /** unfinished typed answer, restored on resume */ draft?: string; seconds?: number; endsAt?: number; unitId?: string;
 }
 export interface Day { xp: number; ex: number; sec: number; listen: number; input: number; nodes: number }
+/** One paper of a practice exam. Kept after it is handed in, so the answers can be reviewed until it is started again. */
+export interface ExamRec { phase: 'run' | 'check' | 'done'; at: number; /** seconds */ left: number; task: number; ans: Record<string, string>; score: number | null; best: number; plays: number }
 export interface State {
   app: string; schema: number; curriculum: string; rev: number; savedAt: number; createdAt: number;
   onboarded: boolean;
@@ -30,6 +32,7 @@ export interface State {
   bookmarks: string[]; seenMedia: Record<string, { at: number; sec: number }>; drafts: Record<string, string>;
   lastExport: number; nodesSinceExport: number;
   /** practice steps of the daily plan that are finished on `day` */ today: { day: string; done: string[] };
+  exams: Record<string, ExamRec>;
 }
 export const CURRICULUM = '2026.12.1';
 export const MAX_ATTEMPTS = 400, MAX_MISTAKES = 150;
@@ -40,7 +43,7 @@ export const blank = (now = Date.now()): State => ({
   settings: { rate: 0.95, sound: true, recognition: false, speaking: true, listening: true, textSize: 1, reducedMotion: false, contrast: false, theme: 'auto', spanishUi: false, remindEvery: 10 },
   nodes: {}, skipped: [], session: null, concepts: {}, words: {}, wordMeta: {}, attempts: [],
   totals: { attempts: 0, good: 0, assisted: 0 }, mistakes: [], days: {}, achievements: {}, bookmarks: [], seenMedia: {}, drafts: {},
-  lastExport: 0, nodesSinceExport: 0, today: { day: '', done: [] },
+  lastExport: 0, nodesSinceExport: 0, today: { day: '', done: [] }, exams: {},
 });
 
 type Obj = Record<string, unknown>;
@@ -122,6 +125,8 @@ export function parseState(input: unknown): State {
     drafts: isObj(o.drafts) ? Object.fromEntries(Object.entries(o.drafts).filter(([k, v]) => !BAD.has(k) && typeof v === 'string').map(([k, v]) => [k, (v as string).slice(0, 5000)])) : {},
     lastExport: num(o.lastExport, 0), nodesSinceExport: num(o.nodesSinceExport, 0),
     today: isObj(o.today) ? { day: str(o.today.day, '', 10), done: strs(o.today.done, 5) } : d.today,
+    exams: rec(o.exams, (x) => ({ phase: x.phase === 'done' || x.phase === 'check' ? x.phase : 'run', at: num(x.at, 0), left: num(x.left, 0, 0, 36_000), task: Math.floor(num(x.task, 0, 0, 20)), score: typeof x.score === 'number' ? num(x.score, 0, 0, 25) : null, best: num(x.best, 0, 0, 25), plays: num(x.plays, 0),
+      ans: isObj(x.ans) ? Object.fromEntries(Object.entries(x.ans).filter(([k, v]) => !BAD.has(k) && typeof v === 'string').slice(0, 200).map(([k, v]) => [k, (v as string).slice(0, 8000)])) : {} }), 30),
   };
 }
 

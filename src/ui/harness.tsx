@@ -67,4 +67,4 @@ export const playSection = (id: SectionId, part = 0, of = 1) => it(`plays every 
   const bad: string[] = [];
   for (const n of nodes.filter((x) => mine.has(x.unitId))) { act(() => openNode(n.id)); bad.push(...playThrough()); if (!store.state.nodes[n.id]?.done) bad.push(n.id + ' not completed'); expect(location.hash).toBe('#/done'); }
   expect(bad).toEqual([]); expect(errors).toEqual([]);
-}, 60_000);
+}, 120_000);

@@ -4,6 +4,7 @@ import { dueConcepts, dueWords, MODES, weakConcepts, type Mode } from '../engine
 import { openedUnits } from '../engine/path';
 import { startPractice } from '../engine/session';
 import { store, useStore } from '../store/store';
+import { ExamList } from './exam';
 import { Icon, Top } from './kit';
 import { resume } from './player';
 import { go, useNow } from './router';
@@ -23,5 +24,6 @@ export function Practice() {
     {msg && <p className="alert" role="status">{msg}</p>}
     {MODES.filter((m) => m.group === 'skills' && shown(m)).map((m) => <Row key={m.id} m={m} />)}
     <h2>Challenges</h2><p className="note">Optional and against the clock. The timer stops while you read feedback, and nothing is lost when it runs out.</p>{MODES.filter((m) => m.group === 'challenge').map((m) => <Row key={m.id} m={m} />)}
+    <ExamList />
     <p><a href="#/grammar">Grammar reference</a></p></main>;
 }

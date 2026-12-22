@@ -6,6 +6,8 @@ A Spanish course for English speakers that runs in the browser, works offline an
 
 **The course:** 176 units from first words to C2, all published. It is a course to study with, not a certificate, and no teacher or native speaker has checked the Spanish yet. See [docs/STATUS.md](docs/STATUS.md).
 
+**Practice exams:** one for each level from A1 to C2, with reading, listening, writing and speaking papers in the style of the DELE. The tasks are original, not official exam questions, and a good score is not a promise of a pass. What they are based on is in [docs/STATUS.md](docs/STATUS.md).
+
 ## Run it
 
 Needs Node 24.
