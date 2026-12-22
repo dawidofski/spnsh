@@ -11,7 +11,7 @@ export const SECTIONS: { id: SectionId; name: string; level: string; blurb: stri
   { id: 'b1', name: 'High pass', level: 'B1', blurb: 'Opinions, advice and stories', load: () => import('./pack-b1') },
   { id: 'b2', name: 'Ridge', level: 'B2', blurb: 'Nuance, debate and long texts', load: () => import('./pack-b2') },
   { id: 'c1', name: 'Glacier', level: 'C1', blurb: 'Precision, style and formal writing', load: () => import('./pack-c1') },
-  { id: 'c2', name: 'Summit', level: 'C2', blurb: 'Everything Spanish can do' },
+  { id: 'c2', name: 'Summit', level: 'C2', blurb: 'Everything Spanish can do', load: () => import('./pack-c2') },
 ];
 export const units: Unit[] = [];
 export const nodes: PathNode[] = [];

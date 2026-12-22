@@ -14,8 +14,8 @@ function run(experience: string, knows: number) {
   return { start: placementResult(s).start, n, top };
 }
 it('places every level close to the right unit, never too high, in about 20 questions', () => {
-  for (const exp of ['some', 'basic', 'good', 'solid', 'strong']) for (const k of [0, 5, 12, 30, 50, 64, 80, 100, 120, 135, units.length].filter((x) => x <= units.length)) {
-    const { start, n } = run(exp, k); expect(start, `${exp} ${k}`).toBeLessThanOrEqual(k); expect(k - start, `${exp} ${k} is ${start}`).toBeLessThanOrEqual(12); expect(n, `${exp} ${k}`).toBeLessThanOrEqual(MOST + 2);
+  for (const exp of ['some', 'basic', 'good', 'solid', 'strong']) for (const k of [0, 5, 12, 30, 50, 64, 80, 100, 120, 135, 150, 165, units.length].filter((x) => x <= units.length)) {
+    const { start, n } = run(exp, k); expect(start, `${exp} ${k}`).toBeLessThanOrEqual(k); expect(k - start, `${exp} ${k} is ${start}`).toBeLessThanOrEqual(6); expect(n, `${exp} ${k}`).toBeLessThanOrEqual(MOST + 2);
   }
 });
 it('does not send a near beginner to advanced units in the first questions', () => { for (const exp of ['some', 'basic', 'good']) expect(run(exp, 11).top, exp).toBeLessThan(startIndex('solid')); });

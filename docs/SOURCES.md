@@ -8,8 +8,8 @@ All lessons are original. The sources decided what to teach and in which order. 
 
 - Both books were read as text and their chapters are mapped to units.
 - All six supplied YouTube addresses open. Two of them are the same channel (Dreaming Spanish), so there are five channels.
-- 2234 different videos are listed by title and length.
-- Captions were extracted for **252** videos. **37** more were requested and refused because YouTube limited the requests. The limit was not bypassed.
+- 2253 different videos are listed by title and length.
+- Captions were extracted for **271** videos. **37** more were requested and refused because YouTube limited the requests. The limit was not bypassed.
 - Every video in the app was chosen after reading its captions, and may be played inside other sites. Videos whose owner blocks that are left out. This rules out most of Dreaming Spanish.
 - Where the five supplied channels had no short video on the exact subject, another channel was used. The table at the end names every one.
 
@@ -245,6 +245,25 @@ Captions are automatic and contain errors. Notes are our own.
 - [Expresiones AVANZADAS para negociar y debatir | Oral Tarea 3 DELE C1](https://www.youtube.com/watch?v=VWXEJvXc0MA) (6:24). 
 - [Las IMPLICATURAS ¿Qué son? Truco para entenderlo](https://www.youtube.com/watch?v=1cWzb0dLwuM) (4:37). 
 - [Estructura del Monólogo | Cómo sí hacer el monólogo en el examen de DELE](https://www.youtube.com/watch?v=7AQxo18r7DE) (6:52). 
+- [Qué es el COSISMO y las PALABRAS BAÚL | Mejora tu vocabulario y redacción](https://www.youtube.com/watch?v=H9DRb2BQ86c) (6:23). 
+- [Aprender Español: IMPERFECTO DE CORTESÍA](https://www.youtube.com/watch?v=Ov5Sf1dlu6s) (5:42). 
+- [VALORES DEL SE: Esquema definitivo para distinguirlos todos | Sintaxis PAU](https://www.youtube.com/watch?v=_q3O_Xu4Wac) (6:37). 
+- [¡Todas son correctas, pero NO siempre! - HABER: Errores comunes](https://www.youtube.com/watch?v=DZ4m-8d-BrI) (8:03). 
+- [¿Qué es el FUTURO del SUBJUNTIVO? 🎂 (Torta Argentina y Postre Balcarce)](https://www.youtube.com/watch?v=H9HORnbjHRw) (2:21). 
+- [Adjetivos relacionales](https://www.youtube.com/watch?v=28ob8G8L16o) (6:23). 
+- [Cómo separar los incisos: la diferencia entre utilizar comas, paréntesis o rayas](https://www.youtube.com/watch?v=2ImI9_-LEFk) (6:24). 
+- [10 REFRANES Españoles que necesitas saber 🇪🇸](https://www.youtube.com/watch?v=AW-OOlaJazw) (10:43). 
+- [Metáforas en la vida cotidiana](https://www.youtube.com/watch?v=0TtsP1LBXiM) (7:30). 
+- [549. Tropecientas maneras de exagerar con números en español](https://www.youtube.com/watch?v=tx_152nHts0) (7:42). 
+- [Las MULETILLAS más FRECUENTES que usan los NATIVOS en ESPAÑOL 🗯](https://www.youtube.com/watch?v=wF_kDgX2YtU) (11:05). 
+- [¿Por qué a veces hablas diferente? - Los registros (formal y coloquial): factores](https://www.youtube.com/watch?v=dg59PflJ5zI) (6:54). 
+- [Haz un DISCURSO PERSUASIVO: estructura fácil (Gancho, Tesis, Argumentos)](https://www.youtube.com/watch?v=FTFbNv6GyLo) (7:21). 
+- [LAS FALACIAS explicadas con ejemplos](https://www.youtube.com/watch?v=__0d6EZ0Zdk) (3:48). 
+- [Cómo comunicarnos con asertividad. Estrella Montolío, lingüista y profesora.](https://www.youtube.com/watch?v=jvxuQEe_0-w) (6:21). 
+- [¿Cómo moderar un panel o conversatorio? | Comunicación Asertiva | Claudia Palacios](https://www.youtube.com/watch?v=PHhl4Rw-yLI) (7:12). 
+- [La Técnica de Feynman](https://www.youtube.com/watch?v=inZe9kW5djI) (2:05). 
+- [La sinalefa: aprender a contar versos de forma sencilla (truco de métrica)](https://www.youtube.com/watch?v=vdfKZcHxyAw) (5:30). 
+- [Estilo directo, estilo indirecto y estilo indirecto libre (explicación, diferencias y ejemplos)](https://www.youtube.com/watch?v=5E5ITdNLmx8) (4:09). 
 - [Basic Spanish Conversation: Greetings and Introductions](https://www.youtube.com/watch?v=ZI5fW7kj5es) (3:38). 
 - [Definite and Indefinite Articles in Spanish | The Language Tutor *Lesson 11*](https://www.youtube.com/watch?v=YeTIwDcKwZ4) (5:37). 
 - [How to Use the Verb Ser in Spanish](https://www.youtube.com/watch?v=XxUzg_olyGA) (4:10). 
@@ -551,6 +570,25 @@ Run `python scripts/research/fetch_captions.py` later to retry these, then rebui
 | [Las IMPLICATURAS ¿Qué son? Truco para entenderlo](https://www.youtube.com/watch?v=1cWzb0dLwuM) | Spanish with Javier | 4:37 | c127 |
 | [Expresiones AVANZADAS para negociar y debatir / Oral Tarea 3 DELE C1](https://www.youtube.com/watch?v=VWXEJvXc0MA) | Deleyendo | 6:24 | c128 |
 | [Estructura del Monólogo / Cómo sí hacer el monólogo en el examen de DELE](https://www.youtube.com/watch?v=7AQxo18r7DE) | a por el DELE | 6:52 | c128 |
+| [Qué es el COSISMO y las PALABRAS BAÚL / Mejora tu vocabulario y redacción](https://www.youtube.com/watch?v=H9DRb2BQ86c) | Jorge Genaro Rodríguez | 6:23 | c201 |
+| [¿Qué es el FUTURO del SUBJUNTIVO? 🎂 (Torta Argentina y Postre Balcarce)](https://www.youtube.com/watch?v=H9HORnbjHRw) | Liaturizate | 2:21 | c202 |
+| [Aprender Español: IMPERFECTO DE CORTESÍA](https://www.youtube.com/watch?v=Ov5Sf1dlu6s) | Se Habla Español TV | 5:42 | c203 |
+| [VALORES DEL SE: Esquema definitivo para distinguirlos todos / Sintaxis PAU](https://www.youtube.com/watch?v=_q3O_Xu4Wac) | Conocimiento Express | 6:37 | c204 |
+| [¡Todas son correctas, pero NO siempre! - HABER: Errores comunes](https://www.youtube.com/watch?v=DZ4m-8d-BrI) | Bunnigüística | 8:03 | c205 |
+| [Adjetivos relacionales](https://www.youtube.com/watch?v=28ob8G8L16o) | Francisco Rodríguez | 6:23 | c206 |
+| [Cómo separar los incisos: la diferencia entre utilizar comas, paréntesis o rayas](https://www.youtube.com/watch?v=2ImI9_-LEFk) | Blog de Lengua | 6:24 | c207 |
+| [10 REFRANES Españoles que necesitas saber 🇪🇸](https://www.youtube.com/watch?v=AW-OOlaJazw) | Take it Spanish | 10:43 | c208 |
+| [Metáforas en la vida cotidiana](https://www.youtube.com/watch?v=0TtsP1LBXiM) | Yosvany Garcia Corpas | 7:30 | c209 |
+| [549. Tropecientas maneras de exagerar con números en español](https://www.youtube.com/watch?v=tx_152nHts0) | Fluent Spanish Express | La fluidez no se estudia | 7:42 | c210 |
+| [¿Por qué a veces hablas diferente? - Los registros (formal y coloquial): factores](https://www.youtube.com/watch?v=dg59PflJ5zI) | La lengua con TIC entra (blog de Quique Castillo) | 6:54 | c211 |
+| [Las MULETILLAS más FRECUENTES que usan los NATIVOS en ESPAÑOL 🗯](https://www.youtube.com/watch?v=wF_kDgX2YtU) | Spanish with Vicente | 11:05 | c212 |
+| [Haz un DISCURSO PERSUASIVO: estructura fácil (Gancho, Tesis, Argumentos)](https://www.youtube.com/watch?v=FTFbNv6GyLo) | Spanish with Javier | 7:21 | c213 |
+| [LAS FALACIAS explicadas con ejemplos](https://www.youtube.com/watch?v=__0d6EZ0Zdk) | Profesor Paolo Astorga | 3:48 | c213 |
+| [Cómo comunicarnos con asertividad. Estrella Montolío, lingüista y profesora.](https://www.youtube.com/watch?v=jvxuQEe_0-w) | AprendemosJuntos | 6:21 | c214 |
+| [¿Cómo moderar un panel o conversatorio? / Comunicación Asertiva / Claudia Palacios](https://www.youtube.com/watch?v=PHhl4Rw-yLI) | Claudia Palacios Oficial | 7:12 | c215 |
+| [La Técnica de Feynman](https://www.youtube.com/watch?v=inZe9kW5djI) | Sprouts Español | 2:05 | c216 |
+| [La sinalefa: aprender a contar versos de forma sencilla (truco de métrica)](https://www.youtube.com/watch?v=vdfKZcHxyAw) | El Edén de los Cínicos | 5:30 | c217 |
+| [Estilo directo, estilo indirecto y estilo indirecto libre (explicación, diferencias y ejemplos)](https://www.youtube.com/watch?v=5E5ITdNLmx8) | El Edén de los Cínicos | 4:09 | c218 |
 | [Basic Spanish Conversation: Greetings and Introductions](https://www.youtube.com/watch?v=ZI5fW7kj5es) | FluencyProf | 3:38 | f1 |
 | [Learn how to say the vowels in Spanish - A E I O U](https://www.youtube.com/watch?v=orOW9eRQfpE) | Butterfly Spanish | 6:16 | f2 |
 | [Learn how to say the letters and sounds in Spanish](https://www.youtube.com/watch?v=hsLYD1Jyf3A) | Butterfly Spanish | 11:56 | f2 |

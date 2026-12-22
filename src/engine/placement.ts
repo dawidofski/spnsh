@@ -8,7 +8,7 @@ import { usable } from './session';
 
 export const PER_UNIT = 3;
 /** After this many questions the search stops and picks the highest unit that is certain, which is on the easy side. */
-export const MOST = 18;
+export const MOST = 20;
 const produces = (e: Exercise) => e.kind === 'typed' || e.kind === 'tiles' || (e.kind === 'gaps' && e.mode === 'type');
 export function itemsFor(s: State, unitId: string, seed: string): string[] {
   const pool = exercisesOf(unitId).filter((e) => usable(s, e) && e.diff >= 2);
@@ -23,7 +23,7 @@ export const startIndex = (experience: string) => Math.min(units.length - 1, { n
 export interface Place { /** index of the unit to ask about next, unless the search is over */ next?: number; /** the current unit still needs an answer */ open?: boolean; start: number; weak: string[] }
 /** Replays the answers so far. Passing a unit needs two of three right, at least one of them produced. A unit is settled as soon as the third answer cannot change it. */
 export function place(results: { ex: string; good: boolean }[], first: number): Place {
-  let lo = 0, hi = units.length, at = first, i = 0, step = 3, up = false, down = false; const weak: string[] = [];
+  let lo = 0, hi = units.length, at = first, i = 0, step = 4, up = false, down = false; const weak: string[] = [];
   for (;;) {
     if (lo >= hi || i >= MOST) return { start: lo, weak };
     let ok = 0, wrong = 0, made = false, asked = 0;
