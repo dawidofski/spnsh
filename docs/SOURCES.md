@@ -8,8 +8,8 @@ All lessons are original. The sources decided what to teach and in which order. 
 
 - Both books were read as text and their chapters are mapped to units.
 - All six supplied YouTube addresses open. Two of them are the same channel (Dreaming Spanish), so there are five channels.
-- 2083 different videos are listed by title and length.
-- Captions were extracted for **100** videos. **37** more were requested and refused because YouTube limited the requests. The limit was not bypassed.
+- 2084 different videos are listed by title and length.
+- Captions were extracted for **101** videos. **37** more were requested and refused because YouTube limited the requests. The limit was not bypassed.
 - Every video in the app was chosen after reading its captions, and may be played inside other sites. Videos whose owner blocks that are left out. This rules out most of Dreaming Spanish.
 - Where the five supplied channels had no short video on the exact subject, another channel was used. The table at the end names every one.
 
@@ -18,7 +18,7 @@ All lessons are original. The sources decided what to teach and in which order. 
 | Book | PDF pages | Units that use it in the plan |
 |---|---|---|
 | Barbara Bregstein, *Complete Spanish Step-by-Step* | 885 | 59 |
-| Gilda Nissenberg, *Practice Makes Perfect: Complete Spanish Grammar, Premium* | 711 | 99 |
+| Gilda Nissenberg, *Practice Makes Perfect: Complete Spanish Grammar, Premium* | 711 | 106 |
 
 Page numbers in the plan and in each unit are PDF pages, not printed page numbers.
 
@@ -136,6 +136,7 @@ Captions are automatic and contain errors. Notes are our own.
 - [Cuando era pequeña... Nivel A2](https://www.youtube.com/watch?v=3pmwWsqYiIA) (3:49). 
 - [Learn Spanish 2.9 - Childhood and the Imperfect Tense (part 1)](https://www.youtube.com/watch?v=yZhe_Yf3_bs) (9:56). 
 - [POR vs PARA | Spanish Prepositions That Confuse Everyone](https://www.youtube.com/watch?v=W0YaDMCycGc) (7:21). 
+- [POR vs. PARA - Never confuse them again!](https://www.youtube.com/watch?v=80qpuqdO-Ec) (10:40). 
 - [Spanish Story Past Tense | El celular](https://www.youtube.com/watch?v=WUgr-PycI48) (3:20). 
 - [Understanding "SE" in Spanish: Reflexive, Passive, and Impersonal Constructions EXPLAINED](https://www.youtube.com/watch?v=ndxsrGD7b-8) (3:57). 
 - ['Fui' or 'Fui a' | SER vs IR in the Preterite Tense Explained](https://www.youtube.com/watch?v=f29kQThccEw) (7:24). 
@@ -245,6 +246,7 @@ Run `python scripts/research/fetch_captions.py` later to retry these, then rebui
 | [Preterite of Stem changing verbs, With Teacher Catalina](https://www.youtube.com/watch?v=2F6DBRr_oKA) | Teacher Catalina | 7:00 | a209 |
 | [Cuando era pequeña... Nivel A2](https://www.youtube.com/watch?v=3pmwWsqYiIA) | VideoEle | 3:49 | a210 |
 | [Learn Spanish 2.9 - Childhood and the Imperfect Tense (part 1)](https://www.youtube.com/watch?v=yZhe_Yf3_bs) | SpanishDict | 9:56 | a210 |
+| [POR vs. PARA - Never confuse them again!](https://www.youtube.com/watch?v=80qpuqdO-Ec) | My Daily Spanish | 10:40 | a218 |
 | [Basic Spanish Conversation: Greetings and Introductions](https://www.youtube.com/watch?v=ZI5fW7kj5es) | FluencyProf | 3:38 | f1 |
 | [Learn how to say the vowels in Spanish - A E I O U](https://www.youtube.com/watch?v=orOW9eRQfpE) | Butterfly Spanish | 6:16 | f2 |
 | [Learn how to say the letters and sounds in Spanish](https://www.youtube.com/watch?v=hsLYD1Jyf3A) | Butterfly Spanish | 11:56 | f2 |
