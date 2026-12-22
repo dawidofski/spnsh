@@ -8,8 +8,8 @@ All lessons are original. The sources decided what to teach and in which order. 
 
 - Both books were read as text and their chapters are mapped to units.
 - All six supplied YouTube addresses open. Two of them are the same channel (Dreaming Spanish), so there are five channels.
-- 2163 different videos are listed by title and length.
-- Captions were extracted for **183** videos. **37** more were requested and refused because YouTube limited the requests. The limit was not bypassed.
+- 2175 different videos are listed by title and length.
+- Captions were extracted for **195** videos. **37** more were requested and refused because YouTube limited the requests. The limit was not bypassed.
 - Every video in the app was chosen after reading its captions, and may be played inside other sites. Videos whose owner blocks that are left out. This rules out most of Dreaming Spanish.
 - Where the five supplied channels had no short video on the exact subject, another channel was used. The table at the end names every one.
 
@@ -176,6 +176,18 @@ Captions are automatic and contain errors. Notes are our own.
 - [9 Phrases with ECHAR you'll actually use 🚀](https://www.youtube.com/watch?v=HH5rFDr6Kfs) (5:26). 
 - [💪🏽 #9 Expresiones DIVERTIDAS con PARTES del CUERPO en español. ❤️✅](https://www.youtube.com/watch?v=sFWy45vVKlY) (5:47). 
 - [🟡 4. La vida rural vs la vida urbana en España | B1-B2 | Historia en español para aprender español](https://www.youtube.com/watch?v=_j3TS7iPsOY) (7:18). 
+- [Futuro Perfecto: Todos los usos - Cómo usarlo correctamente en español | Ejemplos y Ejercicios 🇪🇸](https://www.youtube.com/watch?v=4T_H58xSzYA) (10:43). 
+- [Present Perfect Subjunctive in SPANISH 🤔](https://www.youtube.com/watch?v=H89rRUFkD0o) (4:19). 
+- [Learn Spanish Si Clauses | Past Subjunctive and Conditional | Stay Home](https://www.youtube.com/watch?v=mstevEGOaYQ) (4:54). 
+- [¿IRÍA o HABRÍA IDO? -el CONDICIONAL en español](https://www.youtube.com/watch?v=2z297vtGCHo) (10:42). 
+- [Mi infancia y el imperfecto de subjuntivo - Aprende español con esta historia -subs](https://www.youtube.com/watch?v=EWa5g0c-GIk) (5:46). 
+- [Aprender español: Oraciones condicionales con 'si' (nivel avanzado)](https://www.youtube.com/watch?v=84NW6n9206s) (5:02). 
+- [OJALÁ + SUBJUNTIVO - 3 Usos en Español](https://www.youtube.com/watch?v=ZZV3qhh-RuU) (1:37). 
+- [El Estilo Indirecto - Nivel B2](https://www.youtube.com/watch?v=GbyVM0tRNwI) (2:20). 
+- [🟠 AUNQUE + ¿indicativo o subjuntivo?](https://www.youtube.com/watch?v=e346GLXrHfE) (5:51). 
+- [Subjunctive: Using Adverbial Clauses AAA SPACES in Spanish](https://www.youtube.com/watch?v=WfkdEiy5dUM) (6:11). 
+- [🔸Expresión de「Como si  +  imperfecto de subjuntivo」](https://www.youtube.com/watch?v=EScyjXTPsTo) (5:12). 
+- [Estilo indirecto (2ª parte) - Tapas de español](https://www.youtube.com/watch?v=KieIOwFqEfw) (9:46). 
 - [Basic Spanish Conversation: Greetings and Introductions](https://www.youtube.com/watch?v=ZI5fW7kj5es) (3:38). 
 - [Definite and Indefinite Articles in Spanish | The Language Tutor *Lesson 11*](https://www.youtube.com/watch?v=YeTIwDcKwZ4) (5:37). 
 - [How to Use the Verb Ser in Spanish](https://www.youtube.com/watch?v=XxUzg_olyGA) (4:10). 
@@ -411,6 +423,18 @@ Run `python scripts/research/fetch_captions.py` later to retry these, then rebui
 | [9 Phrases with ECHAR you'll actually use 🚀](https://www.youtube.com/watch?v=HH5rFDr6Kfs) | Sol Cabrera - Learn Spanish | 5:26 | b131 |
 | [💪🏽 #9 Expresiones DIVERTIDAS con PARTES del CUERPO en español. ❤️✅](https://www.youtube.com/watch?v=sFWy45vVKlY) | LUISA BOLÍVAR | 5:47 | b131 |
 | [🟡 4. La vida rural vs la vida urbana en España / B1-B2 / Historia en español para aprender español](https://www.youtube.com/watch?v=_j3TS7iPsOY) | Historias Español | 7:18 | b132 |
+| [Futuro Perfecto: Todos los usos - Cómo usarlo correctamente en español / Ejemplos y Ejercicios 🇪🇸](https://www.youtube.com/watch?v=4T_H58xSzYA) | Burbuja del Español | 10:43 | b201 |
+| [¿IRÍA o HABRÍA IDO? -el CONDICIONAL en español](https://www.youtube.com/watch?v=2z297vtGCHo) | Español con Guada | 10:42 | b202 |
+| [Present Perfect Subjunctive in SPANISH 🤔](https://www.youtube.com/watch?v=H89rRUFkD0o) | Linguarte | 4:19 | b203 |
+| [Mi infancia y el imperfecto de subjuntivo - Aprende español con esta historia -subs](https://www.youtube.com/watch?v=EWa5g0c-GIk) | Español con Guada | 5:46 | b204 |
+| [Learn Spanish Si Clauses / Past Subjunctive and Conditional / Stay Home](https://www.youtube.com/watch?v=mstevEGOaYQ) | Spanish Playground | 4:54 | b205 |
+| [Aprender español: Oraciones condicionales con 'si' (nivel avanzado)](https://www.youtube.com/watch?v=84NW6n9206s) | Tu escuela de español | 5:02 | b206 |
+| [OJALÁ + SUBJUNTIVO - 3 Usos en Español](https://www.youtube.com/watch?v=ZZV3qhh-RuU) | Learn Spanish Online | 1:37 | b207 |
+| [🔸Expresión de「Como si  +  imperfecto de subjuntivo」](https://www.youtube.com/watch?v=EScyjXTPsTo) | Spanish with Sonia | 5:12 | b207 |
+| [El Estilo Indirecto - Nivel B2](https://www.youtube.com/watch?v=GbyVM0tRNwI) | AIL Español- Spanish Language School | 2:20 | b208 |
+| [Estilo indirecto (2ª parte) - Tapas de español](https://www.youtube.com/watch?v=KieIOwFqEfw) | ProfeDeELE.es | 9:46 | b208 |
+| [🟠 AUNQUE + ¿indicativo o subjuntivo?](https://www.youtube.com/watch?v=e346GLXrHfE) | Español con Carmen | 5:51 | b209 |
+| [Subjunctive: Using Adverbial Clauses AAA SPACES in Spanish](https://www.youtube.com/watch?v=WfkdEiy5dUM) | MaestroKaplan | 6:11 | b210 |
 | [Basic Spanish Conversation: Greetings and Introductions](https://www.youtube.com/watch?v=ZI5fW7kj5es) | FluencyProf | 3:38 | f1 |
 | [Learn how to say the vowels in Spanish - A E I O U](https://www.youtube.com/watch?v=orOW9eRQfpE) | Butterfly Spanish | 6:16 | f2 |
 | [Learn how to say the letters and sounds in Spanish](https://www.youtube.com/watch?v=hsLYD1Jyf3A) | Butterfly Spanish | 11:56 | f2 |

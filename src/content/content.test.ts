@@ -5,6 +5,7 @@ import f from './pack-foundation';
 import a from './pack-a1';
 import a2 from './pack-a2';
 import b1 from './pack-b1';
+import b2 from './pack-b2';
 import { compile, expand, NAMES, type UnitSrc } from './dsl';
 import { gradeGaps, gradeText, gradeTiles, isGood } from '../engine/grade';
 import { ART } from '../media/art-names';
@@ -13,7 +14,7 @@ import type { Exercise, Option } from '../types';
 /** DRAFT=a2-c checks units/a2-c.ts on top of the published course, before it is added to a pack. */
 const drafts = (process.env.DRAFT ?? '').split(',').filter(Boolean);
 const draft = (await Promise.all(drafts.map((d) => import(`./units/${d}.ts`)))).flatMap((m: Record<string, UnitSrc>) => Object.values(m).map(compile));
-const units = [...f, ...a, ...a2, ...b1, ...draft], exs = units.flatMap((u) => u.exercises), concepts = units.flatMap((u) => u.concepts);
+const units = [...f, ...a, ...a2, ...b1, ...b2, ...draft], exs = units.flatMap((u) => u.exercises), concepts = units.flatMap((u) => u.concepts);
 const bad: string[] = []; const flag = (e: { id: string }, m: string) => bad.push(`${e.id}: ${m}`);
 const key = (o: Option) => o.t ?? o.img ?? o.audio;
 describe('published course', () => {
